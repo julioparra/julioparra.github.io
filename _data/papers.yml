@@ -1,3 +1,24 @@
+- title: "Cubic love numbers of schwarzschild black holes: symmetry and general multipoles"
+  arxivnumber: "2612.04246"
+  arxiv_categories: [hep-th, gr-qc]
+  authors:
+    - "Parra-Martinez, Julio"
+    - "Podo, Alessandro"
+  preprint_date: "2026-12-02"
+  texkey: "Parra-Martinez:2026uul"
+  abstract: "Schwarzschild black holes have zero static Love numbers at linear and quadratic order and a spurionic symmetry of the time-independent sector of General Relativity explains their naturalness and the absence of running. If in addition the response is analytic in the mass around $M=0$, the same argument implies their vanishing. A nonzero cubic Love number was recently reported for pure octupolar ($\\ell=3$) tides, at 15th post-Newtonian (PN) order, and attributed to a breaking of the symmetry by the imposed boundary condition: regularity at the horizon. We show that the symmetry is not broken by the boundary condition, which is mapped to itself. Instead, the boundary condition can be non-analytic in $M$, which leads to non-vanishing Love numbers compatible with the symmetry. We discuss how the selection rules explain why such an effect can enter only starting from cubic order. Furthermore, exploiting the symmetry, we are able to reduce the computation of this response to a single integral of the cubic source over the black-hole interior, which we are able to evaluate in closed form for general multipoles. This confirms the 15PN result and extends it to general cubic Love numbers in the electric sector, including the three leading operators coupling two $\\ell=2$ and two $\\ell=3$ fields, which enter at 13PN. Interestingly, these leading tides have a non-generic perfect-square structure, with positive coefficient. All cubic Love numbers not forced to vanish by axisymmetry are nonzero and of natural size."
+  number_of_pages: 5
+- title: Non-invertible symmetry in the soft limit
+  arxivnumber: "2612.02614"
+  arxiv_categories: [hep-th]
+  authors:
+    - "Berean-Dutcher, Jonah"
+    - "Castet, Nathan"
+    - "Parra-Martinez, Julio"
+  preprint_date: "2026-12-01"
+  texkey: "Berean-Dutcher:2026alg"
+  abstract: We derive soft theorems for axions and photons in four-dimensional axion-Maxwell theory from the anomalous Ward identities of the axion-shift and electric one-form currents, which are associated with non-invertible symmetry operators. In the presence of a heavy dynamical monopole that also carries electric charge (a dyon), the resulting soft axion theorem contains a covariant derivative of the hard amplitude with respect to the electromagnetic $θ$ angle, or, equivalently, the vacuum expectation value of the axion. Through the $θ$ dependence of the dyon's electric charge, soft axion emission probes the Witten effect, the same response induced by moving the non-invertible axion-shift symmetry operator across an 't Hooft line. We also derive a soft photon theorem, which describes the conversion of a hard photon into an axion, and vice versa, with the soft photon playing the role of the external electromagnetic field in the Primakoff effect.
+  number_of_pages: 32
 - title: Learning the anyon atlas
   arxivnumber: "2611.24752"
   arxiv_categories: [hep-th, cond-mat.str-el, cs.LG, math.QA]

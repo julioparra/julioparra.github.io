@@ -1,3 +1,13 @@
+- title: Priming black hole perturbations for the strong field
+  arxivnumber: "2612.17318"
+  arxiv_categories: [gr-qc, astro-ph.HE, hep-ph, hep-th]
+  authors:
+    - "Parra-Martinez, Julio"
+    - "Zhou, Zihan"
+  preprint_date: "2026-12-10"
+  texkey: "Parra-Martinez:2026gwu"
+  abstract: We compute the multipolar waveform of a test mass on an equatorial circular orbit around a Kerr black hole to 500th post-Newtonian (PN) order, leveraging properties of the recent factorization of Cipriani et al. with finite-field arithmetic and rational reconstruction. We find that the PN series has a finite domain of convergence, limited by a branch point of the renormalized angular momentum. For the quadrupole, the PN series ceases to converge before the orbit reaches the innermost stable circular orbit (ISCO) for spins above about $0.77$. This branch point is not a true singularity of the waveform. By constructing quantities that are single-valued around it, we are able to extend the domain of convergence of the PN expansion and reproduce the numerical Teukolsky waveform within numerical precision through the Schwarzschild light ring, and to 11 digits through the ISCO of a Kerr black hole of spin $0.9$. Our methods pave the way toward high-precision analytical predictions of extreme-mass-ratio inspirals in the strong-field regime.
+  number_of_pages: 19
 - title: "Cubic love numbers of schwarzschild black holes: symmetry and general multipoles"
   arxivnumber: "2612.04246"
   arxiv_categories: [hep-th, gr-qc]
@@ -752,7 +762,7 @@
   texkey: "Bern:2019isl"
   abstract: We compute the anomalous two-loop four-point amplitudes in N=4 pure supergravity, using unitarity and the double-copy construction. We also present all terms determined by four-dimensional cuts in two all-multiplicity two-loop anomalous superamplitudes. This result provides the first two-loop n-point gravity amplitude, up to a class of undetermined rational terms, which are absent at four points. We show that a recently proposed finite counterterm cancels these amplitudes to this order. We argue that the counterterm does not spoil the three-loop finiteness of anomalous amplitudes in the N=4 theory.
   number_of_pages: 5
-- title: "Bootstrapping two-loop Feynman integrals for planar \\({\\cal N}=4\\) sYM"
+- title: "Bootstrapping two-loop Feynman integrals for planar \\({\\cal N}=4\\) SYM"
   arxivnumber: "1806.06072"
   arxiv_categories: [hep-th]
   doi: "10.1007/JHEP10(2018)059"

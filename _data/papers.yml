@@ -17,7 +17,7 @@
   preprint_date: "2026-12-02"
   texkey: "Parra-Martinez:2026uul"
   abstract: "Schwarzschild black holes have zero static Love numbers at linear and quadratic order and a spurionic symmetry of the time-independent sector of General Relativity explains their naturalness and the absence of running. If in addition the response is analytic in the mass around $M=0$, the same argument implies their vanishing. A nonzero cubic Love number was recently reported for pure octupolar ($\\ell=3$) tides, at 15th post-Newtonian (PN) order, and attributed to a breaking of the symmetry by the imposed boundary condition: regularity at the horizon. We show that the symmetry is not broken by the boundary condition, which is mapped to itself. Instead, the boundary condition can be non-analytic in $M$, which leads to non-vanishing Love numbers compatible with the symmetry. We discuss how the selection rules explain why such an effect can enter only starting from cubic order. Furthermore, exploiting the symmetry, we are able to reduce the computation of this response to a single integral of the cubic source over the black-hole interior, which we are able to evaluate in closed form for general multipoles. This confirms the 15PN result and extends it to general cubic Love numbers in the electric sector, including the three leading operators coupling two $\\ell=2$ and two $\\ell=3$ fields, which enter at 13PN. Interestingly, these leading tides have a non-generic perfect-square structure, with positive coefficient. All cubic Love numbers not forced to vanish by axisymmetry are nonzero and of natural size."
-  number_of_pages: 5
+  number_of_pages: 20
 - title: Non-invertible symmetry in the soft limit
   arxivnumber: "2612.02614"
   arxiv_categories: [hep-th]
@@ -762,7 +762,7 @@
   texkey: "Bern:2019isl"
   abstract: We compute the anomalous two-loop four-point amplitudes in N=4 pure supergravity, using unitarity and the double-copy construction. We also present all terms determined by four-dimensional cuts in two all-multiplicity two-loop anomalous superamplitudes. This result provides the first two-loop n-point gravity amplitude, up to a class of undetermined rational terms, which are absent at four points. We show that a recently proposed finite counterterm cancels these amplitudes to this order. We argue that the counterterm does not spoil the three-loop finiteness of anomalous amplitudes in the N=4 theory.
   number_of_pages: 5
-- title: "Bootstrapping two-loop Feynman integrals for planar \\({\\cal N}=4\\) SYM"
+- title: "Bootstrapping two-loop Feynman integrals for planar \\({\\cal N}=4\\) sYM"
   arxivnumber: "1806.06072"
   arxiv_categories: [hep-th]
   doi: "10.1007/JHEP10(2018)059"

@@ -478,7 +478,8 @@ footer .wrap {
   .links { grid-row: 2; grid-column: 1/-1; justify-content: space-between; gap: 5px; width: 100% }
   nav.wrap, .links { font-size: clamp(13px, 3.2vw, 15px) }
   .site-name { font-size: clamp(18px, 4.84vw, 21px) }
-  .cv { color: var(--a); gap: .25em; grid-column: 2; grid-row: 1 }
+  .cv { color: var(--a); min-width: 24px; justify-content: end; grid-column: 2; grid-row: 1 }
+  .cv > span { display: none }
 }
 @media (max-width: 620px) {
   /* Keep the original two rows of three on phones and swipe by six topics. */

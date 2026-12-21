@@ -226,23 +226,11 @@ body:not([data-view="home"]) .plates {
 .library > a small { font-weight: 400; font-size: 15px; color: var(--muted); display: block; margin-top: 5px }
 
 /* About */
-.about-profile {
-  display: grid;
-  grid-template-columns: minmax(0, 1.14fr) minmax(0, 1fr);
-  align-items: start;
-  gap: 6%;
-  margin-bottom: 32px;
-}
+.about-profile, .about-photo { margin-bottom: clamp(24px, 3vw, 32px) }
 .about-photo {
+  display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 1;
-  object-fit: cover;
-  object-position: 70% center;
-}
-@media (max-width: 760px) {
-  .about-profile { grid-template-columns: 1fr; gap: 24px; margin-bottom: 24px }
-  .about-photo { grid-row: 1; aspect-ratio: auto }
 }
 
 /* Footer */

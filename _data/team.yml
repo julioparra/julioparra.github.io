@@ -25,6 +25,10 @@
   members:
     - Gianfranco Colone
 
+- group: Long-term visitors
+  members:
+    - Asaad Elkhidir
+
 - group: Former members
   former: true
   members:
@@ -34,8 +38,3 @@
     - name: Samson Ling
       role: Undergraduate student, UBC
       position: PhD student, Simon Fraser University
-
-- group: Visitors
-  tab: visitors
-  members:
-    - Asaad Elkhidir

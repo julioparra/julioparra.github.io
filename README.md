@@ -39,7 +39,7 @@ In `_data/team.yml`, replace `members: []` with a list of names. Repeat this str
     - Another Name
 ```
 
-The Visitors tab at `/team/visitors/` lists groups marked `tab: visitors`. Add visiting researchers to the Visitors list in the same file.
+Add long-term visitors to the `Long-term visitors` group in the same file. They appear on the Team page above former members.
 
 Current members and visitors have circular placeholders with their initials. To replace one, put a portrait in `images/team/` with the lowercase, hyphenated name as its filename, for example `sara-maggio.jpg` or `vincent-fuhai-he.webp`. Jekyll picks it up at build time. Use one image per person.
 

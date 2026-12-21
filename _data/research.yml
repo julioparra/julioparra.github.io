@@ -12,18 +12,6 @@
     - { title: Vanishing black-hole tides, arxiv: "2510.20694" }
     - { title: Gravitational Raman scattering, arxiv: "2602.06951" }
 
-- id: memory
-  title: Gravitational memory
-  illustration: gravitational-memory
-  position: 4
-  alt: A circle of small dots shifts into a tilted ellipse of larger dots.
-  caption: A wave leaves a lasting change in the separation of freely falling particles. Dotted lines show the displacement.
-  description: >-
-    What remains after a gravitational wave passes? I study how the radiation emitted in a close encounter can itself contribute to a permanent change in the separation of freely falling bodies.
-  reading:
-    - { title: Nonlinear gravitational memory, arxiv: "2506.20733" }
-    - { title: Tails in gravitational waveforms, arxiv: "2504.07862" }
-
 - id: scattering
   title: Scattering amplitudes
   illustration: scattering-amplitudes
@@ -39,7 +27,7 @@
 - id: radiation
   title: Gravitational radiation
   illustration: gravitational-radiation
-  position: 5
+  position: 3
   alt: Continuous spiral bands of alternating color radiate from an orbiting pair.
   caption: Two orbiting bodies radiate gravitational waves. The alternating bands trace the two signs of a quadrupole wave.
   description: >-
@@ -51,7 +39,7 @@
 - id: braiding
   title: Topological Quantum Field Theory
   illustration: topological-quantum-field-theory
-  position: 3
+  position: 4
   alt: Three strands exchange neighbors in the order one, two, one on the left and two, one, two on the right. All crossings have the same handedness.
   caption: The Yang–Baxter relation shows how two sequences of exchanges produce the same braid. Gaps mark the strand passing underneath.
   description: >-
@@ -59,6 +47,18 @@
   reading:
     - { title: The Anyon Atlas, arxiv: "2610.25439" }
     - { title: Explore the atlas, url: "https://www.anyonatlas.org/" }
+
+- id: memory
+  title: Gravitational memory
+  illustration: gravitational-memory
+  position: 5
+  alt: A circle of small dots shifts into a tilted ellipse of larger dots.
+  caption: A wave leaves a lasting change in the separation of freely falling particles. Dotted lines show the displacement.
+  description: >-
+    What remains after a gravitational wave passes? I study how the radiation emitted in a close encounter can itself contribute to a permanent change in the separation of freely falling bodies.
+  reading:
+    - { title: Nonlinear gravitational memory, arxiv: "2506.20733" }
+    - { title: Tails in gravitational waveforms, arxiv: "2504.07862" }
 
 - id: worldsheet
   title: String theory

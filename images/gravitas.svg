@@ -1,20 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="571" height="136" viewBox="0 -29 571 136">
+<svg xmlns="http://www.w3.org/2000/svg" width="587" height="136" viewBox="0 -29 587 136">
   <title>GravitaS</title>
   <g fill="#48233c">
     <path d="M88.5 13.5C79.1 4.1 66.8 0 53 0C23.6 0 2 22.1 2 52C2 81.9 24.7 104 53 104C79 104 98 86 98 64C98 39 71 25 50 50L54 55C74 37 88 49 88 64C88 80 74 94 53 94C29.1 94 12 76 12 52C12 28 28.1 10 53 10C65 10 74 14 81.5 20.5Z"/>
-    <circle cx="53" cy="52" r="9.35"/>
+    <circle cx="53" cy="52" r="13"/>
   </g>
   <g fill="none" stroke="#48233c" stroke-width="10">
     <path d="M116 33V103M116 67C116 46 129 33 148 33"/>
     <circle cx="191" cy="68" r="31"/>
     <path d="M222 33V103"/>
-    <path d="M236 33H247L271 91L295 33H306L275.5 103H266.5Z" fill="#48233c" stroke="none"/>
-    <path d="M324 38V103"/>
-    <path d="M370 8V81C370 97 380 103 397 96"/>
-    <circle cx="442" cy="68" r="31"/>
-    <path d="M473 33V103"/>
-    <path d="M560 18C553 10 542 5 529 5C513 5 501 14 501 28C501 57 561 44 561 75C561 89 548 99 531 99C516 99 504 93 496 83"/>
+    <!-- Hyperbolic flyby -->
+    <path d="M240 33C250.3 58.49 257.38 74.24 262.9 83.94C268.43 93.65 272.79 98 277 98C281.21 98 285.57 93.65 291.1 83.94C296.62 74.24 303.7 58.49 314 33" stroke-width="9.8"/>
+    <path d="M340 38V103"/>
+    <path d="M386 8V81C386 97 396 103 413 96"/>
+    <circle cx="458" cy="68" r="31"/>
+    <path d="M489 33V103"/>
+    <path d="M576 18C569 10 558 5 545 5C529 5 517 14 517 28C517 57 577 44 577 75C577 89 564 99 547 99C532 99 520 93 512 83"/>
   </g>
-  <circle cx="324" cy="2" r="10.4" fill="#48233c"/>
-  <ellipse cx="324" cy="2" rx="72" ry="21" transform="rotate(10 324 2)" fill="none" stroke="#48233c" stroke-width="6.5"/>
+  <!-- The orbit around the i also crosses the t. -->
+  <circle cx="340" cy="2" r="10.4" fill="#48233c"/>
+  <ellipse cx="347" cy="2" rx="61" ry="21" transform="rotate(10 347 2)" fill="none" stroke="#48233c" stroke-width="6.5"/>
 </svg>

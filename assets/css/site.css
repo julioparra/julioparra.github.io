@@ -46,7 +46,15 @@ nav.wrap {
 nav.wrap, .links { gap: clamp(20px, 2.6vw, 43px) }
 .links { display: flex; align-items: baseline }
 .links a { white-space: nowrap }
-.links .erc-mark { width: 1.65em; height: auto; margin-left: .35em; vertical-align: -.5em }
+/* Keep the menu mark above the two lines of type in the source PNG. */
+.links .erc-mark {
+  width: 1.65em;
+  height: 1.22em;
+  object-fit: cover;
+  object-position: center top;
+  margin-left: .35em;
+  vertical-align: -.25em;
+}
 .links [aria-current] { text-decoration: underline; text-underline-offset: 6px; color: var(--a) }
 .site-name {
   font-size: clamp(20px, 1.62vw, 24px);

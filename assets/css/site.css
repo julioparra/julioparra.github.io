@@ -228,21 +228,25 @@ body:not([data-view="home"]) .plates {
 /* About */
 .about-layout {
   display: grid;
-  grid-template-columns: minmax(0, 2.2fr) minmax(15rem, 1fr);
-  gap: clamp(32px, 4vw, 56px);
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: clamp(24px, 3vw, 32px);
   align-items: start;
-}
-.about-profile p { text-wrap: pretty }
-.about-contact .desc h2 { margin-top: 0 }
-.about-contact > a { margin-top: 24px }
-@media (max-width: 780px) {
-  .about-layout { grid-template-columns: minmax(0, 1fr) }
 }
 .about-photo {
   display: block;
-  margin-bottom: clamp(24px, 3vw, 32px);
   width: 100%;
   height: auto;
+}
+.about-layout .about-profile { grid-column: 1 / -1; max-width: none }
+.about-profile p { text-wrap: pretty }
+.about-contact .desc h2 { margin-top: 0 }
+.about-contact > a { margin-top: 24px }
+@media (min-width: 781px) {
+  .about-layout {
+    grid-template-columns: minmax(0, 2.2fr) minmax(15rem, 1fr);
+    column-gap: clamp(32px, 4vw, 56px);
+  }
+  .about-contact { grid-area: 1 / 2 }
 }
 
 /* Footer */

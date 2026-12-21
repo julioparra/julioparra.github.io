@@ -1,6 +1,6 @@
 .publications .tools:not([hidden]) {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) max-content minmax(0, 255px) max-content;
+  grid-template-columns: minmax(0, 1fr) max-content minmax(0, 275px) max-content;
   gap: 9px;
   margin-bottom: 16px;
 }
@@ -59,4 +59,8 @@
 @media (max-width: 515px) {
   .publications .tools:not([hidden]) { grid-template-columns: minmax(0, 1fr) max-content; gap: 8px; }
   .publications .tools button { grid-column: 2; grid-row: 2 / 4; }
+}
+@media (max-width: 360px) {
+  .publications .tools button { grid-row: 2 }
+  .publications .tools #area { grid-column: 1 / -1; grid-row: 3 }
 }

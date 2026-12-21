@@ -20,7 +20,7 @@
     <div>
       <h2>
         {% if include.link_titles and talk.link %}
-          <a href="{{ talk.link | escape }}">{{ heading | escape }} <span aria-hidden="true">↗</span></a>
+          <a href="{{ talk.link | escape }}">{{ heading | escape }}&nbsp;<span aria-hidden="true">↗</span></a>
         {% else %}
           {{ heading | escape }}
         {% endif %}

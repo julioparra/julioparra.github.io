@@ -45,6 +45,7 @@ nav.wrap {
   font-weight: 600;
 }
 nav.wrap, .links { gap: clamp(20px, 2.6vw, 43px) }
+nav.wrap a { min-height: 24px }
 .links { display: flex; align-items: baseline }
 .links a { white-space: nowrap }
 /* Keep the menu mark above the two lines of type in the source PNG. */
@@ -222,6 +223,7 @@ body:not([data-view="home"]) .plates {
 }
 .more span { font-size: 1.1em; line-height: 1 }
 .more:hover, .more:focus-visible { background: var(--a); color: white; border-color: var(--a); text-decoration: none }
+.more:focus-visible { outline-color: var(--a) }
 .row { align-items: flex-start; gap: 18px; border-bottom: 1px solid var(--rule); padding: 17px 0 }
 .row h3 { line-height: 1.36; letter-spacing: -.018em; font-weight: 600; font-size: clamp(16px, 1.32vw, 20px) }
 .row .code, .row time {
@@ -373,7 +375,7 @@ footer .wrap {
 }
 
 @media (min-width: 950px) { .subjects { display: block } }
-@media (min-width: 781px) {
+@media (min-width: 681px) {
   @supports (grid-template-rows: subgrid) {
     .topic { display: grid; grid-row: span 4; grid-template-rows: subgrid }
     .topic p { align-self: start }
@@ -385,7 +387,7 @@ footer .wrap {
   .topic { grid-column: span 2 }
   .topic:nth-last-child(2):nth-child(3n+1) { grid-column: 2 / span 2 }
 }
-@media (min-width: 781px) and (max-width: 1040px) {
+@media (min-width: 681px) and (max-width: 1040px) {
   .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 5% }
   .topic:last-child:nth-child(odd) {
     grid-column: 1 / -1;
@@ -418,7 +420,7 @@ footer .wrap {
   nav.wrap, .links { font-size: 14px }
 }
 @media (max-width: 780px) {
-  .identity, .recent, .areas, .soft, .drawings figure { grid-template-columns: 1fr; gap: 0 }
+  .identity, .recent { grid-template-columns: 1fr; gap: 0 }
   .identity { gap: 13px; padding: 27px 0 }
   .bio { grid-column: 1 }
   .bio p { max-width: 59ch; font-size: 17px }
@@ -430,6 +432,12 @@ footer .wrap {
   .line { padding-bottom: 10px }
   .line h2 { font-size: 26px }
   footer .wrap { font-size: 13px }
+}
+@media (min-width: 681px) and (max-width: 920px) {
+  .drawings figure { grid-template-columns: 1.33fr 1fr; gap: 6%; margin-bottom: 5vw }
+}
+@media (max-width: 680px) {
+  .areas, .soft, .drawings figure { grid-template-columns: 1fr }
   .topic { margin-bottom: 36px }
   .topic h2 { font-size: 29px; max-width: 24ch }
   .topic p { max-width: 60ch }
@@ -438,11 +446,12 @@ footer .wrap {
   .drawings figure { margin-bottom: 36px }
 }
 @media (max-width: 880px) {
-  nav.wrap { grid-template-columns: 1fr auto; row-gap: 11px; padding: 16px 0 14px }
+  nav.wrap { grid-template-columns: 1fr auto; row-gap: 3px; padding: 12px 0 10px }
+  nav.wrap a { display: flex; align-items: center; min-height: 32px }
   .links { grid-row: 2; grid-column: 1/-1; justify-content: space-between; gap: 5px; width: 100% }
   nav.wrap, .links { font-size: clamp(13px, 3.2vw, 15px) }
   .site-name { font-size: clamp(18px, 4.84vw, 21px) }
-  .cv { color: var(--a); grid-column: 2; grid-row: 1 }
+  .cv { color: var(--a); gap: .25em; grid-column: 2; grid-row: 1 }
 }
 @media (max-width: 620px) {
   /* Keep the original two rows of three on phones and swipe by six topics. */
@@ -463,7 +472,7 @@ footer .wrap {
   .line h2 { font-size: clamp(21px, 6.42vw, 26px) }
   .more { font-size: clamp(13px, 3.54vw, 14px); padding: 7px 10px; gap: 6px; min-height: 38px }
 }
-@media (max-width: 490px) {
+@media (max-width: 500px) {
   nav.wrap { grid-template-columns: repeat(4, max-content); justify-content: space-between; column-gap: 0 }
   .links { display: contents }
   .links a { justify-self: start }
@@ -472,6 +481,7 @@ footer .wrap {
 }
 @media (max-width: 360px) {
   .herolinks a { font-size: 14px }
+  .recent .more { padding-inline: 8px; gap: 4px }
   nav.wrap, .links { font-size: 12px }
 }
 

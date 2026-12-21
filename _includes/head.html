@@ -9,9 +9,10 @@
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="icon" href="{{ '/favicon.png' | relative_url }}" type="image/png" sizes="32x32">
   <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml" sizes="any">
-  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  {% assign stylesheet_version = site.time | date: '%s' %}
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ stylesheet_version }}">
   {% if page.nav == 'publications' or page.nav == 'talks' or page.nav == 'team' or page.nav == 'gravitas' or page.nav == 'lectures' %}
-    <link rel="stylesheet" href="{{ '/assets/css/' | append: page.nav | append: '.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/' | append: page.nav | append: '.css' | relative_url }}?v={{ stylesheet_version }}">
   {% endif %}
   {% if page.nav == 'home' %}
     <script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>

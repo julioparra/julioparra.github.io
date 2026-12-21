@@ -93,3 +93,27 @@
   .former-members tbody th { grid-row: span 2 }
   .former-members td span { display: block; padding-bottom: 2px; font-size: 13px }
 }
+
+.collaborators { scroll-margin-top: 20px; align-items: baseline }
+.collaborators p { justify-self: end; font-size: 14px; color: var(--muted) }
+.collaborators ul {
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 18px;
+  gap: 0 3%;
+  font-size: 16px;
+}
+.collaborators li { align-items: baseline }
+.collaborators a { padding: 7px 0 }
+.collaborators a:hover, .collaborators a:focus-visible { color: var(--a) }
+@media (max-width: 930px) {
+  .collaborators ul { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+}
+@media (max-width: 760px) {
+  .collaborators { gap: 6px }
+  .collaborators p { justify-self: start }
+  .collaborators ul { margin-top: 4px }
+}
+@media (max-width: 640px) {
+  .collaborators ul { grid-template-columns: repeat(2, minmax(0, 1fr)); font-size: 15px }
+}

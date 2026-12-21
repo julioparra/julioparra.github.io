@@ -1,9 +1,7 @@
-# File order sets the Research page and the responsive strip on inner pages.
-# Only topics with a "position" appear in the homepage carousel, in numeric order.
+# File order sets the Research page, homepage carousel and compact illustration strips.
 - id: tides
   title: Black-hole tides
   illustration: black-hole-tides
-  position: 1
   alt: Short marks follow the tidal field around two symmetrically elongated black-hole horizons.
   caption: Each horizon stretches equally in both directions along the line joining the two black holes.
   description: >-
@@ -15,7 +13,6 @@
 - id: scattering
   title: Scattering amplitudes
   illustration: scattering-amplitudes
-  position: 2
   alt: Two bodies follow hyperbolic paths past one another between dashed asymptotes.
   caption: The solid curves trace the two paths. The dashed lines show the incoming and outgoing directions.
   description: >-
@@ -27,7 +24,6 @@
 - id: radiation
   title: Gravitational radiation
   illustration: gravitational-radiation
-  position: 3
   alt: Continuous spiral bands of alternating color radiate from an orbiting pair.
   caption: Two orbiting bodies radiate gravitational waves. The alternating bands trace the two signs of a quadrupole wave.
   description: >-
@@ -40,7 +36,6 @@
   title: Topological Quantum Field Theory
   filter: TQFT
   illustration: topological-quantum-field-theory
-  position: 4
   alt: Three strands exchange neighbors in the order one, two, one on the left and two, one, two on the right. All crossings have the same handedness.
   caption: The Yang–Baxter relation shows how two sequences of exchanges produce the same braid. Gaps mark the strand passing underneath.
   description: >-
@@ -52,7 +47,6 @@
 - id: memory
   title: Gravitational memory and tails
   illustration: gravitational-memory
-  position: 5
   alt: A circle of small dots shifts into a tilted ellipse of larger dots.
   caption: A wave leaves a lasting change in the separation of freely falling particles. Dotted lines show the displacement.
   description: >-
@@ -64,7 +58,6 @@
 - id: worldsheet
   title: String theory
   illustration: string-theory
-  position: 6
   alt: The inner arcs meet at each end of the opening in a torus. Two loops wind in different directions and meet once.
   caption: A closed string can sweep out a torus. One loop runs around the hole, the other around the tube. Dashes mark the hidden segment.
   description: >-

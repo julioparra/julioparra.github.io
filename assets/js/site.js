@@ -4,9 +4,11 @@
   const strip = document.getElementById('studies');
   const items = Array.from(strip.children);
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const twoRows = () => items[3].offsetTop !== items[0].offsetTop;
   function move(direction) {
     const end = strip.scrollWidth - strip.clientWidth;
-    const distance = items[1].offsetLeft - items[0].offsetLeft;
+    // The two-row layout snaps to groups of six.
+    const distance = twoRows() ? strip.clientWidth : items[1].offsetLeft - items[0].offsetLeft;
     let left = strip.scrollLeft + direction * distance;
     if (direction > 0 && strip.scrollLeft >= end - 1) left = 0;
     if (direction < 0 && strip.scrollLeft <= 1) left = end;
@@ -24,6 +26,6 @@
     const direction = event.key === 'ArrowRight' ? 1 : -1;
     const index = (items.indexOf(event.target) + direction + items.length) % items.length;
     items[index].focus({ preventScroll: true });
-    items[index].scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    items[index].scrollIntoView({ block: 'nearest', inline: twoRows() ? 'center' : 'nearest' });
   });
 })();

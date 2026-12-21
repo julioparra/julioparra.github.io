@@ -20,7 +20,16 @@
 .publications .tools button { color: var(--a); border-color: var(--a); font-weight: 600; }
 .publications .tools button:hover { background-color: var(--a); color: var(--bg); }
 .publications :focus-visible { outline: 2px solid var(--a); outline-offset: 3px; }
-.publications output { display: block; color: var(--muted); font-size: 15px; padding-bottom: 12px; }
+.publication-links {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  color: var(--muted);
+  font-size: 15px;
+  padding-bottom: 12px;
+}
+.publication-links a { color: var(--a); font-weight: 600; }
 .paper-entry {
   border-top: 1px solid var(--rule);
   padding: 22px 0;

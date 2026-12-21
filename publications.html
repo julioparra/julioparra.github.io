@@ -12,16 +12,11 @@ nav: publications
     <select id="area" aria-label="Research area"><option value="">All areas</option></select>
     <button type="button" id="clear">Clear</button>
   </div>
-  <output id="results" aria-live="polite">{{ site.data.papers.size }} papers</output>
+  <div class="publication-links">
+    <output id="results" aria-live="polite">{{ site.data.papers.size }} papers</output>
+    {% if site.data.coauthors.size > 0 %}
+      <a href="{{ '/team/' | relative_url }}#collaborators">Collaborators <span aria-hidden="true">→</span></a>
+    {% endif %}
+  </div>
   {% include paper-rows.html %}
-  {% if site.data.coauthors.size > 0 %}
-    <details class="coauthors">
-      <summary>Coauthors ({{ site.data.coauthors.size }})</summary>
-      <p>
-        {% for author in site.data.coauthors %}
-          <a href="{{ author.inspire_url | escape }}">{{ author.name | escape }}</a>{% unless forloop.last %}, {% endunless %}
-        {% endfor %}
-      </p>
-    </details>
-  {% endif %}
 </section>

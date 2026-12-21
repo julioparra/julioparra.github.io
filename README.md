@@ -19,7 +19,7 @@ Open [the local site](http://127.0.0.1:4001/). Restart the server after changing
 | --- | --- |
 | Introduction and featured lecture | `index.html`. The lecture name matches a record in `_data/talks.yml`. |
 | Team | Edit `_data/team.yml`. Empty groups are hidden and both groups and members follow file order. |
-| Research descriptions and reading lists | `_data/research.yml`. Each item has a stable link such as `/research/#tides`. File order controls the Research and Illustrations pages. The strip on other pages shows the first three to nine illustrated topics as space allows. Only topics with a `position` appear in the homepage carousel, in numeric order. |
+| Research descriptions and reading lists | `_data/research.yml`. Each item has a stable link such as `/research/#tides`. File order controls the Research and Illustrations pages and the homepage carousel, which includes every illustrated topic. The strip on other pages shows the first three to nine illustrated topics as space allows. |
 | Illustrations | Put a 3:2 SVG in `assets/illustrations/` and set the topic’s `illustration` to its filename without the extension. Omit the illustration field for a text section. |
 | Publication categories | Map each quoted arXiv ID in `_data/paper_topics.yml` to an `area` and a list of research panel IDs in `panels`. The first ID is the primary topic. Leave the list empty for work outside the panels. Unclassified papers appear under Other. |
 | Talks and lectures | Add a dated event to `_data/talks.yml`. Use `type: lectures` with a `video`, `notes` or `slides` URL to include it on Lectures. |
@@ -33,6 +33,8 @@ The homepage shows the latest four papers and the next three talks. An arrow rev
 The site uses the blue and plum palette on white. Retired color variants are kept in `_design/archive/`, outside the published site.
 
 ## Team
+
+The Collaborators section at the bottom of Team uses `_data/coauthors.yml` in order of most recent collaboration. The INSPIRE import updates the names and profile links automatically.
 
 In `_data/team.yml`, replace `members: []` with a list of names. Repeat this structure to add a new role.
 

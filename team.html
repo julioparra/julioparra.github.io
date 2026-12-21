@@ -51,4 +51,15 @@ description: Julio Parra-Martinez’s research group at the Institut des Hautes 
       </section>
     {% endif %}
   {% endfor %}
+  {% if site.data.coauthors.size > 0 %}
+    <section class="team-group collaborators" id="collaborators" aria-labelledby="collaborators-title">
+      <h2 id="collaborators-title">Collaborators</h2>
+      <p>Most recent collaborations first</p>
+      <ul role="list">
+        {% for author in site.data.coauthors %}
+          <li><a href="{{ author.inspire_url | escape }}">{{ author.name | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endif %}
 </section>

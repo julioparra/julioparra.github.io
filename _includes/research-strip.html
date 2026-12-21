@@ -1,9 +1,7 @@
 {% assign tiles = site.data.research | where_exp: "topic", "topic.illustration" %}
-{% if page.nav == 'home' %}
-  {% assign tiles = tiles | where_exp: "topic", "topic.position" | sort: "position" %}
-{% else %}
+{% unless page.nav == 'home' %}
   {% assign tiles = tiles | slice: 0, 9 %}
-{% endif %}
+{% endunless %}
 <div class="rail wrap" aria-label="Illustrated research topics" role="region">
   {% if page.nav == 'home' and tiles.size > 3 %}
     <button hidden type="button" class="step prev" aria-controls="studies" aria-label="Previous research illustrations">

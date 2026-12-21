@@ -11,7 +11,6 @@ description: Biography, CV and contact information for Julio Parra-Martinez at I
     <img class="about-photo" src="{{ '/images/julio.jpg' | relative_url }}" width="4608" height="2592"
          alt="{{ site.title | escape }} at a chalkboard">
     <div class="about-profile desc">
-      <img class="ihes-mark" src="{{ '/images/IHES-logo-3-filets.png' | relative_url }}" width="1320" height="1182" alt="">
       <p>I’m {{ site.title }}, a theoretical physicist and permanent professor at the <a href="https://www.ihes.fr/en/">Institut des Hautes Études Scientifiques</a> in Bures-sur-Yvette, France.
         I’m also a <a href="https://www.kias.re.kr/kias/people/faculty/listScholars.do?schoolsCd=P&amp;menuNo=401005">KIAS&nbsp;Scholar</a> and a Max&nbsp;Planck European Fellow at&nbsp;<a href="https://www.mpp.mpg.de/en/">MPP</a>.</p>
       <p>I studied at the Universitat de València, Imperial College London and the University of Cambridge, then earned my PhD in physics at UCLA in 2020 thanks to a Fulbright fellowship.
@@ -25,6 +24,7 @@ description: Biography, CV and contact information for Julio Parra-Martinez at I
         <p><a href="https://www.ihes.fr/en/directions/">Directions to IHES ↗</a></p>
       </div>
       <a href="{{ '/cv_short.pdf' | relative_url }}">Curriculum vitae <span>PDF ↗</span></a>
+      {% include institutes.html %}
     </section>
   </div>
 </section>

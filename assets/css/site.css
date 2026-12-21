@@ -171,7 +171,6 @@ body:not([data-view="home"]) .plates {
 }
 .ihes-mark { display: block; width: clamp(86px, 8.5vw, 118px); height: auto }
 .bio { grid-column: span 2; display: flex; align-items: center; gap: clamp(18px, 2vw, 32px) }
-.about-profile .ihes-mark { float: right; width: 100px; margin: 0 0 6px 24px }
 .bio p {
   max-width: 62ch;
   font-size: clamp(18px, 1.52vw, 23px);
@@ -182,7 +181,7 @@ body:not([data-view="home"]) .plates {
 }
 @media (max-width: 620px) {
   .bio { display: block }
-  .bio .ihes-mark, .about-profile .ihes-mark { float: right; width: 19vw; margin: 2px 0 6px 14px }
+  .bio .ihes-mark { float: right; width: 19vw; margin: 2px 0 6px 14px }
   .bio p { text-wrap: pretty }
 }
 .bio p a, .desc a { color: var(--a); text-decoration: underline; text-underline-offset: .16em }
@@ -313,6 +312,7 @@ body:not([data-view="home"]) .plates {
 .about-profile p { text-wrap: pretty }
 .about-contact .desc h2 { margin-top: 0 }
 .about-contact > a { margin-top: 24px }
+.about-contact .institutes { margin-top: 6px }
 @media (min-width: 781px) {
   .about-layout {
     grid-template-columns: minmax(0, 2.2fr) minmax(15rem, 1fr);

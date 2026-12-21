@@ -3,7 +3,7 @@ layout: default
 title: Illustrations
 nav: illustrations
 permalink: /illustrations/
-description: Illustrations of black-hole orbits, gravitational waves, quantum field theory, strings, soft theorems, Feynman integrals, causality and renormalization group flows.
+description: Illustrations of black-hole orbits, gravitational waves, quantum field theory, strings, soft theorems, Feynman integrals, causality bounds, renormalization group flows and supergravity.
 ---
 <section class="section wrap drawings">
   <h1>{{ page.title }}</h1>
@@ -13,7 +13,7 @@ description: Illustrations of black-hole orbits, gravitational waves, quantum fi
         {% include illustration.html topic=topic %}
         <figcaption>
           <h2>{{ topic.title | escape }}</h2>
-          <p>{{ topic.caption | escape }}</p>
+          <p>{{ topic.caption | escape }}{% if topic.source %} <a href="{{ topic.source | escape }}">{{ topic.source_label | escape }} ↗</a>{% endif %}</p>
           <a href="{{ '/research/' | relative_url }}#{{ topic.id }}">Research and papers →</a>
         </figcaption>
       </figure>

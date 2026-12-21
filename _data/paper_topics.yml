@@ -1,55 +1,57 @@
-# Editorial labels by arXiv identifier. The INSPIRE import leaves this file alone.
-"2612.17318": Gravity
-"2612.04246": Gravity
-"2612.02614": Symmetries
-"2611.24752": Anyons
-"2611.24753": Anyons
-"2611.18827": Gravity
-"2611.12836": Anyons
-"2610.25439": Anyons
-"2610.20452": Gravity
-"2610.20451": Gravity
-"2610.13514": Gravity
-"2609.25875": Gravity
-"2602.06951": Gravity
-"2511.15797": Gravity
-"2510.20694": Gravity
-"2510.00989": Quantum field theory
-"2507.21210": String theory
-"2506.20733": Gravity
-"2505.03566": Symmetries
-"2504.07862": Gravity
-"2501.17949": Gravity
-"2411.09016": Quantum field theory
-"2406.14770": Gravity
-"2403.12142": Effective field theory
-"2401.08752": Gravity
-"2308.14832": Effective field theory
-"2304.09200": Gravity
-"2301.11363": Symmetries
-"2205.01495": Gravity
-"2204.07130": Quantum field theory
-"2202.06972": Quantum field theory
-"2201.06602": Gravity
-"2201.05147": Quantum field theory
-"2112.10750": Gravity
-"2111.03045": Symmetries
-"2107.13557": Quantum field theory
-"2104.03957": Gravity
-"2101.07254": Gravity
-"2101.07255": Gravity
-"2010.08559": Gravity
-"2005.12917": Effective field theory
-"2005.04236": Gravity
-"2002.02459": Gravity
-"1911.11780": String theory
-"1910.05831": Effective field theory
-"1909.04777": Quantum field theory
-"1909.02003": Gravity
-"1908.04805": String theory
-"1905.05151": Gravity
-"1806.06072": Quantum field theory
-"1804.09311": Gravity
-"1712.03928": Gravity
-"1706.01486": Gravity
-"1703.08927": Gravity
+# Each entry pairs a publication filter with the IDs of its research panels.
+# The first panel is the primary one. Cross-list only substantial connections.
+# The INSPIRE import leaves this file alone.
+"2612.17318": { area: Gravity, panels: [extreme-mass-ratio-dynamics, radiation] }
+"2612.04246": { area: Gravity, panels: [tides, symmetries] }
+"2612.02614": { area: Symmetries, panels: [symmetries] }
+"2611.24752": { area: TQFT, panels: [braiding] }
+"2611.24753": { area: TQFT, panels: [braiding] }
+"2611.18827": { area: Gravity, panels: [memory, symmetries] }
+"2611.12836": { area: TQFT, panels: [braiding] }
+"2610.25439": { area: TQFT, panels: [braiding] }
+"2610.20452": { area: Gravity, panels: [radiation] }
+"2610.20451": { area: Gravity, panels: [extreme-mass-ratio-dynamics, radiation] }
+"2610.13514": { area: Gravity, panels: [radiation, scattering] }
+"2609.25875": { area: Gravity, panels: [tides, effective-field-theory] }
+"2602.06951": { area: Gravity, panels: [tides, effective-field-theory] }
+"2511.15797": { area: Gravity, panels: [scattering] }
+"2510.20694": { area: Gravity, panels: [tides, symmetries] }
+"2510.00989": { area: Gravity, panels: [scattering, radiation] }
+"2507.21210": { area: String theory, panels: [worldsheet] }
+"2506.20733": { area: Gravity, panels: [memory, radiation] }
+"2505.03566": { area: Symmetries, panels: [symmetries] }
+"2504.07862": { area: Gravity, panels: [memory, radiation] }
+"2501.17949": { area: Gravity, panels: [causality, effective-field-theory] }
+"2411.09016": { area: Quantum field theory, panels: [scattering] }
+"2406.14770": { area: Gravity, panels: [extreme-mass-ratio-dynamics, scattering, effective-field-theory] }
+"2403.12142": { area: Effective field theory, panels: [symmetries, effective-field-theory] }
+"2401.08752": { area: Gravity, panels: [tides, effective-field-theory] }
+"2308.14832": { area: Gravity, panels: [extreme-mass-ratio-dynamics, effective-field-theory] }
+"2304.09200": { area: Gravity, panels: [extreme-mass-ratio-dynamics, scattering] }
+"2301.11363": { area: Symmetries, panels: [symmetries] }
+"2205.01495": { area: Gravity, panels: [causality] }
+"2204.07130": { area: Quantum field theory, panels: [scattering] }
+"2202.06972": { area: Quantum field theory, panels: [symmetries, scattering] }
+"2201.06602": { area: Gravity, panels: [causality, effective-field-theory] }
+"2201.05147": { area: Quantum field theory, panels: [scattering] }
+"2112.10750": { area: Gravity, panels: [memory, scattering] }
+"2111.03045": { area: Symmetries, panels: [symmetries] }
+"2107.13557": { area: Conformal field theory, panels: [] }
+"2104.03957": { area: Gravity, panels: [radiation, scattering, supergravity] }
+"2101.07254": { area: Gravity, panels: [scattering] }
+"2101.07255": { area: Gravity, panels: [radiation, feynman-integrals] }
+"2010.08559": { area: Gravity, panels: [tides, scattering] }
+"2005.12917": { area: Effective field theory, panels: [effective-field-theory] }
+"2005.04236": { area: Gravity, panels: [scattering, supergravity, feynman-integrals] }
+"2002.02459": { area: Gravity, panels: [scattering, supergravity] }
+"1911.11780": { area: String theory, panels: [worldsheet] }
+"1910.05831": { area: Effective field theory, panels: [effective-field-theory] }
+"1909.04777": { area: Quantum field theory, panels: [feynman-integrals] }
+"1909.02003": { area: Supergravity, panels: [supergravity] }
+"1908.04805": { area: String theory, panels: [worldsheet] }
+"1905.05151": { area: Supergravity, panels: [supergravity] }
+"1806.06072": { area: Quantum field theory, panels: [feynman-integrals] }
+"1804.09311": { area: Supergravity, panels: [supergravity] }
+"1712.03928": { area: Supergravity, panels: [supergravity] }
+"1706.01486": { area: Supergravity, panels: [supergravity] }
+"1703.08927": { area: Supergravity, panels: [supergravity] }

@@ -1,5 +1,5 @@
 <div class="reading">
-  {% for work in include.reading %}
+  {% for work in include.topic.reading %}
     {% if work.arxiv %}
       {% assign target = 'https://arxiv.org/abs/' | append: work.arxiv %}
     {% else %}
@@ -7,4 +7,11 @@
     {% endif %}
     <a href="{{ target | escape }}"><span>{{ work.title | escape }}</span><span aria-hidden="true">↗</span></a>
   {% endfor %}
+  {% assign panel_papers = site.data.papers | where_exp: "paper", "site.data.paper_topics[paper.arxivnumber].panels contains include.topic.id" %}
+  {% if panel_papers.size > 0 %}
+    {% assign filter = include.topic.filter | default: include.topic.title %}
+    <a class="topic-papers" href="{{ '/publications/' | relative_url }}?area={{ filter | url_encode }}" aria-label="All papers on {{ include.topic.title | escape }}">
+      <span>All {{ panel_papers.size }} papers</span><span aria-hidden="true">→</span>
+    </a>
+  {% endif %}
 </div>

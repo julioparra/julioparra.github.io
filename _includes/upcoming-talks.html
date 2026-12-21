@@ -5,17 +5,21 @@
     <a class="more" id="view-talks" href="{{ '/talks/' | relative_url }}">View talks <span aria-hidden="true">→</span></a>
   </div>
   {% for talk in upcoming_talks limit: 3 %}
-    {% assign year = talk.date | date: '%Y' %}
-    {% assign year_suffix = year | prepend: ' ' %}
-    {% assign venue = '' | split: ',' | push: talk.institution | push: talk.location | compact | uniq | join: ' · ' | strip %}
-    <div class="row">
-      <time datetime="{{ talk.date | date: '%Y-%m-%d' }}">{{ talk.date | date: '%d %b' }}</time>
-      <div>
-        <h3>{{ talk.title | default: talk.name | remove: year_suffix | replace: 'HEP-Seminar', 'HEP Seminar' | escape }}</h3>
-        <p>{% if venue != empty %}{{ venue | replace: 'Sao Paulo', 'São Paulo' | escape }}, {% endif %}{{ year }}</p>
-      </div>
-    </div>
+    {% include upcoming-talk-row.html talk=talk %}
   {% else %}
     <p>No upcoming talks are scheduled.</p>
   {% endfor %}
+  {% if upcoming_talks.size > 3 %}
+    <details>
+      <summary>
+        <span class="visually-hidden">More upcoming talks</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M12 3v17M5 13l7 7 7-7"/>
+        </svg>
+      </summary>
+      {% for talk in upcoming_talks offset: 3 %}
+        {% include upcoming-talk-row.html talk=talk %}
+      {% endfor %}
+    </details>
+  {% endif %}
 </section>

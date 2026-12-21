@@ -3,7 +3,7 @@ layout: default
 title: Research
 nav: research
 permalink: /research/
-description: Research on black-hole dynamics, gravitational waves, scattering amplitudes, effective field theory, topological quantum field theory, strings and symmetries.
+description: Research on black-hole dynamics, gravitational waves, scattering amplitudes, effective field theory, topological quantum field theory, strings, symmetries and supergravity.
 ---
 <section class="section wrap">
   <h1>{{ page.title }}</h1>
@@ -16,7 +16,7 @@ description: Research on black-hole dynamics, gravitational waves, scattering am
           </a>
           <h2>{{ topic.title | escape }}</h2>
           <p>{{ topic.description | escape }}</p>
-          {% include reading.html reading=topic.reading %}
+          {% include reading.html topic=topic %}
         </article>
       {% endif %}
     {% endfor %}
@@ -28,7 +28,7 @@ description: Research on black-hole dynamics, gravitational waves, scattering am
           <h2>{{ topic.title | escape }}</h2>
           <p>{{ topic.description | escape }}</p>
         </div>
-        {% include reading.html reading=topic.reading %}
+        {% include reading.html topic=topic %}
       </article>
     {% endunless %}
   {% endfor %}

@@ -7,9 +7,9 @@
   alt: Short marks follow the tidal field around two symmetrically elongated black-hole horizons.
   caption: Each horizon stretches equally in both directions along the line joining the two black holes.
   description: >-
-    How does a black hole respond to a companion’s gravitational field? I study the symmetries behind the vanishing of static tidal Love numbers and how scattering reveals tidal effects.
+    How does a black hole respond to a companion’s gravity? I study when symmetries force tidal Love numbers to vanish and how nonlinear and quantum effects change that response.
   reading:
-    - { title: Vanishing black-hole tides, arxiv: "2510.20694" }
+    - { title: Cubic Love numbers, arxiv: "2612.04246" }
     - { title: Gravitational Raman scattering, arxiv: "2602.06951" }
 
 - id: scattering
@@ -19,10 +19,10 @@
   alt: Two bodies follow hyperbolic paths past one another between dashed asymptotes.
   caption: The solid curves trace the two paths. The dashed lines show the incoming and outgoing directions.
   description: >-
-    How much do two black holes deflect one another? I use scattering amplitudes to describe their motion and connect the physics of particle collisions to the dynamics of binary systems.
+    How much do two black holes deflect one another? I develop methods for computing scattering amplitudes and use them to connect particle collisions to the dynamics of binary systems.
   reading:
     - { title: Amplitudes and binary dynamics, arxiv: "2101.07254" }
-    - { title: Extreme mass ratios and scattering, arxiv: "2406.14770" }
+    - { title: Classical observables from causal response, arxiv: "2411.09016" }
 
 - id: radiation
   title: Gravitational radiation
@@ -38,6 +38,7 @@
 
 - id: braiding
   title: Topological Quantum Field Theory
+  filter: TQFT
   illustration: topological-quantum-field-theory
   position: 4
   alt: Three strands exchange neighbors in the order one, two, one on the left and two, one, two on the right. All crossings have the same handedness.
@@ -49,13 +50,13 @@
     - { title: Explore the atlas, url: "https://www.anyonatlas.org/" }
 
 - id: memory
-  title: Gravitational memory
+  title: Gravitational memory and tails
   illustration: gravitational-memory
   position: 5
   alt: A circle of small dots shifts into a tilted ellipse of larger dots.
   caption: A wave leaves a lasting change in the separation of freely falling particles. Dotted lines show the displacement.
   description: >-
-    What remains after a gravitational wave passes? I study how the radiation emitted in a close encounter can itself contribute to a permanent change in the separation of freely falling bodies.
+    What remains after a burst of gravitational waves? I study the lasting displacement called memory and the tails that arise when waves scatter off spacetime curvature.
   reading:
     - { title: Nonlinear gravitational memory, arxiv: "2506.20733" }
     - { title: Tails in gravitational waveforms, arxiv: "2504.07862" }
@@ -74,6 +75,7 @@
 
 - id: symmetries
   title: Symmetries and soft theorems
+  filter: Symmetries
   illustration: symmetries-and-soft-theorems
   alt: Two particles scatter. A wavy line representing a soft photon branches from one of the outgoing lines.
   caption: The wavy line represents a photon. As its energy approaches zero, symmetry relates the scattering amplitudes with and without that photon.
@@ -99,17 +101,16 @@
     - { title: Radiation from reverse unitarity, arxiv: "2101.07255" }
 
 - id: causality
-  title: Causality
+  title: Causality bounds
   illustration: causality
   alt: The past and future light cones meet at a single point, with dashed arcs marking the hidden sides.
   caption: The lower cone contains the events that can influence the central event. The upper cone contains the events it can influence in turn.
   description: >-
-    Which events can affect a measurement? I use causal response functions to calculate radiation from collisions and study how causality limits corrections to Einstein’s theory of gravity.
+    How far can gravity depart from Einstein’s theory? I use causality and unitarity to bound possible corrections to general relativity by studying how gravitons scatter.
   reading:
     - { title: Bounds on corrections to Einstein gravity, arxiv: "2201.06602" }
     - { title: Causality in higher dimensions, arxiv: "2205.01495" }
     - { title: Graviton loops and negativity, arxiv: "2501.17949" }
-    - { title: Causal response functions, arxiv: "2411.09016" }
 
 - id: extreme-mass-ratio-dynamics
   title: Extreme‑mass‑ratio dynamics
@@ -134,3 +135,17 @@
     - { title: The running of tidal couplings, arxiv: "2401.08752" }
     - { title: Two-loop anomalous dimensions, arxiv: "2005.12917" }
     - { title: Selection rules for operator mixing, arxiv: "1910.05831" }
+
+- id: supergravity
+  title: Supergravity
+  illustration: supergravity
+  alt: Six circular five-loop vacuum diagrams with different internal connections. Pale dots mark repeated propagators.
+  caption: These diagrams represent five-loop vacuum integrals. Each dot marks an extra power of a propagator. A gap at a crossing means the lines pass without joining.
+  source: https://arxiv.org/pdf/1804.09311#page=37
+  source_label: Figures 14, 20 and 21
+  description: >-
+    How does supersymmetry change gravity at high energies? I study which ultraviolet divergences cancel in multiloop amplitudes and how quantum effects can break classical symmetries.
+  reading:
+    - { title: Supergravity at five loops, arxiv: "1804.09311" }
+    - { title: Enhanced ultraviolet cancellations, arxiv: "1703.08927" }
+    - { title: Anomalous amplitudes at two loops, arxiv: "1905.05151" }

@@ -1,6 +1,6 @@
 .publications .tools:not([hidden]) {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) max-content max-content max-content;
+  grid-template-columns: minmax(0, 1fr) max-content minmax(0, 255px) max-content;
   gap: 9px;
   margin-bottom: 16px;
 }
@@ -42,12 +42,12 @@
 .paper-entry summary::marker { font-size: .77em; }
 .paper-entry details p { max-width: 78ch; margin: 10px 0; font-size: 15px; line-height: 1.6; }
 
-@media (max-width: 715px) {
+@media (max-width: 840px) {
   .publications .tools:not([hidden]) { grid-template-columns: max-content minmax(0, 1fr) max-content; }
   .publications .tools > * { padding: 8px; font-size: 14px; }
   .publications .tools input { grid-column: 1 / -1; font-size: 16px; }
 }
-@media (max-width: 420px) {
+@media (max-width: 515px) {
   .publications .tools:not([hidden]) { grid-template-columns: minmax(0, 1fr) max-content; gap: 8px; }
   .publications .tools button { grid-column: 2; grid-row: 2 / 4; }
 }

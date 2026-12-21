@@ -218,6 +218,21 @@ body:not([data-view="home"]) .plates {
 .events .row { justify-content: flex-start }
 .events time { min-width: 52px }
 .events p { font-size: 15px; color: var(--muted); margin-top: 3px }
+.events summary {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: 0 auto;
+  color: var(--a);
+  cursor: pointer;
+  list-style: none;
+}
+.events summary::-webkit-details-marker { display: none }
+.events summary:hover { color: var(--ink) }
+.events details[open] { position: relative; padding-bottom: 44px }
+.events details[open] summary { position: absolute; inset: auto 0 0 }
+.events details[open] svg { transform: rotate(180deg) }
 .feature { border-top: 1px solid var(--rule); padding: 50px 0 }
 .feature .wrap { display: grid; grid-template-columns: 1.4fr 1fr; gap: 9%; align-items: center }
 .sub { font: bold 12px/1.4 var(--face); letter-spacing: .07em; text-transform: uppercase; margin-bottom: 13px; color: var(--a) }
@@ -239,6 +254,7 @@ body:not([data-view="home"]) .plates {
 .topic:target h2, .soft:target h2 { color: var(--a) }
 .topic p { font-size: clamp(16px, 1.24vw, 19px); line-height: 1.48; margin-bottom: 24px }
 .reading { margin-top: auto }
+.reading .topic-papers { color: var(--ink) }
 .reading a, .library > a, .about-contact > a {
   border-top: 1px solid var(--rule);
   color: var(--a);

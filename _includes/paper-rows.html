@@ -17,10 +17,17 @@
       <span class="code">{{ id | escape }} <span aria-hidden="true">↗</span></span>
     </a>
   {% else %}
-    {%- assign topic = site.data.paper_topics[id] | default: 'Other' -%}
+    {%- assign classification = site.data.paper_topics[id] -%}
+    {%- assign topic = classification.area | default: 'Other' -%}
     <article class="paper-entry" data-year="{{ paper.preprint_date | date: '%Y' }}" data-topic="{{ topic | escape }}" data-arxiv="{{ id | escape }}">
       <div class="when">
-        {% if paper.preprint_date %}<time datetime="{{ paper.preprint_date | escape }}">{{ paper.preprint_date | date: '%b %Y' }}</time> &nbsp;·&nbsp; {% endif %}{{ topic | escape }}
+        {% if paper.preprint_date %}<time datetime="{{ paper.preprint_date | escape }}">{{ paper.preprint_date | date: '%b %Y' }}</time> &nbsp;·&nbsp; {% endif %}
+        {%- for panel_id in classification.panels -%}
+          {%- assign panel = site.data.research | where: 'id', panel_id | first -%}
+          {% unless forloop.first %} · {% endunless %}<a href="{{ '/research/' | relative_url }}#{{ panel_id | escape }}" title="{{ panel.title | escape }}">{{ panel.filter | default: panel.title | escape }}</a>
+        {%- else -%}
+          {{ topic | escape }}
+        {%- endfor -%}
       </div>
       <h2><a href="{{ url | escape }}">{{ title | escape }}</a></h2>
       <div class="by">

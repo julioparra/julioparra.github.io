@@ -7,13 +7,17 @@ description: Biography, CV and contact information for Julio Parra-Martinez at I
 ---
 <section class="section wrap library">
   <h1>{{ page.title }}</h1>
-  <div class="desc">
-    <p>I’m {{ site.title }}, a theoretical physicist and permanent professor at the <a href="https://www.ihes.fr/en/">Institut des Hautes Études Scientifiques</a> in Bures-sur-Yvette, France.</p>
-    <p>My <a href="{{ '/research/' | relative_url }}">research</a> spans quantum field theory, scattering amplitudes and gravitation, as well as effective field theories and string theory.</p>
-    <h2 id="contact">Contact</h2>
-    <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-    <p>Office 0N5, IHES<br>35 route de Chartres<br>91440 Bures-sur-Yvette, France</p>
-    <p><a href="https://www.ihes.fr/en/directions/">Directions to IHES ↗</a></p>
+  <div class="about-profile">
+    <div class="desc">
+      <p>I’m {{ site.title }}, a theoretical physicist and permanent professor at the <a href="https://www.ihes.fr/en/">Institut des Hautes Études Scientifiques</a> in Bures-sur-Yvette, France.</p>
+      <p>My <a href="{{ '/research/' | relative_url }}">research</a> spans quantum field theory, scattering amplitudes and gravitation, as well as effective field theories and string theory.</p>
+      <h2 id="contact">Contact</h2>
+      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      <p>Office 0N5, IHES<br>35 route de Chartres<br>91440 Bures-sur-Yvette, France</p>
+      <p><a href="https://www.ihes.fr/en/directions/">Directions to IHES ↗</a></p>
+    </div>
+    <img class="about-photo" src="{{ '/images/julio.jpg' | relative_url }}" width="4608" height="2592"
+         alt="{{ site.title | escape }} at a chalkboard">
   </div>
   <a href="{{ '/cv_short.pdf' | relative_url }}">Curriculum vitae <span>PDF ↗</span></a>
 </section>

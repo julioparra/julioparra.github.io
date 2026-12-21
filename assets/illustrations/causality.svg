@@ -1,6 +1,6 @@
 <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' width='600' height='400'>
 <title>Causality</title>
-<desc>Two light cones meet at a point. A line from a source inside the past cone leads to that point.</desc>
+<desc>The past and future light cones meet at a single point, with dashed arcs marking the hidden sides.</desc>
 <path fill='#48233c' d='M0 0h600v400H0z'/>
 <g transform="translate(300 200) rotate(10)">
 <path stroke='#96acb7' stroke-width='3.8' fill='none' stroke-linecap='butt' d='M0 0L174.86 -116.66A186 45 0 1 0 -174.86 -116.66Z'/>
@@ -17,8 +17,5 @@
 <path d="M116.57 77.77A124.0 30.0 0 0 0 -116.57 77.77" fill="none" stroke="#96acb7" stroke-width="1.8" opacity=".77" stroke-dasharray="6 6"/>
 <path stroke='#96acb7' stroke-width='2.5' fill='none' stroke-linecap='butt' d='M174.86 116.66A186.0 45.0 0 1 1 -174.86 116.66'/>
 <path d="M174.86 116.66A186.0 45.0 0 0 0 -174.86 116.66" fill="none" stroke="#96acb7" stroke-width="1.8" opacity=".77" stroke-dasharray="6 6"/>
-<path stroke='#d4e4bc' stroke-width='5.5' fill='none' stroke-linecap='butt' d='M0 0C-29 40 -59 63 -79 113'/>
-<circle cx='-79' cy='113' r='9' fill='#d4e4bc'/>
-<circle cx='0' cy='0' r='10.5' fill='#d4e4bc'/>
 </g>
 </svg>

@@ -101,7 +101,7 @@
 - id: causality
   title: Causality
   illustration: causality
-  alt: A curved line runs from a point inside the past light cone to the event where the two cones meet.
+  alt: The past and future light cones meet at a single point, with dashed arcs marking the hidden sides.
   caption: The lower cone contains the events that can influence the central event. The upper cone contains the events it can influence in turn.
   description: >-
     Which events can affect a measurement? I use causal response functions to calculate radiation from collisions and study how causality limits corrections to Einstein’s theory of gravity.

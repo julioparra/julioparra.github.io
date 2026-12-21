@@ -1,0 +1,33 @@
+grant: "101221094"
+
+# Each topic identifies an existing illustration and section on Research.
+aims:
+  - topic: tides
+    title: Scattering of waves
+    text: >-
+      We study how gravitational waves scatter off black holes and neutron stars.
+      This process, known as gravitational Raman scattering, helps us separate
+      universal effects of gravity from the tidal response of each object.
+  - topic: extreme-mass-ratio-dynamics
+    title: Extreme mass ratios
+    text: >-
+      When a small body passes close to a massive black hole, its own gravity
+      alters its path. We combine scattering amplitudes with gravitational
+      self-force theory to predict that motion in strong gravitational fields.
+  - topic: radiation
+    title: From flybys to inspirals
+    text: >-
+      We use effective field theory to relate the deflection and energy loss
+      in a single encounter to the evolution of a bound orbit. Our goal is
+      to predict the gravitational waves emitted as the two bodies spiral together.
+
+# Include only people and visits supported by this grant.
+researchers:
+  - name: Julio Parra-Martinez
+    role: Principal investigator
+  - name: Sara Maggio
+    role: Postdoctoral researcher
+  - name: Vincent He
+    role: PhD student
+visitors:
+  - Asaad Elkhidir

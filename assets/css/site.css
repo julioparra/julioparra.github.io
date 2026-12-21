@@ -304,7 +304,25 @@ body:not([data-view="home"]) .plates {
 
 /* Footer */
 footer { border-top: 1px solid var(--rule) }
-footer .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; font-size: 14px; padding: 26px 0 34px }
+footer .wrap, .footer-links, .footer-funding { display: flex; align-items: center }
+footer .wrap { justify-content: space-between; gap: 24px; font-size: 14px; padding: 24px 0 30px }
+.footer-links { flex-wrap: wrap; gap: 10px 22px }
+.footer-funding { gap: 22px; color: var(--muted) }
+.footer-funding p { max-width: 46ch; text-wrap: balance }
+.footer-funding a { font-weight: 600; color: var(--a) }
+.erc-logo { display: block; width: 166px; height: auto; flex: none }
+@media (max-width: 1150px) {
+  footer .wrap { align-items: start; flex-direction: column }
+  .footer-funding { flex-direction: row-reverse }
+  .footer-funding p { max-width: 55ch }
+}
+@media (max-width: 600px) {
+  .footer-funding { flex-direction: column-reverse; gap: 12px; align-items: start }
+  .footer-links { gap: 9px 16px }
+}
+@media (max-width: 490px) {
+  .footer-links { display: grid; grid-template-columns: repeat(2, max-content); column-gap: 24px }
+}
 
 @media (min-width: 950px) { .subjects { display: block } }
 @media (min-width: 781px) {
@@ -367,10 +385,10 @@ footer .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24
   .soft, .drawings figure { gap: 18px }
   .drawings figure { margin-bottom: 36px }
 }
-@media (max-width: 725px) {
+@media (max-width: 835px) {
   nav.wrap { grid-template-columns: 1fr auto; row-gap: 11px; padding: 16px 0 14px }
   .links { grid-row: 2; grid-column: 1/-1; justify-content: space-between; gap: 5px; width: 100% }
-  nav.wrap, .links { font-size: clamp(13px, 3.55vw, 15px) }
+  nav.wrap, .links { font-size: clamp(13px, 3.2vw, 15px) }
   .site-name { font-size: clamp(18px, 4.84vw, 21px) }
   .cv { color: var(--a); grid-column: 2; grid-row: 1 }
 }
@@ -392,6 +410,13 @@ footer .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24
 @media (max-width: 480px) {
   .line h2 { font-size: clamp(21px, 6.42vw, 26px) }
   .more { font-size: clamp(13px, 3.54vw, 14px); padding: 7px 10px; gap: 6px; min-height: 38px }
+}
+@media (max-width: 410px) {
+  nav.wrap { grid-template-columns: repeat(4, max-content); justify-content: space-between; column-gap: 0 }
+  .links { display: contents }
+  .links a { justify-self: start }
+  .site-name { grid-column: 1 / -1 }
+  .cv { grid-row: auto; grid-column: auto }
 }
 @media (max-width: 360px) {
   .herolinks a { font-size: 14px }

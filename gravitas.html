@@ -1,0 +1,64 @@
+---
+layout: default
+title: GravitaS
+nav: gravitas
+permalink: /gravitas/
+description: GravitaS is Julio Parra-Martinez’s ERC Starting Grant at IHES, studying how gravitational scattering can help predict the waves from inspiralling compact binaries.
+---
+{% assign project = site.data.gravitas %}
+<article class="section wrap library grant">
+  <div class="grant-heading">
+    <div>
+      <h1>{{ page.title }}</h1>
+      <p>The gravitational S-matrix: from theory to experiment</p>
+    </div>
+    {% include erc-logo.html %}
+  </div>
+
+  <div class="grant-intro">
+    <p>What can a single flyby tell us about two black holes spiraling toward each other? The gravitational <span>S-matrix</span> describes how particles and waves scatter under gravity. We use it to predict the signals that space-based detectors such as LISA could observe from binaries with very unequal masses.</p>
+    <p>I lead GravitaS at the <a href="https://www.ihes.fr/en/">Institut des Hautes Études Scientifiques</a> (IHES). The European Research Council (ERC) supports this work through a 2025 Starting Grant.</p>
+  </div>
+  <div class="grant-facts">
+    <span>September 2026 – August 2031</span>
+    <a href="https://cordis.europa.eu/project/id/{{ project.grant }}">Horizon Europe · Grant {{ project.grant }} <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <section class="grant-aims" aria-label="Research objectives">
+    {% for aim in project.aims %}
+      {% assign topic = site.data.research | where: 'id', aim.topic | first %}
+      <div>
+        <h2>
+          <a href="{{ '/research/' | relative_url }}#{{ topic.id }}">
+            {% include illustration.html topic=topic decorative=true %}
+            {{ aim.title | escape }} <span aria-hidden="true">→</span>
+          </a>
+        </h2>
+        <p>{{ aim.text | escape }}</p>
+      </div>
+    {% endfor %}
+  </section>
+
+  <section class="grant-people" aria-labelledby="grant-people">
+    <h2 id="grant-people">People supported by the grant</h2>
+    <div>
+      <h3>Research team</h3>
+      <ul role="list">
+        {% for person in project.researchers %}
+          <li>{{ person.name | escape }} <span>{{ person.role | escape }}</span></li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% if project.visitors.size > 0 %}
+      <div id="visitors">
+        <h3>Visitors</h3>
+        <ul role="list">
+          {% for name in project.visitors %}
+            <li>{{ name | escape }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    {% endif %}
+  </section>
+  <p class="grant-note">Funded by the European Union. The views and opinions expressed here are my own and do not necessarily represent those of the EU or the European Research Council Executive Agency. Neither the EU nor the granting authority is responsible for them.</p>
+</article>

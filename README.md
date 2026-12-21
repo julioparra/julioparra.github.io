@@ -18,6 +18,7 @@ Open [the local site](http://127.0.0.1:4001/). Restart the server after changing
 | Content | Where to edit |
 | --- | --- |
 | Introduction and featured lecture | `index.html`. The lecture name matches a record in `_data/talks.yml`. |
+| GravitaS | `gravitas.html` and `_data/gravitas.yml`. Add supported visitors to `visitors` and funded team members to `researchers`. Only these names appear on the grant page. |
 | Team | Edit `_data/team.yml`. Empty groups are hidden and both groups and members follow file order. |
 | Research descriptions and reading lists | `_data/research.yml`. Each item has a stable link such as `/research/#tides`. File order controls the Research and Illustrations pages and the homepage carousel, which includes every illustrated topic. The strip on other pages shows the first three to nine illustrated topics as space allows. |
 | Illustrations | Put a 3:2 SVG in `assets/illustrations/` and set the topic’s `illustration` to its filename without the extension. Omit the illustration field for a text section. |
@@ -31,6 +32,8 @@ Each research panel lists featured readings from `_data/research.yml`. The full 
 The homepage shows the latest four papers and the next three talks. An arrow reveals any additional upcoming talks. An event stays upcoming through its date in Paris. The Talks pages share a single schedule and link directly to the archive (`/talks/past/`), monthly view (`/talks/month/`) and recordings (`/talks/recordings/`).
 
 The site uses the blue and plum palette on white. Retired color variants are kept in `_design/archive/`, outside the published site.
+
+The project page and footer share the [official Horizon Europe logo](https://erc.europa.eu/support/logos) in `images/erc-eu.png` and the grant number from `_data/gravitas.yml`. See the [GravitaS grant record](https://cordis.europa.eu/project/id/101221094) and [ERC communication guidance](https://erc.europa.eu/manage-your-project/communicate-your-research).
 
 ## Team
 

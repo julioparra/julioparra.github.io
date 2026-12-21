@@ -5,7 +5,7 @@
   <a class="skip" href="#content">Skip to content</a>
   {% include header.html %}
   <main id="content" tabindex="-1">
-    {% unless page.nav == 'research' or page.nav == 'illustrations' %}
+    {% unless page.nav == 'research' or page.nav == 'illustrations' or page.nav == 'gravitas' %}
       {% include research-strip.html %}
     {% endunless %}
     {{ content }}

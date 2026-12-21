@@ -1,8 +1,14 @@
 <footer>
   <div class="wrap">
-    <a href="{{ '/about/' | relative_url }}#contact">About &amp; contact</a>
-    <a href="https://inspirehep.net/authors/1519679">INSPIRE ↗</a>
-    <a href="https://scholar.google.com/citations?user=oASELmIAAAAJ&amp;hl=en">Google Scholar ↗</a>
-    <a href="{{ '/illustrations/' | relative_url }}">Illustrations</a>
+    <div class="footer-links">
+      <a href="{{ '/about/' | relative_url }}#contact">About &amp; contact</a>
+      <a href="https://inspirehep.net/authors/1519679">INSPIRE ↗</a>
+      <a href="https://scholar.google.com/citations?user=oASELmIAAAAJ&amp;hl=en">Google Scholar ↗</a>
+      <a href="{{ '/illustrations/' | relative_url }}">Illustrations</a>
+    </div>
+    <div class="footer-funding">
+      <p>The European Research Council (ERC) supports my research through <a href="{{ '/gravitas/' | relative_url }}">GravitaS (grant&nbsp;{{ site.data.gravitas.grant }})</a>.</p>
+      {% include erc-logo.html %}
+    </div>
   </div>
 </footer>

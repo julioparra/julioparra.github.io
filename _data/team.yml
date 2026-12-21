@@ -1,0 +1,39 @@
+# Names and groups appear in the order listed. Empty groups stay hidden.
+- group: Group leader
+  members:
+    - Julio Parra-Martinez
+
+- group: Postdocs
+  members:
+    - Sara Maggio
+    - Ethan Torres
+    - Davide Usseglio
+    - Alessandro Podo
+
+- group: PhD students
+  members:
+    - Rachel Wang
+    - Nathan Castet
+    - Vincent (Fuhai) He
+    - Jonah Berean-Dutcher
+
+- group: Master’s students
+  members:
+    - Faneva Liantsoa Razafimahery
+
+- group: Undergraduate and summer students
+  members:
+    - Gianfranco Colone
+
+- group: Former members
+  members:
+    - Francesco Calisto
+    - Samson Ling
+
+- group: Students mentored at Caltech
+  members:
+    - Maria Derda
+    - Cyuan-Han Chang
+    - James Mangan
+    - Zander Moss
+    - Nabha Shah

@@ -18,6 +18,7 @@ Open [the local site](http://127.0.0.1:4001/). Restart the server after changing
 | Content | Where to edit |
 | --- | --- |
 | Introduction and featured lecture | `index.html`. The lecture name matches a record in `_data/talks.yml`. |
+| Team | Edit `_data/team.yml`. Empty groups are hidden and both groups and members follow file order. |
 | Research descriptions and reading lists | `_data/research.yml`. Each item has a stable link such as `/research/#tides`. File order controls the research page. The numbered positions control the illustration strip. |
 | Illustrations | Put a 3:2 SVG in `assets/illustrations/` and set the topic’s `illustration` to its filename without the extension. An optional matching file in `olive/` replaces it when someone chooses that palette. Omit the illustration field for a text section. |
 | Publication categories | Add the quoted arXiv identifier to `_data/paper_topics.yml`. New papers appear under Other until assigned a topic. |
@@ -26,6 +27,17 @@ Open [the local site](http://127.0.0.1:4001/). Restart the server after changing
 | Page structure and styling | `_layouts/default.html`, `_includes/` and `assets/css/` |
 
 The homepage shows the latest four papers and the next three talks. An event stays upcoming through its date in Paris. The Talks pages share a single schedule and link directly to the archive (`/talks/past/`), monthly view (`/talks/month/`) and recordings (`/talks/recordings/`).
+
+## Team
+
+In `_data/team.yml`, replace `members: []` with a list of names. Repeat this structure to add a new role.
+
+```yaml
+- group: PhD students
+  members:
+    - First Last
+    - Another Name
+```
 
 ## Automation
 

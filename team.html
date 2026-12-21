@@ -1,0 +1,22 @@
+---
+layout: default
+title: Team
+nav: team
+permalink: /team/
+description: Julio Parra-Martinez’s research group at the Institut des Hautes Études Scientifiques.
+---
+<section class="section wrap library team">
+  <h1>{{ page.title }}</h1>
+  {% for group in site.data.team %}
+    {% if group.members.size > 0 %}
+      <section class="team-group" id="{{ group.group | slugify }}">
+        <h2>{{ group.group | escape }}</h2>
+        <ul role="list">
+          {% for name in group.members %}
+            <li>{{ name | escape }}</li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endif %}
+  {% endfor %}
+</section>

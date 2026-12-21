@@ -320,3 +320,7 @@ footer .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24
 .coauthors { border-top: 1px solid var(--rule); padding: 20px 0 }
 .coauthors summary { font-weight: 600; cursor: pointer }
 .coauthors p { margin-top: 14px; font-size: 15px; line-height: 1.8; color: var(--a) }
+
+@media (max-width: 340px) {
+  .links { gap: 2px; letter-spacing: -.03em }
+}

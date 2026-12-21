@@ -36,7 +36,7 @@
 "2201.05147": { area: Quantum field theory, panels: [scattering] }
 "2112.10750": { area: Gravity, panels: [memory, scattering] }
 "2111.03045": { area: Symmetries, panels: [symmetries] }
-"2107.13557": { area: Conformal field theory, panels: [] }
+"2107.13557": { area: CFT, panels: [] }
 "2104.03957": { area: Gravity, panels: [radiation, scattering, supergravity] }
 "2101.07254": { area: Gravity, panels: [scattering] }
 "2101.07255": { area: Gravity, panels: [radiation, feynman-integrals] }

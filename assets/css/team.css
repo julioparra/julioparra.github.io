@@ -28,15 +28,16 @@
   line-height: 1.35;
   text-wrap: balance;
 }
-.team-group li { display: flex; align-items: center; gap: clamp(12px, 1.35vw, 18px) }
+.team-group li, .member-link { display: flex; align-items: center; gap: clamp(12px, 1.35vw, 18px) }
 .team-group li:only-child { grid-column: 1 / -1 }
+.member-link { color: var(--a) }
 .team-photo {
   width: var(--photo-size);
   height: var(--photo-size);
   flex: none;
   border-radius: 50%;
-  object-fit: cover;
-  object-position: 50% 35%;
+  position: relative;
+  overflow: hidden;
   display: grid;
   place-items: center;
   background: #e4eed5;
@@ -45,6 +46,38 @@
   font-weight: 600;
   letter-spacing: -.035em;
 }
+/* Keep the whole height of close-ups. Fill exposed sides from the photo edges. */
+.team-photo:has(img)::before, .team-photo:has(img)::after {
+  content: "";
+  position: absolute;
+  inset: -2% 50% -2% -2%;
+  background: var(--portrait) left center / 490% 100% no-repeat;
+  filter: blur(calc(var(--photo-size) * .03));
+}
+.team-photo:has(img)::after {
+  inset: -2% -2% -2% 50%;
+  background-position: right center;
+}
+.team-photo img {
+  position: absolute;
+  width: auto;
+  height: 100%;
+  z-index: 1;
+  mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+}
+/* Shift the wide About photo to the face, keeping the original composition on About. */
+.team-photo img[src$="/julio-parra-martinez.webp"] {
+  width: 100%;
+  object-fit: cover;
+  object-position: 96% 50%;
+  transform: scale(2);
+  transform-origin: 50% 6%;
+}
+.team-photo img[src$="/ethan-torres.webp"] { transform: translateX(2%) scale(1.05) }
+.team-photo img[src$="/davide-usseglio.webp"] { transform: translate(2%, 6%) scale(1.19) }
+.team-photo img[src$="/rachel-wang.webp"] { transform: translate(1%, 6%) scale(1.26) }
+.team-photo img[src$="/nathan-castet.webp"] { transform: translate(-1%, 5%) scale(1.13) }
+.team-photo img[src$="/vincent-fuhai-he.webp"] { transform: translateY(-4%) scale(1.19) }
 @media (max-width: 760px) {
   .team-group { grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 20px 0 }
   .team-group:has(.team-photo) h2 { min-height: auto }

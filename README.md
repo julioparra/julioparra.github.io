@@ -47,12 +47,15 @@ In `_data/team.yml`, replace `members: []` with a list of names. Repeat this str
 - group: PhD students
   members:
     - First Last
-    - Another Name
+    - name: Another Name
+      website: https://example.org/
 ```
 
 Add long-term visitors to the `Long-term visitors` group in the same file.
 
-Current members and visitors have circular placeholders with their initials. To replace one, put a portrait in `images/team/` with the lowercase, hyphenated name as its filename, for example `sara-maggio.jpg` or `vincent-fuhai-he.webp`. Jekyll picks it up at build time. Use one image per person.
+The optional `website` field links a member’s name and picture. Use a full URL for external websites or a site path such as `/about/`.
+
+Current members and visitors without a portrait show their initials. To add a portrait, put a web-sized image in `images/team/` with the lowercase, hyphenated name as its filename, for example `sara-maggio.jpg` or `vincent-fuhai-he.webp`. Jekyll picks it up at build time. Use one image per person.
 
 For groups marked `former: true`, each entry in `members` has a `name`, a `role` held in the group and a `position` describing the current appointment or degree program. These rows have no portraits.
 

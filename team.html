@@ -33,17 +33,22 @@ description: Julio Parra-Martinez’s research group at the Institut des Hautes 
           </table>
         {% else %}
           <ul role="list">
-            {% for name in group.members %}
+            {% for member in group.members %}
+              {% assign name = member.name | default: member %}
+              {% assign key = name | slugify %}
+              {% assign portrait = portraits | where: 'basename', key | first %}
               <li>
-                {% assign key = name | slugify %}
-                {% assign portrait = portraits | where: 'basename', key | first %}
-                {% if portrait %}
-                  <img class="team-photo" src="{{ portrait.path | relative_url | escape }}" width="80" height="80" alt="">
-                {% else %}
-                  {% assign parts = name | split: ' ' %}
-                  <span class="team-photo" aria-hidden="true">{{ parts.first | slice: 0 | upcase }}{% if parts.size > 1 %}{{ parts.last | slice: 0 | upcase }}{% endif %}</span>
-                {% endif %}
-                <span>{{ name | escape }}</span>
+                {% if member.website %}<a class="member-link" href="{{ member.website | relative_url | escape }}">{% endif %}
+                  <span class="team-photo" aria-hidden="true"{% if portrait %} style="--portrait: url('{{ portrait.path | relative_url | escape }}')"{% endif %}>
+                    {% if portrait %}
+                      <img src="{{ portrait.path | relative_url | escape }}" width="80" height="80" alt="">
+                    {% else %}
+                      {% assign parts = name | split: ' ' %}
+                      {{ parts.first | slice: 0 | upcase }}{% if parts.size > 1 %}{{ parts.last | slice: 0 | upcase }}{% endif %}
+                    {% endif %}
+                  </span>
+                  <span>{{ name | escape }}{% if member.website contains '://' %}&nbsp;<span aria-hidden="true">↗</span>{% endif %}</span>
+                {% if member.website %}</a>{% endif %}
               </li>
             {% endfor %}
           </ul>

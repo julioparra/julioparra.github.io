@@ -1,21 +1,24 @@
 # Names and groups appear in the order listed. Empty groups stay hidden.
 - group: Group leader
   members:
-    - Julio Parra-Martinez
+    - name: Julio Parra-Martinez
+      website: /about/
 
 - group: Postdocs
   members:
     - Sara Maggio
     - Ethan Torres
     - Davide Usseglio
-    - Alessandro Podo
+    - name: Alessandro Podo
+      website: https://apodo.github.io/
 
 - group: PhD students
   members:
     - Rachel Wang
     - Nathan Castet
     - Vincent (Fuhai) He
-    - Jonah Berean-Dutcher
+    - name: Jonah Berean-Dutcher
+      website: https://jonahbd1.github.io/
 
 - group: Long-term visitors
   members:

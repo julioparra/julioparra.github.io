@@ -10,14 +10,25 @@
   virtual: no
 
 - date: 2027-07-19
-  name: Amplitudes School
+  name: Amplitudes 2027 Summer School
   type: lectures
   link: https://jmhenn.github.io/research.html#:~:text=Amplitudes%202027
   institution: University of Mainz
   location: Mainz
   country: DE
   video:
-  title: Gravitational-wave physics
+  title:
+  virtual: no
+
+- date: 2027-06-28
+  name: Les Triplettes de Copenhagen
+  type: conference
+  link: https://the-center-of-gravity.com/features/les-triplettes-de-k%C3%B8benhavn/
+  institution: Niels Bohr Institute
+  location: Copenhagen
+  country: DK
+  video:
+  title:
   virtual: no
 
 - date: 2027-06-21

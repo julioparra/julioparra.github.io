@@ -11,8 +11,6 @@
           {% when 'upcoming' %}
             {% assign target = course.link %}
             {% assign action = 'Event' %}
-            {% assign suffix = year | prepend: ' ' %}
-            {% assign heading = heading | remove: suffix %}
           {% when 'notes' %}
             {% assign target = course.notes | default: course.slides %}
             {% assign action = 'Read' %}

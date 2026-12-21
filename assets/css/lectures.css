@@ -23,6 +23,7 @@
   font-weight: 600;
   line-height: 1.32;
   letter-spacing: -.02em;
+  text-wrap: balance;
 }
 .lecture small {
   display: block;

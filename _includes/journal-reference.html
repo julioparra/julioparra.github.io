@@ -14,5 +14,5 @@
   {%- else -%}
     DOI {{ work.doi | escape }}
   {%- endif -%}
-  {%- if work.doi %} <span aria-hidden="true">↗</span></a>{% endif -%}
+  {%- if work.doi %} {% include external-arrow.html %}</a>{% endif -%}
 {%- endif -%}

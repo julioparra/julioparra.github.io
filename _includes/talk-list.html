@@ -20,7 +20,7 @@
     <div>
       <h2>
         {% if include.link_titles and talk.link %}
-          <a href="{{ talk.link | escape }}">{{ heading | escape }}&nbsp;<span aria-hidden="true">↗</span></a>
+          <a href="{{ talk.link | escape }}">{{ heading | escape }} {% include external-arrow.html %}</a>
         {% else %}
           {{ heading | escape }}
         {% endif %}
@@ -30,10 +30,10 @@
         <div class="talk-links">
           {% if talk.video %}
             {% if talk.type == 'lectures' %}{% assign action = 'Watch series' %}{% else %}{% assign action = 'Watch recording' %}{% endif %}
-            <a href="{{ talk.video | escape }}" aria-label="{{ action }} · {{ heading | escape }}">{{ action }} ↗</a>
+            <a href="{{ talk.video | escape }}" aria-label="{{ action }} · {{ heading | escape }}">{{ action }} {% include external-arrow.html %}</a>
           {% endif %}
           {% if event_link %}
-            <a href="{{ event_link | escape }}" aria-label="Event page · {{ talk.name | escape }}">Event page ↗</a>
+            <a href="{{ event_link | escape }}" aria-label="Event page · {{ talk.name | escape }}">Event page {% include external-arrow.html %}</a>
           {% endif %}
         </div>
       {% endif %}

@@ -14,7 +14,7 @@
     <a class="row" href="{{ url | escape }}">
       {% capture recent_title %}{% include paper-title.html paper=paper %}{% endcapture %}
       <h3>{{ recent_title | replace: '\(F\)', '<i>F</i>' }}</h3>
-      <span class="code">{{ id | escape }} <span aria-hidden="true">↗</span></span>
+      <span class="code">{{ id | escape }} {% include external-arrow.html %}</span>
     </a>
   {% else %}
     {%- assign classification = site.data.paper_topics[id] -%}
@@ -43,7 +43,7 @@
         {%- endfor -%}
       </div>
       <div class="pubactions">
-        <a href="{{ url | escape }}">arXiv {{ id | escape }} <span aria-hidden="true">↗</span></a>
+        <a href="{{ url | escape }}">arXiv {{ id | escape }} {% include external-arrow.html %}</a>
         {% include journal-reference.html paper=paper %}
       </div>
       {% if paper.abstract %}

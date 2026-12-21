@@ -5,7 +5,7 @@
     {% else %}
       {% assign target = work.url %}
     {% endif %}
-    <a href="{{ target | escape }}"><span>{{ work.title | escape }}</span><span aria-hidden="true">↗</span></a>
+    <a href="{{ target | escape }}"><span>{{ work.title | escape }}</span>{% include external-arrow.html %}</a>
   {% endfor %}
   {% assign panel_papers = site.data.papers | where_exp: "paper", "site.data.paper_topics[paper.arxivnumber].panels contains include.topic.id" %}
   {% if panel_papers.size > 0 %}

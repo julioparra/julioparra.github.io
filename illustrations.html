@@ -13,7 +13,7 @@ description: Illustrations of black-hole orbits, gravitational waves, quantum fi
         {% include illustration.html topic=topic %}
         <figcaption>
           <h2>{{ topic.title | escape }}</h2>
-          <p>{{ topic.caption | escape }}{% if topic.source %} <a href="{{ topic.source | escape }}">{{ topic.source_label | escape }} ↗</a>{% endif %}</p>
+          <p>{{ topic.caption | escape }}{% if topic.source %} <a href="{{ topic.source | escape }}">{{ topic.source_label | escape }} {% include external-arrow.html %}</a>{% endif %}</p>
           <a href="{{ '/research/' | relative_url }}#{{ topic.id }}">Research and papers →</a>
         </figcaption>
       </figure>

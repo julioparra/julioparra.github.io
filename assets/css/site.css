@@ -34,6 +34,11 @@ a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: .2
 .section { padding: clamp(36px, 4vw, 68px) 0 clamp(56px, 6vw, 90px) }
 .section > h1 { margin-bottom: clamp(28px, 3.6vw, 58px) }
 
+.external-arrow { vertical-align: -.1em; flex: none }
+@media (max-width: 880px), (pointer: coarse) {
+  .external-arrow { display: none }
+}
+
 /* Navigation */
 nav.wrap {
   display: grid;
@@ -170,7 +175,8 @@ body:not([data-view="home"]) .plates {
   align-items: center;
   padding: clamp(32px, 3.35vw, 55px) 0;
 }
-.ihes-mark { display: block; width: clamp(86px, 8.5vw, 118px); height: auto }
+.ihes-mark { flex: none; width: clamp(86px, 8.5vw, 118px) }
+.ihes-mark img { display: block; width: 100%; height: auto }
 .bio { grid-column: span 2; display: flex; align-items: center; gap: clamp(18px, 2vw, 32px) }
 .bio p {
   max-width: 62ch;
@@ -449,7 +455,7 @@ footer .wrap {
     hyphenate-limit-chars: 8 3 3;
     text-wrap: pretty;
   }
-  .ihes-mark { grid-area: 2 / 2; width: min(19vw, 90px) }
+  .ihes-mark { grid-area: 2 / 2; width: min(22.5vw, 106px) }
   .home-portrait { width: min(17vw, 64px) }
   .herolinks { row-gap: 6px; line-height: 1.5; font-size: 15px }
   .step svg { width: 22px }
@@ -479,7 +485,6 @@ footer .wrap {
   nav.wrap, .links { font-size: clamp(13px, 3.2vw, 15px) }
   .site-name { font-size: clamp(18px, 4.84vw, 21px) }
   .cv { color: var(--a); min-width: 24px; justify-content: end; grid-column: 2; grid-row: 1 }
-  .cv > span { display: none }
 }
 @media (max-width: 620px) {
   /* Keep the original two rows of three on phones and swipe by six topics. */

@@ -21,7 +21,7 @@ description: GravitaS is Julio Parra-Martinez’s ERC Starting Grant at IHES, st
   </div>
   <div class="grant-facts">
     <span>September 2026 – August 2031</span>
-    <a href="https://cordis.europa.eu/project/id/{{ project.grant }}">Horizon Europe · Grant {{ project.grant }} <span aria-hidden="true">↗</span></a>
+    <a href="https://cordis.europa.eu/project/id/{{ project.grant }}">Horizon Europe · Grant {{ project.grant }} {% include external-arrow.html %}</a>
   </div>
 
   <section class="grant-aims" aria-label="Research objectives">
@@ -76,7 +76,7 @@ description: GravitaS is Julio Parra-Martinez’s ERC Starting Grant at IHES, st
             </p>
           </div>
           <div class="grant-sources">
-            <a href="https://arxiv.org/abs/{{ paper.arxivnumber | escape }}">arXiv {{ paper.arxivnumber | escape }} <span aria-hidden="true">↗</span></a>
+            <a href="https://arxiv.org/abs/{{ paper.arxivnumber | escape }}">arXiv {{ paper.arxivnumber | escape }} {% include external-arrow.html %}</a>
             {% include journal-reference.html paper=paper %}
           </div>
         </li>

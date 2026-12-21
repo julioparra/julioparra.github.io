@@ -38,11 +38,11 @@
               </small>
             </span>
           {% if target %}
-            <span class="lecture-action">{{ action }} <span aria-hidden="true">↗</span></span>
+            <span class="lecture-action">{{ action }} {% include external-arrow.html %}</span>
           </a>
           {% else %}</div>{% endif %}
           {% if include.id == 'notes' and course.slides and course.slides != target %}
-            <a class="lecture-action" href="{{ course.slides | relative_url | escape }}">Slides <span aria-hidden="true">↗</span></a>
+            <a class="lecture-action" href="{{ course.slides | relative_url | escape }}">Slides {% include external-arrow.html %}</a>
           {% endif %}
         </li>
       {% endfor %}

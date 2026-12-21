@@ -1,5 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="587" height="136" viewBox="0 -29 587 136">
+<svg xmlns="http://www.w3.org/2000/svg" width="587" height="140" viewBox="0 -29 587 140">
   <title>GravitaS</title>
+  <defs>
+    <mask id="periapsis" maskUnits="userSpaceOnUse" x="226" y="24" width="100" height="90">
+      <rect x="226" y="24" width="100" height="90" fill="white"/>
+      <circle cx="277" cy="98" r="12.05" fill="black"/>
+    </mask>
+  </defs>
   <g fill="#48233c">
     <path d="M88.5 13.5C79.1 4.1 66.8 0 53 0C23.6 0 2 22.1 2 52C2 81.9 24.7 104 53 104C79 104 98 86 98 64C98 39 71 25 50 50L54 55C74 37 88 49 88 64C88 80 74 94 53 94C29.1 94 12 76 12 52C12 28 28.1 10 53 10C65 10 74 14 81.5 20.5Z"/>
     <circle cx="53" cy="52" r="13"/>
@@ -9,7 +15,8 @@
     <circle cx="191" cy="68" r="31"/>
     <path d="M222 33V103"/>
     <!-- Hyperbolic flyby -->
-    <path d="M240 33C250.3 58.49 257.38 74.24 262.9 83.94C268.43 93.65 272.79 98 277 98C281.21 98 285.57 93.65 291.1 83.94C296.62 74.24 303.7 58.49 314 33" stroke-width="9.8"/>
+    <path mask="url(#periapsis)" d="M240 33C250.3 58.49 257.38 74.24 262.9 83.94C268.43 93.65 272.79 98 277 98C281.21 98 285.57 93.65 291.1 83.94C296.62 74.24 303.7 58.49 314 33" stroke-width="9.8"/>
+    <circle cx="277" cy="98" r="9.5" fill="#48233c" stroke="none"/>
     <path d="M340 38V103"/>
     <path d="M386 8V81C386 97 396 103 413 96"/>
     <circle cx="458" cy="68" r="31"/>

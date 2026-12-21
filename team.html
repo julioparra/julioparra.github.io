@@ -47,7 +47,7 @@ description: Julio Parra-Martinez’s research group at the Institut des Hautes 
                       {{ parts.first | slice: 0 | upcase }}{% if parts.size > 1 %}{{ parts.last | slice: 0 | upcase }}{% endif %}
                     {% endif %}
                   </span>
-                  <span>{{ name | escape }}{% if member.website contains '://' %}&nbsp;<span aria-hidden="true">↗</span>{% endif %}</span>
+                  <span>{{ name | escape }}</span>
                 {% if member.website %}</a>{% endif %}
               </li>
             {% endfor %}

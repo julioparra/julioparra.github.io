@@ -26,14 +26,7 @@
     - Gianfranco Colone
 
 - group: Former members
+  former: true
   members:
     - Francesco Calisto
     - Samson Ling
-
-- group: Students mentored at Caltech
-  members:
-    - Maria Derda
-    - Cyuan-Han Chang
-    - James Mangan
-    - Zander Moss
-    - Nabha Shah

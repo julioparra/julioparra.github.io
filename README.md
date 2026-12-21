@@ -39,6 +39,8 @@ In `_data/team.yml`, replace `members: []` with a list of names. Repeat this str
     - Another Name
 ```
 
+Current members have circular placeholders with their initials. To replace one, put a portrait in `images/team/` with the lowercase, hyphenated name as its filename, for example `sara-maggio.jpg` or `vincent-fuhai-he.webp`. Jekyll picks it up at build time. Use one image per person. Groups marked `former: true` show names only.
+
 ## Automation
 
 The existing INSPIRE workflow runs daily at 09:00 UTC. It regenerates `_data/papers.yml` and `_data/coauthors.yml` and triggers a build when they change. Keep editorial changes in the separate topic files so a refresh preserves them.

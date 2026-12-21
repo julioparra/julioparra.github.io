@@ -45,7 +45,6 @@
   font-weight: 600;
   letter-spacing: -.035em;
 }
-[data-ink="olive"] .team-photo { background: #e2e6f2; color: var(--ink) }
 @media (max-width: 760px) {
   .team-group { grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 20px 0 }
   .team-group:has(.team-photo) h2 { min-height: auto }

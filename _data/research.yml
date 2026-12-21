@@ -1,5 +1,5 @@
 # Topics appear in this order on the research page. "position" sets the order
-# of the illustration strip. Omit position for a full-width research section.
+# of the illustration strip. Omit position to keep a topic off the strip.
 - id: tides
   title: Black-hole tides
   illustration: black-hole-tides
@@ -84,3 +84,29 @@
     - { title: Geometric soft theorems, arxiv: "2111.03045" }
     - { title: Soft scalars in effective field theory, arxiv: "2403.12142" }
     - { title: Soft phonon theorems, arxiv: "2301.11363" }
+
+- id: feynman-integrals
+  title: Feynman integrals
+  illustration: feynman-integrals
+  alt: Two pentagons share an edge in a Feynman diagram with eight lines extending outwards.
+  caption: Each pentagon forms a loop. To evaluate the diagram, we integrate over two independent momenta, one for each loop.
+  description: >-
+    How can we evaluate a two-loop diagram? I use differential equations to find how Feynman integrals depend on the collision energy and scattering angle.
+  reading:
+    - { title: Integrals from differential equations, arxiv: "1909.04777" }
+    - { title: Bootstrapping two-loop integrals, arxiv: "1806.06072" }
+    - { title: Extremal black-hole scattering, arxiv: "2005.04236" }
+    - { title: Radiation from reverse unitarity, arxiv: "2101.07255" }
+
+- id: causality
+  title: Causality
+  illustration: causality
+  alt: A curved line runs from a point inside the past light cone to the event where the two cones meet.
+  caption: The lower cone contains the events that can influence the central event. The upper cone contains the events it can influence in turn.
+  description: >-
+    Which events can affect a measurement? I use causal response functions to calculate radiation from collisions and study how causality limits corrections to Einstein’s theory of gravity.
+  reading:
+    - { title: Bounds on corrections to Einstein gravity, arxiv: "2201.06602" }
+    - { title: Causality in higher dimensions, arxiv: "2205.01495" }
+    - { title: Graviton loops and negativity, arxiv: "2501.17949" }
+    - { title: Causal response functions, arxiv: "2411.09016" }

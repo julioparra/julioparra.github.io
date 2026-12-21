@@ -10,7 +10,7 @@ description: Research on black holes, gravitational waves, scattering amplitudes
   <div class="areas">
     {% for topic in site.data.research %}
       {% if topic.illustration %}
-        <article class="topic" id="{{ topic.id }}" tabindex="-1">
+        <article class="topic{% unless topic.position %} topic-wide{% endunless %}" id="{{ topic.id }}" tabindex="-1">
           <a href="{{ '/illustrations/' | relative_url }}#{{ topic.id }}" aria-label="View the {{ topic.title | escape }} illustration">
             {% include illustration.html topic=topic %}
           </a>

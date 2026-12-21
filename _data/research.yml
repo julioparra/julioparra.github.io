@@ -1,5 +1,5 @@
 # Topics appear in this order on the research page. "position" sets the order
-# of the illustrated links on the homepage. Omit the illustration for text only.
+# of the illustration strip. Omit position for a full-width research section.
 - id: tides
   title: Black-hole tides
   illustration: black-hole-tides
@@ -74,6 +74,9 @@
 
 - id: symmetries
   title: Symmetries and soft theorems
+  illustration: symmetries-and-soft-theorems
+  alt: Two particles scatter. A wavy line representing a soft photon branches from one of the outgoing lines.
+  caption: The wavy line represents a photon. As its energy approaches zero, symmetry relates the scattering amplitudes with and without that photon.
   description: >-
     What can we predict when the energy of one particle approaches zero? I study how broken symmetries and the geometry of field space constrain scattering amplitudes in this limit.
   reading:

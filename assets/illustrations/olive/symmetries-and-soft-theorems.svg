@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <title>Symmetries and soft theorems</title>
+  <desc>Two charged particles enter and two leave the central interaction. A widening wave on an outgoing line represents a photon in the soft limit.</desc>
+  <rect width="600" height="400" fill="#423629"/>
+  <path d="M0 0C8.73 17.75 17.11 33 26.61 33C36.12 33 45.23 17.75 55.58 0C65.93 -17.75 75.85 -33 87.12 -33C98.39 -33 109.19 -17.75 121.45 0C133.72 17.75 145.47 33 158.82 33C172.17 33 184.97 17.75 199.5 0C214.04 -17.75 227.97 -33 243.79 -33C259.61 -33 274.77 -17.75 292 0C309.22 17.75 325.73 33 344.47 33C363.22 33 381.19 17.75 401.6 0" fill="none" stroke="#cfd6ea" stroke-width="6.7" transform="translate(272.45 114.14) rotate(16.62)"/>
+  <path d="M201 205L-15 33" fill="none" stroke="#b0b2b8" stroke-width="4.7"/>
+  <path d="M82.2 110.4L56.17 102.69L68.86 86.75Z" fill="#b0b2b8"/>
+  <path d="M201 205L-15 378" fill="none" stroke="#b0b2b8" stroke-width="4.7"/>
+  <path d="M82.2 300.15L68.92 323.83L56.19 307.93Z" fill="#b0b2b8"/>
+  <path d="M201 205L374 -15" fill="none" stroke="#b0b2b8" stroke-width="4.7"/>
+  <path d="M339.4 29L331.85 55.08L315.84 42.49Z" fill="#b0b2b8"/>
+  <path d="M201 205L393 415" fill="none" stroke="#b0b2b8" stroke-width="4.7"/>
+  <path d="M320.04 335.2L295.54 323.5L310.57 309.75Z" fill="#b0b2b8"/>
+  <circle cx="201" cy="205" r="55" fill="#b0b2b8"/>
+  <circle cx="272.45" cy="114.14" r="12" fill="#cfd6ea"/>
+</svg>

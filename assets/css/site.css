@@ -300,9 +300,26 @@ footer .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24
     .topic { display: grid; grid-row: span 4; grid-template-rows: subgrid }
     .topic p { align-self: start }
   }
+  .topic-wide {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: inherit;
+    grid-template-rows: auto auto;
+    border-bottom: 0;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+  .topic-wide > a { grid-area: 1 / 1 / 3 / 2; align-self: center }
+  .topic-wide h2 { margin-top: 0; align-self: end }
+  .topic-wide p { margin-bottom: 0 }
+  .topic-wide .reading { grid-area: 1 / 3 / 3 / 4; margin: auto 0; border-bottom: 1px solid var(--rule) }
 }
 @media (min-width: 781px) and (max-width: 1040px) {
-  .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 5% }
+  .areas, .topic-wide { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 5% }
+  .topic-wide > a { grid-row: 1 / 4; align-self: start }
+  .topic-wide .reading { grid-area: 3 / 2; margin-top: 20px }
 }
 @media (max-width: 980px) {
   nav.wrap, .links { column-gap: clamp(13px, 1.94vw, 19px); font-size: 15px }

@@ -19,7 +19,7 @@ Open [the local site](http://127.0.0.1:4001/). Restart the server after changing
 | --- | --- |
 | Introduction and featured lecture | `index.html`. The lecture name matches a record in `_data/talks.yml`. |
 | Team | Edit `_data/team.yml`. Empty groups are hidden and both groups and members follow file order. |
-| Research descriptions and reading lists | `_data/research.yml`. Each item has a stable link such as `/research/#tides`. File order controls the research page. The numbered positions control the illustration strip. |
+| Research descriptions and reading lists | `_data/research.yml`. Each item has a stable link such as `/research/#tides`. File order controls the research page. The numbered positions control the illustration strip. Omit `position` for a full-width topic with an illustration that appears on Research and Illustrations only. |
 | Illustrations | Put a 3:2 SVG in `assets/illustrations/` and set the topic’s `illustration` to its filename without the extension. An optional matching file in `olive/` replaces it when someone chooses that palette. Omit the illustration field for a text section. |
 | Publication categories | Add the quoted arXiv identifier to `_data/paper_topics.yml`. New papers appear under Other until assigned a topic. |
 | Talks and lectures | Add a dated event to `_data/talks.yml`. Use `type: lectures` with a `video`, `notes` or `slides` URL to include it on Lectures. |

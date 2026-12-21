@@ -251,6 +251,7 @@ body:not([data-view="home"]) .plates {
 .feature a { color: var(--a); font-weight: 500; font-size: 15px }
 
 /* Research and secondary pages */
+[data-view="research"] .section { padding-top: clamp(12px, 1.25vw, 20px) }
 .areas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 3.3% }
 .topic {
   border-bottom: 1px solid var(--rule);

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Slate</title>
+  <rect width="32" height="32" rx="6" fill="#96acb7"/>
+  <ellipse cx="16" cy="16" rx="14.1" ry="8.2" fill="none" stroke="#48233c" stroke-width="2.6" transform="rotate(-33 16 16)"/>
+  <circle cx="14.4" cy="16.9" r="4.7" fill="#36558f"/><circle cx="24.4" cy="7.1" r="2.8" fill="#36558f"/>
+</svg>

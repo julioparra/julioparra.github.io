@@ -5,6 +5,12 @@
   align-items: center;
   gap: 16px 32px;
 }
+.grant-wordmark {
+  display: block;
+  width: clamp(210px, 24vw, 330px);
+  max-width: 100%;
+  height: auto;
+}
 .grant-heading p {
   margin-top: 12px;
   color: var(--a);

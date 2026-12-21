@@ -1,5 +1,5 @@
-# Topics appear in this order on the research page. "position" sets the order
-# of the illustration strip. Omit position to keep a topic off the strip.
+# File order sets the Research page and the responsive strip on inner pages.
+# Only topics with a "position" appear in the homepage carousel, in numeric order.
 - id: tides
   title: Black-hole tides
   illustration: black-hole-tides

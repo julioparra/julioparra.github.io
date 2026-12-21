@@ -1,0 +1,21 @@
+{% assign tiles = site.data.research | where_exp: "topic", "topic.illustration" | sort: "position" %}
+<div class="rail wrap" aria-label="Illustrated research topics" role="region">
+  {% if page.nav == 'home' and tiles.size > 3 %}
+    <button hidden type="button" class="step prev" aria-controls="studies" aria-label="Previous research illustrations">
+      <svg viewBox="0 0 30 30" width="30" height="30" aria-hidden="true"><path d="M26 15H4 M13 6L4 15L13 24"/></svg>
+    </button>
+  {% endif %}
+  <div class="plates" id="studies">
+    {% for topic in tiles %}
+      <a class="picture" href="{{ '/research/' | relative_url }}#{{ topic.id }}" aria-label="{{ topic.title | escape }}" title="{{ topic.title | escape }}">
+        {% include illustration.html topic=topic decorative=true %}
+        {% if page.nav == 'home' %}<span class="caption">{{ topic.title | escape }}</span>{% endif %}
+      </a>
+    {% endfor %}
+  </div>
+  {% if page.nav == 'home' and tiles.size > 3 %}
+    <button hidden type="button" class="step next" aria-controls="studies" aria-label="Next research illustrations">
+      <svg viewBox="0 0 30 30" width="30" height="30" aria-hidden="true"><path d="M4 15H26 M17 6L26 15L17 24"/></svg>
+    </button>
+  {% endif %}
+</div>

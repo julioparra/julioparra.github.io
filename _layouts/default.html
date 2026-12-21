@@ -1,37 +1,15 @@
-<!DOCTYPE html>
-<html>
-
-  {% include head.html %}
-
-  <body>
-
-    {% include header.html %}
-
-    <div class="page-content">
-      <div class="wrapper">
-        {{ content }}
-      </div>
-    </div>
-
-    {% include footer.html %}
-
-    <script>
-    function toggleSection(id, link) {
-      var el = document.getElementById(id);
-      var recent = document.getElementById(id + '-recent');
-      if (el.style.display === 'none') {
-        el.style.display = (id === 'all-coauthors') ? 'inline' : 'block';
-        link.textContent = 'only recent';
-        if (recent) recent.style.textDecoration = 'line-through';
-      } else {
-        el.style.display = 'none';
-        link.textContent = 'see all';
-        if (recent) recent.style.textDecoration = 'none';
-      }
-      return false;
-    }
-    </script>
-
-  </body>
-
+<!doctype html>
+<html lang="en" data-ink="blue">
+{% include head.html %}
+<body data-view="{{ page.nav }}">
+  <a class="skip" href="#content">Skip to content</a>
+  {% include header.html %}
+  <main id="content" tabindex="-1">
+    {% unless page.nav == 'research' or page.nav == 'illustrations' %}
+      {% include research-strip.html %}
+    {% endunless %}
+    {{ content }}
+  </main>
+  {% include footer.html %}
+</body>
 </html>

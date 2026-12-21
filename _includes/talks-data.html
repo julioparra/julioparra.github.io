@@ -1,0 +1,15 @@
+{%- comment -%}
+  Split the schedule once at the build date. A talk stays upcoming through
+  the day it takes place. Use calendar dates so no start time is assumed.
+{%- endcomment -%}
+{%- assign empty_schedule = '' | split: ',' -%}
+{%- assign schedule = site.data.talks | default: empty_schedule | sort: 'date' -%}
+{%- assign today = site.time | date: '%Y-%m-%d' -%}
+{%- assign past_count = 0 -%}
+{%- for event in schedule -%}
+  {%- assign event_day = event.date | date: '%Y-%m-%d' -%}
+  {%- if event_day >= today -%}{%- break -%}{%- endif -%}
+  {%- assign past_count = past_count | plus: 1 -%}
+{%- endfor -%}
+{%- assign upcoming_talks = schedule | slice: past_count, schedule.size -%}
+{%- assign past_talks = schedule | slice: 0, past_count | reverse -%}

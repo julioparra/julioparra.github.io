@@ -1,0 +1,34 @@
+# Julio Parra-Martinez
+
+The site uses Jekyll and Liquid. The generated HTML lives in `_site/`.
+
+## Preview
+
+Use Ruby 3.3 and Bundler, matching the GitHub Pages build. From this directory run
+
+```sh
+bundle install
+bundle exec jekyll serve --host 127.0.0.1 --port 4001
+```
+
+Open [the local site](http://127.0.0.1:4001/). Restart the server after changing `_config.yml`. To check a production build, run `JEKYLL_ENV=production bundle exec jekyll build`.
+
+## Update the site
+
+| Content | Where to edit |
+| --- | --- |
+| Introduction and featured lecture | `index.html`. The lecture name matches a record in `_data/talks.yml`. |
+| Research descriptions and reading lists | `_data/research.yml`. Each item has a stable link such as `/research/#tides`. File order controls the research page. The numbered positions control the illustration strip. |
+| Illustrations | Put a 3:2 SVG in `assets/illustrations/` and set the topic’s `illustration` to its filename without the extension. An optional matching file in `olive/` replaces it when someone chooses that palette. Omit the illustration field for a text section. |
+| Publication categories | Add the quoted arXiv identifier to `_data/paper_topics.yml`. New papers appear under Other until assigned a topic. |
+| Talks and lectures | Add a dated event to `_data/talks.yml`. Use `type: lectures` with a `video`, `notes` or `slides` URL to include it on Lectures. |
+| Biography, email and CV | `about.html`, `_config.yml` and `cv_short.pdf` |
+| Page structure and styling | `_layouts/default.html`, `_includes/` and `assets/css/` |
+
+The homepage shows the latest four papers and the next three talks. An event stays upcoming through its date in Paris. The Talks pages share a single schedule and link directly to the archive (`/talks/past/`), monthly view (`/talks/month/`) and recordings (`/talks/recordings/`).
+
+## Automation
+
+The existing INSPIRE workflow runs daily at 09:00 UTC. It regenerates `_data/papers.yml` and `_data/coauthors.yml` and triggers a build when they change. Keep editorial changes in the separate topic files so a refresh preserves them.
+
+The Pages workflow deploys pushes to `master` and refreshes the schedule daily at 23:12 UTC once the workflow is on the default branch. The local development build omits analytics.

@@ -1,0 +1,51 @@
+{%- comment -%}Group by day to retain INSPIRE's ordering for simultaneous preprints.{%- endcomment -%}
+{%- assign days = site.data.papers | group_by: 'preprint_date' | sort: 'name' | reverse -%}
+{%- assign papers = '' | split: '' -%}
+{%- assign row_limit = site.data.papers.size -%}
+{%- if include.recent -%}{%- assign row_limit = 4 -%}{%- endif -%}
+{%- for day in days -%}
+  {%- assign papers = papers | concat: day.items -%}
+  {%- if papers.size >= row_limit -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{%- for paper in papers limit: row_limit -%}
+  {%- assign id = paper.arxivnumber -%}
+  {%- assign title = paper.title | replace: 'love numbers', 'Love numbers' | replace: 'schwarzschild', 'Schwarzschild' | replace: 'Property f implies', 'Property F implies' -%}
+  {%- assign url = 'https://arxiv.org/abs/' | append: id -%}
+  {% if include.recent %}
+    <a class="row" href="{{ url | escape }}">
+      <h3>{{ title | escape }}</h3>
+      <span class="code">{{ id | escape }} <span aria-hidden="true">↗</span></span>
+    </a>
+  {% else %}
+    {%- assign topic = site.data.paper_topics[id] | default: 'Other' -%}
+    <article class="paper-entry" data-year="{{ paper.preprint_date | date: '%Y' }}" data-topic="{{ topic | escape }}" data-arxiv="{{ id | escape }}">
+      <div class="when">
+        {% if paper.preprint_date %}<time datetime="{{ paper.preprint_date | escape }}">{{ paper.preprint_date | date: '%b %Y' }}</time> &nbsp;·&nbsp; {% endif %}{{ topic | escape }}
+      </div>
+      <h2><a href="{{ url | escape }}">{{ title | escape }}</a></h2>
+      <div class="by">
+        {%- for author in paper.authors -%}
+          {%- assign name = author | split: ', ' | reverse | join: ' ' -%}
+          {%- assign profile = site.data.coauthors | where: 'name', name | first -%}
+          {%- unless forloop.first %}, {% endunless -%}
+          {%- if profile.inspire_url -%}
+            <a href="{{ profile.inspire_url | escape }}">{{ name | escape }}</a>
+          {%- else -%}
+            {{ name | escape }}
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+      <div class="pubactions">
+        <a href="{{ url | escape }}">arXiv {{ id | escape }} <span aria-hidden="true">↗</span></a>
+        {% if paper.doi %}<a href="https://doi.org/{{ paper.doi | escape }}">Journal <span aria-hidden="true">↗</span></a>{% endif %}
+      </div>
+      {% if paper.abstract %}
+        <details>
+          <summary>Abstract</summary>
+          {% assign abstract = paper.abstract | replace: '\cite{Kaidi:2019pzj}', '[Kaidi:2019pzj]' %}
+          <p>{{ abstract | escape }}</p>
+        </details>
+      {% endif %}
+    </article>
+  {% endif %}
+{%- endfor -%}

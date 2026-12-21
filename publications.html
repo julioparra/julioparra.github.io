@@ -1,0 +1,27 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+nav: publications
+---
+<section class="section wrap library publications" aria-labelledby="publication-title">
+  <h1 id="publication-title">{{ page.title }}</h1>
+  <div class="tools" role="search" aria-label="Filter publications" hidden>
+    <input type="search" id="query" aria-label="Title, author or arXiv number" placeholder="Title, author or arXiv number">
+    <select id="year" aria-label="Publication year"><option value="">All years</option></select>
+    <select id="area" aria-label="Research area"><option value="">All areas</option></select>
+    <button type="button" id="clear">Clear</button>
+  </div>
+  <output id="results" aria-live="polite">{{ site.data.papers.size }} papers</output>
+  {% include paper-rows.html %}
+  {% if site.data.coauthors.size > 0 %}
+    <details class="coauthors">
+      <summary>Coauthors ({{ site.data.coauthors.size }})</summary>
+      <p>
+        {% for author in site.data.coauthors %}
+          <a href="{{ author.inspire_url | escape }}">{{ author.name | escape }}</a>{% unless forloop.last %}, {% endunless %}
+        {% endfor %}
+      </p>
+    </details>
+  {% endif %}
+</section>

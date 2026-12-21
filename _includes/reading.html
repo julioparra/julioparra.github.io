@@ -1,0 +1,10 @@
+<div class="reading">
+  {% for work in include.reading %}
+    {% if work.arxiv %}
+      {% assign target = 'https://arxiv.org/abs/' | append: work.arxiv %}
+    {% else %}
+      {% assign target = work.url %}
+    {% endif %}
+    <a href="{{ target | escape }}"><span>{{ work.title | escape }}</span><span aria-hidden="true">↗</span></a>
+  {% endfor %}
+</div>

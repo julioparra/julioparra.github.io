@@ -1,0 +1,22 @@
+---
+layout: default
+title: Illustrations
+nav: illustrations
+permalink: /illustrations/
+description: Six schematic illustrations of topics in gravitational physics, quantum field theory and string theory.
+---
+<section class="section wrap drawings">
+  <h1>{{ page.title }}</h1>
+  {% for topic in site.data.research %}
+    {% if topic.illustration %}
+      <figure id="{{ topic.id }}" tabindex="-1">
+        {% include illustration.html topic=topic %}
+        <figcaption>
+          <h2>{{ topic.title | escape }}</h2>
+          <p>{{ topic.caption | escape }}</p>
+          <a href="{{ '/research/' | relative_url }}#{{ topic.id }}">Research and papers →</a>
+        </figcaption>
+      </figure>
+    {% endif %}
+  {% endfor %}
+</section>

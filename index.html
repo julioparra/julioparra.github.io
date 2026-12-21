@@ -1,0 +1,37 @@
+---
+layout: default
+nav: home
+featured_lecture: HoloGrav Young Frontiers Meeting 2025
+---
+<div class="identity wrap">
+  <h1 class="visually-hidden">{{ site.title }} · Research, papers and talks</h1>
+  <div class="bio">
+    <p>I’m a theoretical physicist and permanent professor at <a href="https://www.ihes.fr/en/">IHES</a>.
+      <span class="subjects">I&nbsp;study scattering amplitudes, gravity, symmetries and anyons.</span></p>
+  </div>
+  <div class="herolinks">
+    <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+    <a href="{{ '/research/' | relative_url }}">Explore my research →</a>
+  </div>
+</div>
+
+<div class="wrap recent">
+  {% include recent-papers.html %}
+  {% include upcoming-talks.html %}
+</div>
+
+{% assign lecture = site.data.talks | where: 'name', page.featured_lecture | first %}
+{% if lecture.video %}
+  <section class="feature">
+    <div class="wrap">
+      <div>
+        <div class="sub">Lecture series &nbsp; / &nbsp; {{ lecture.name | escape }}</div>
+        <h2>{{ lecture.title | escape }}</h2>
+      </div>
+      <div>
+        <p>How can methods developed for particle physics help us understand gravitational waves?</p>
+        <a href="{{ lecture.video | escape }}">Watch the lectures ↗</a>
+      </div>
+    </div>
+  </section>
+{% endif %}

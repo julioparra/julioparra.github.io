@@ -1,0 +1,83 @@
+# Topics appear in this order on the research page. "position" sets the order
+# of the illustrated links on the homepage. Omit the illustration for text only.
+- id: tides
+  title: Black-hole tides
+  illustration: black-hole-tides
+  position: 1
+  alt: Short marks follow the tidal field around two symmetrically elongated black-hole horizons.
+  caption: Each horizon stretches equally in both directions along the line joining the two black holes.
+  description: >-
+    How does a black hole respond to a companion’s gravitational field? I study the symmetries behind the vanishing of static tidal Love numbers and how scattering reveals tidal effects.
+  reading:
+    - { title: Vanishing black-hole tides, arxiv: "2510.20694" }
+    - { title: Gravitational Raman scattering, arxiv: "2602.06951" }
+
+- id: memory
+  title: Gravitational memory
+  illustration: gravitational-memory
+  position: 4
+  alt: A circle of small dots shifts into a tilted ellipse of larger dots.
+  caption: A wave leaves a lasting change in the separation of freely falling particles. Dotted lines show the displacement.
+  description: >-
+    What remains after a gravitational wave passes? I study how the radiation emitted in a close encounter can itself contribute to a permanent change in the separation of freely falling bodies.
+  reading:
+    - { title: Nonlinear gravitational memory, arxiv: "2506.20733" }
+    - { title: Tails in gravitational waveforms, arxiv: "2504.07862" }
+
+- id: scattering
+  title: Scattering amplitudes
+  illustration: scattering-amplitudes
+  position: 2
+  alt: Two bodies follow hyperbolic paths past one another between dashed asymptotes.
+  caption: The solid curves trace the two paths. The dashed lines show the incoming and outgoing directions.
+  description: >-
+    How much do two black holes deflect one another? I use scattering amplitudes to describe their motion and connect the physics of particle collisions to the dynamics of binary systems.
+  reading:
+    - { title: Amplitudes and binary dynamics, arxiv: "2101.07254" }
+    - { title: Extreme mass ratios and scattering, arxiv: "2406.14770" }
+
+- id: radiation
+  title: Gravitational radiation
+  illustration: gravitational-radiation
+  position: 5
+  alt: Continuous spiral bands of alternating color radiate from an orbiting pair.
+  caption: Two orbiting bodies radiate gravitational waves. The alternating bands trace the two signs of a quadrupole wave.
+  description: >-
+    How do we predict the waves from a close encounter? I use methods from quantum field theory to calculate the radiation emitted by two black holes as they scatter.
+  reading:
+    - { title: Radiation from amplitudes, arxiv: "2104.03957" }
+    - { title: Time-domain waveforms, arxiv: "2610.20452" }
+
+- id: braiding
+  title: Topological Quantum Field Theory
+  illustration: topological-quantum-field-theory
+  position: 3
+  alt: Three strands exchange neighbors in the order one, two, one on the left and two, one, two on the right. All crossings have the same handedness.
+  caption: The Yang–Baxter relation shows how two sequences of exchanges produce the same braid. Gaps mark the strand passing underneath.
+  description: >-
+    In two spatial dimensions, the order in which particles move around one another can matter. My collaborators and I classify theories of these particles, called anyons.
+  reading:
+    - { title: The Anyon Atlas, arxiv: "2610.25439" }
+    - { title: Explore the atlas, url: "https://www.anyonatlas.org/" }
+
+- id: worldsheet
+  title: String theory
+  illustration: string-theory
+  position: 6
+  alt: The inner arcs meet at each end of the opening in a torus. Two loops wind in different directions and meet once.
+  caption: A closed string can sweep out a torus. One loop runs around the hole, the other around the tube. Dashes mark the hidden segment.
+  description: >-
+    As a string moves, it traces out a surface called a worldsheet. I study how the behavior of fermions around loops on this surface distinguishes different superstring theories.
+  reading:
+    - { title: Topological superconductors on superstring worldsheets, arxiv: "1911.11780" }
+    - { title: GSO projections via SPT phases, arxiv: "1908.04805" }
+
+- id: symmetries
+  title: Symmetries and soft theorems
+  description: >-
+    What can we predict when the energy of one particle approaches zero? I study how broken symmetries and the geometry of field space constrain scattering amplitudes in this limit.
+  reading:
+    - { title: Soft theorems from higher symmetries, arxiv: "2505.03566" }
+    - { title: Geometric soft theorems, arxiv: "2111.03045" }
+    - { title: Soft scalars in effective field theory, arxiv: "2403.12142" }
+    - { title: Soft phonon theorems, arxiv: "2301.11363" }

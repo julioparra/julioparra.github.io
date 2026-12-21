@@ -1,0 +1,53 @@
+.publications .tools:not([hidden]) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content max-content max-content;
+  gap: 9px;
+  margin-bottom: 16px;
+}
+.publications .tools > * {
+  min-width: 0;
+  min-height: 44px;
+  padding: 9px 13px;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  color: var(--ink);
+  background: transparent;
+  cursor: pointer;
+  font: 500 15px/1.35 var(--face);
+}
+.publications .tools input { width: 100%; cursor: text; }
+.publications input::placeholder { color: var(--muted); }
+.publications .tools button { color: var(--a); border-color: var(--a); font-weight: 600; }
+.publications .tools button:hover { background-color: var(--a); color: var(--bg); }
+.publications :focus-visible { outline: 2px solid var(--a); outline-offset: 3px; }
+.publications output { display: block; color: var(--muted); font-size: 15px; padding-bottom: 12px; }
+.paper-entry {
+  border-top: 1px solid var(--rule);
+  padding: 22px 0;
+  overflow-wrap: anywhere;
+}
+.paper-entry .when { font: 600 14px/1.45 var(--face); color: var(--a); }
+.publications .paper-entry h2 {
+  max-width: 66ch;
+  margin: 6px 0;
+  font: 600 clamp(18px, 1.52vw, 22px)/1.31 var(--face);
+  letter-spacing: -.02em;
+}
+.paper-entry .by { color: var(--muted); font-size: 15px; line-height: 1.45; }
+.pubactions { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 8px; }
+.pubactions a, .paper-entry summary { color: var(--a); font: 600 15px/1.4 var(--face); }
+.paper-entry details { margin-top: 7px; }
+.paper-entry summary { width: fit-content; cursor: pointer; }
+.paper-entry summary:hover { text-decoration: underline; text-underline-offset: .2em; }
+.paper-entry summary::marker { font-size: .77em; }
+.paper-entry details p { max-width: 78ch; margin: 10px 0; font-size: 15px; line-height: 1.6; }
+
+@media (max-width: 715px) {
+  .publications .tools:not([hidden]) { grid-template-columns: max-content minmax(0, 1fr) max-content; }
+  .publications .tools > * { padding: 8px; font-size: 14px; }
+  .publications .tools input { grid-column: 1 / -1; font-size: 16px; }
+}
+@media (max-width: 420px) {
+  .publications .tools:not([hidden]) { grid-template-columns: minmax(0, 1fr) max-content; gap: 8px; }
+  .publications .tools button { grid-column: 2; grid-row: 2 / 4; }
+}

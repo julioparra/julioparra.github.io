@@ -1,0 +1,35 @@
+---
+layout: default
+title: Research
+nav: research
+permalink: /research/
+description: Research on black holes, gravitational waves, scattering amplitudes, topological quantum field theory, strings and symmetries.
+---
+<section class="section wrap">
+  <h1>{{ page.title }}</h1>
+  <div class="areas">
+    {% for topic in site.data.research %}
+      {% if topic.illustration %}
+        <article class="topic" id="{{ topic.id }}" tabindex="-1">
+          <a href="{{ '/illustrations/' | relative_url }}#{{ topic.id }}" aria-label="View the {{ topic.title | escape }} illustration">
+            {% include illustration.html topic=topic %}
+          </a>
+          <h2>{{ topic.title | escape }}</h2>
+          <p>{{ topic.description | escape }}</p>
+          {% include reading.html reading=topic.reading %}
+        </article>
+      {% endif %}
+    {% endfor %}
+  </div>
+  {% for topic in site.data.research %}
+    {% unless topic.illustration %}
+      <article class="soft" id="{{ topic.id }}" tabindex="-1">
+        <div>
+          <h2>{{ topic.title | escape }}</h2>
+          <p>{{ topic.description | escape }}</p>
+        </div>
+        {% include reading.html reading=topic.reading %}
+      </article>
+    {% endunless %}
+  {% endfor %}
+</section>

@@ -1,19 +1,34 @@
-# Site settings
 title: Julio Parra-Martinez
 email: julio@ihes.fr
-description: > # this means to ignore newlines until "baseurl:" No description
-port: "4001"
-baseurl: "" # the subpath of your site, e.g. /blog/
-url: "https://julioparramartinez.me" # the base hostname & protocol for your site
-github_username:  julioparra
+description: Theoretical physicist at IHES working on scattering amplitudes, gravity, symmetries and anyons.
+url: "https://julioparramartinez.me"
+baseurl: ""
+port: 4001
+timezone: Europe/Paris
+github_username: julioparra
 
-# Build settings
+navigation:
+  - Research
+  - Publications
+  - Talks
+  - Lectures
+  - About
+
 markdown: kramdown
 kramdown:
-   math_engine: mathjax
+  math_engine: mathjax
 
 plugins:
   - jekyll-octicons
 
 exclude:
   - old
+  - css
+  - js
+  - stylesheets
+  - params.json
+  - scripts
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor/bundle

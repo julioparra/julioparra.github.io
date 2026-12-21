@@ -1,0 +1,35 @@
+{% include talks-data.html %}
+<section class="section wrap library talk-archive">
+  <h1>Talks</h1>
+  <nav class="talk-tabs" aria-label="Talks">
+    <a href="{{ '/talks/' | relative_url }}"{% if include.view == 'upcoming' %} aria-current="page"{% endif %}>Upcoming</a>
+    <a href="{{ '/talks/past/' | relative_url }}"{% if include.view == 'past' %} aria-current="page"{% endif %}>Past talks</a>
+    <a href="{{ '/talks/month/' | relative_url }}"{% if include.view == 'month' %} aria-current="page"{% endif %}>Month</a>
+    <a href="{{ '/talks/recordings/' | relative_url }}"{% if include.view == 'recordings' %} aria-current="page"{% endif %}>Recordings</a>
+  </nav>
+
+  {% case include.view %}
+    {% when 'upcoming' %}
+      {% include talk-list.html events=upcoming_talks empty="No upcoming talks are scheduled." %}
+    {% when 'recordings' %}
+      {% assign recordings = past_talks | where_exp: 'talk', 'talk.video' %}
+      {% include talk-list.html events=recordings empty="No recordings are available yet." %}
+    {% when 'past', 'month' %}
+      {% if include.view == 'past' %}
+        {% assign groups = past_talks | group_by_exp: 'talk', "talk.date | date: '%Y'" %}
+      {% else %}
+        {% assign groups = upcoming_talks | group_by_exp: 'talk', "talk.date | date: '%B %Y'" %}
+      {% endif %}
+      {% for group in groups %}
+        <details class="talk-group"{% if forloop.first %} open{% endif %}>
+          <summary>{{ group.name }} <span>{{ group.items.size }} event{% if group.items.size != 1 %}s{% endif %}</span></summary>
+          {% if include.view == 'month' %}
+            {% include talk-calendar.html events=group.items %}
+          {% endif %}
+          {% include talk-list.html events=group.items %}
+        </details>
+      {% else %}
+        <p>{% if include.view == 'past' %}No past talks are listed.{% else %}No upcoming talks are scheduled.{% endif %}</p>
+      {% endfor %}
+  {% endcase %}
+</section>

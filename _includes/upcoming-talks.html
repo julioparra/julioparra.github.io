@@ -1,0 +1,21 @@
+{% include talks-data.html %}
+<section class="events">
+  <div class="line">
+    <h2>Upcoming talks</h2>
+    <a class="more" id="view-talks" href="{{ '/talks/' | relative_url }}">View talks <span aria-hidden="true">→</span></a>
+  </div>
+  {% for talk in upcoming_talks limit: 3 %}
+    {% assign year = talk.date | date: '%Y' %}
+    {% assign year_suffix = year | prepend: ' ' %}
+    {% assign venue = '' | split: ',' | push: talk.institution | push: talk.location | compact | uniq | join: ' · ' | strip %}
+    <div class="row">
+      <time datetime="{{ talk.date | date: '%Y-%m-%d' }}">{{ talk.date | date: '%d %b' }}</time>
+      <div>
+        <h3>{{ talk.title | default: talk.name | remove: year_suffix | replace: 'HEP-Seminar', 'HEP Seminar' | escape }}</h3>
+        <p>{% if venue != empty %}{{ venue | replace: 'Sao Paulo', 'São Paulo' | escape }}, {% endif %}{{ year }}</p>
+      </div>
+    </div>
+  {% else %}
+    <p>No upcoming talks are scheduled.</p>
+  {% endfor %}
+</section>

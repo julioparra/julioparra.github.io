@@ -1,0 +1,21 @@
+{% comment %}
+  The notional 32nd of this month is day 1–4 of the next. Count from
+  noon to avoid crossing a date boundary during daylight saving changes.
+{% endcomment %}
+{% assign first = include.events.first.date | date: '%Y-%m-01 12:00:00' %}
+{% assign blanks = first | date: '%u' | minus: 1 %}
+{% assign seconds = 31 | times: 86400 %}
+{% assign next_day = first | date: '%s' | plus: seconds | date: '%d' %}
+{% assign days = 32 | minus: next_day %}
+{% assign marked = '' | split: ',' %}
+{% for talk in include.events %}
+  {% assign day = talk.date | date: '%d' | plus: 0 %}
+  {% assign marked = marked | push: day %}
+{% endfor %}
+<div class="talk-calendar" aria-hidden="true">
+  <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+  {% for n in (1..blanks) %}<span></span>{% endfor %}
+  {% for n in (1..days) %}
+    <span{% if marked contains n %} class="marked"{% endif %}>{{ n }}</span>
+  {% endfor %}
+</div>

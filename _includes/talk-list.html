@@ -1,0 +1,36 @@
+{% for talk in include.events %}
+  {% assign heading = talk.title | default: talk.name %}
+  {% assign details = '' | split: ',' %}
+  {% if talk.name != heading %}{% assign details = details | push: talk.name %}{% endif %}
+  {% assign details = details | push: talk.institution | push: talk.location | compact | uniq %}
+  {% assign description = details | join: ' · ' %}
+  {% assign lower = description | downcase %}
+  {% if talk.virtual %}
+    {% unless lower contains 'online' or lower contains 'virtual' %}
+      {% assign description = details | push: 'Online' | join: ' · ' %}
+    {% endunless %}
+  {% endif %}
+  <article class="talk">
+    <div class="when">
+      <time datetime="{{ talk.date | date: '%Y-%m-%d' }}">{{ talk.date | date: '%d %b %Y' }}</time>
+      <span>{{ talk.type | capitalize | escape }}</span>
+    </div>
+    <div>
+      <h2>{{ heading | escape }}</h2>
+      {% if description != empty %}<p>{{ description | replace: 'Sao Paulo', 'São Paulo' | replace: 'ICPT-SAIFR', 'ICTP-SAIFR' | escape }}</p>{% endif %}
+      {% if talk.video or talk.link %}
+        <div class="talk-links">
+          {% if talk.video %}
+            {% if talk.type == 'lectures' %}{% assign action = 'Watch series' %}{% else %}{% assign action = 'Watch recording' %}{% endif %}
+            <a href="{{ talk.video | escape }}" aria-label="{{ action }} · {{ heading | escape }}">{{ action }} ↗</a>
+          {% endif %}
+          {% if talk.link and talk.link != talk.video %}
+            <a href="{{ talk.link | escape }}" aria-label="Event page · {{ talk.name | escape }}">Event page ↗</a>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </article>
+{% else %}
+  <p>{{ include.empty }}</p>
+{% endfor %}

@@ -180,21 +180,33 @@ body:not([data-view="home"]) .plates {
   font-weight: 500;
   text-wrap: balance;
 }
-@media (max-width: 620px) {
-  .bio { display: block }
-  .bio .ihes-mark { float: right; width: 19vw; margin: 2px 0 6px 14px }
-  .bio p { text-wrap: pretty }
-}
 .bio p a, .desc a { color: var(--a); text-decoration: underline; text-underline-offset: .16em }
 .herolinks {
   color: var(--a);
-  display: flex;
-  flex-direction: column;
-  align-items: start;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: clamp(16px, 1.65vw, 26px);
+  place-items: center start;
   line-height: clamp(26px, 2.204vw, 33px);
   font-size: clamp(16px, 1.17vw, 18px);
   letter-spacing: -.02em;
   font-weight: 600;
+}
+.home-portrait {
+  grid-row: 1 / span 3;
+  width: clamp(58px, 6.2vw, 86px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.home-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 96% 50%;
+  transform: scale(2);
+  transform-origin: 50% 6%;
 }
 .recent {
   border-top: 1px solid var(--ink);
@@ -414,19 +426,34 @@ footer .wrap {
 @media (min-width: 781px) and (max-width: 920px) {
   .more { padding: 5px 9px; gap: 6px; font-size: 13px }
   .line h2 { font-size: 22px }
+  .home-portrait { width: 52px }
+  .herolinks { column-gap: 12px; font-size: 15px }
 }
 @media (max-width: 830px) {
   .site-name { font-size: 19px }
   nav.wrap, .links { font-size: 14px }
 }
 @media (max-width: 780px) {
-  .identity, .recent { grid-template-columns: 1fr; gap: 0 }
-  .identity { gap: 13px; padding: 27px 0 }
-  .bio { grid-column: 1 }
-  .bio p { max-width: 59ch; font-size: 17px }
-  .herolinks { gap: 6px; line-height: 1.5; font-size: 15px }
+  .identity {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 16px;
+    padding: 27px 0;
+  }
+  .bio { display: contents }
+  .bio p {
+    grid-area: 1 / 1 / 2 / -1;
+    max-width: 59ch;
+    font-size: 17px;
+    text-align: justify;
+    hyphens: auto;
+    hyphenate-limit-chars: 8 3 3;
+    text-wrap: pretty;
+  }
+  .ihes-mark { grid-area: 2 / 2; width: min(19vw, 90px) }
+  .home-portrait { width: min(17vw, 64px) }
+  .herolinks { row-gap: 6px; line-height: 1.5; font-size: 15px }
   .step svg { width: 22px }
-  .recent { padding: 28px 0 43px; gap: 30px }
+  .recent { grid-template-columns: 1fr; padding: 28px 0 43px; gap: 30px }
   .row { padding: 14px 0 }
   .events .row { padding: 9px 0; min-height: 54px; gap: 8px }
   .line { padding-bottom: 10px }
@@ -480,6 +507,7 @@ footer .wrap {
   .cv { grid-row: auto; grid-column: auto }
 }
 @media (max-width: 360px) {
+  .identity, .herolinks { column-gap: 8px }
   .herolinks a { font-size: 14px }
   .recent .more { padding-inline: 8px; gap: 4px }
   nav.wrap, .links { font-size: 12px }

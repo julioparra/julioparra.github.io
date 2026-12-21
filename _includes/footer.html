@@ -1,10 +1,26 @@
 <footer>
   <div class="wrap">
-    <div class="footer-links">
-      <a href="{{ '/about/' | relative_url }}#contact">About &amp; contact</a>
-      <a href="https://inspirehep.net/authors/1519679">INSPIRE ↗</a>
-      <a href="https://scholar.google.com/citations?user=oASELmIAAAAJ&amp;hl=en">Google Scholar ↗</a>
-      <a href="{{ '/illustrations/' | relative_url }}">Illustrations</a>
+    <div>
+      <div class="footer-links">
+        <a href="{{ '/about/' | relative_url }}#contact">About &amp; contact</a>
+        <a href="https://inspirehep.net/authors/1519679">INSPIRE ↗</a>
+        <a href="https://scholar.google.com/citations?user=oASELmIAAAAJ&amp;hl=en">Google Scholar ↗</a>
+        <a href="{{ '/illustrations/' | relative_url }}">Illustrations</a>
+      </div>
+      <div class="footer-affiliations">
+        <span>Affiliations</span>
+        <div class="institutes">
+          <a href="https://www.ihes.fr/en/">
+            <img src="{{ '/images/IHES-logo-3-filets.png' | relative_url }}" width="1320" height="1182" alt="IHES">
+          </a>
+          <a href="https://www.kias.re.kr/kias/people/faculty/listScholars.do?schoolsCd=P&amp;menuNo=401005">
+            <img src="{{ '/images/kias.png' | relative_url }}" width="1673" height="921" alt="KIAS">
+          </a>
+          <a href="https://www.mpp.mpg.de/en/">
+            <img src="{{ '/images/mpp.svg' | relative_url }}" width="360" height="63" alt="Max Planck Institute for Physics">
+          </a>
+        </div>
+      </div>
     </div>
     <div class="footer-funding">
       <p>The European Research Council (ERC) supports my research through <a href="{{ '/gravitas/' | relative_url }}">GravitaS (grant&nbsp;{{ site.data.gravitas.grant }})</a>.</p>

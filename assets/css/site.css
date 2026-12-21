@@ -14,6 +14,7 @@
 body, h1, h2, h3, h4, p, figure { margin: 0 }
 html, body { background: white !important; color: var(--ink) !important }
 body { font: 17px/1.5 var(--face); overflow-wrap: anywhere }
+.highlight pre { overflow-x: auto }
 h1 { font-size: clamp(40px, 5vw, 75px); letter-spacing: -.05em; line-height: 1.04 }
 h2 { font-size: clamp(23px, 2.5vw, 37px); letter-spacing: -.038em; line-height: 1.14 }
 a { color: inherit; text-decoration: none }
@@ -165,10 +166,12 @@ body:not([data-view="home"]) .plates {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   column-gap: var(--gap);
-  align-items: baseline;
+  align-items: center;
   padding: clamp(32px, 3.35vw, 55px) 0;
 }
-.bio { grid-column: span 2 }
+.ihes-mark { display: block; width: clamp(86px, 8.5vw, 118px); height: auto }
+.bio { grid-column: span 2; display: flex; align-items: center; gap: clamp(18px, 2vw, 32px) }
+.about-profile .ihes-mark { float: right; width: 100px; margin: 0 0 6px 24px }
 .bio p {
   max-width: 62ch;
   font-size: clamp(18px, 1.52vw, 23px);
@@ -176,6 +179,11 @@ body:not([data-view="home"]) .plates {
   letter-spacing: -.016em;
   font-weight: 500;
   text-wrap: balance;
+}
+@media (max-width: 620px) {
+  .bio { display: block }
+  .bio .ihes-mark, .about-profile .ihes-mark { float: right; width: 19vw; margin: 2px 0 6px 14px }
+  .bio p { text-wrap: pretty }
 }
 .bio p a, .desc a { color: var(--a); text-decoration: underline; text-underline-offset: .16em }
 .herolinks {
@@ -315,20 +323,42 @@ body:not([data-view="home"]) .plates {
 
 /* Footer */
 footer { border-top: 1px solid var(--rule) }
-footer .wrap, .footer-links, .footer-funding { display: flex; align-items: center }
-footer .wrap { justify-content: space-between; gap: 24px; font-size: 14px; padding: 24px 0 30px }
+.footer-links, .footer-affiliations, .footer-funding { display: flex; align-items: center }
+footer .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 47fr) minmax(0, 53fr);
+  align-items: center;
+  gap: 30px;
+  font-size: 14px;
+  padding: 26px 0 30px;
+}
 .footer-links { flex-wrap: wrap; gap: 10px 22px }
-.footer-funding { gap: 22px; color: var(--muted) }
+.footer-affiliations { gap: 12px 24px; flex-wrap: wrap; color: var(--muted); margin-top: 20px }
+.institutes {
+  display: grid;
+  grid-template-columns: 19% 23% 45%;
+  justify-content: space-between;
+  align-items: center;
+  width: min(100%, 364px);
+}
+.institutes img { display: block; width: 100%; height: auto }
+.footer-funding {
+  justify-content: space-between;
+  gap: 22px;
+  color: var(--muted);
+  border-left: 1px solid var(--rule);
+  padding: 12px 0 12px clamp(28px, 4vw, 62px);
+}
 .footer-funding p { max-width: 46ch; text-wrap: balance }
 .footer-funding a { font-weight: 600; color: var(--a) }
 .erc-logo { display: block; width: 166px; height: auto; flex: none }
-@media (max-width: 1150px) {
-  footer .wrap { align-items: start; flex-direction: column }
-  .footer-funding { flex-direction: row-reverse }
+@media (max-width: 1140px) {
+  footer .wrap { grid-template-columns: minmax(0, 1fr); gap: 20px }
+  .footer-funding { justify-content: start; border: 0; border-top: 1px solid var(--rule); padding: 20px 0 0 }
   .footer-funding p { max-width: 55ch }
 }
 @media (max-width: 600px) {
-  .footer-funding { flex-direction: column-reverse; gap: 12px; align-items: start }
+  .footer-funding { flex-direction: column; gap: 12px; align-items: start }
   .footer-links { gap: 9px 16px }
 }
 @media (max-width: 490px) {
@@ -390,7 +420,7 @@ footer .wrap { justify-content: space-between; gap: 24px; font-size: 14px; paddi
   .line h2 { font-size: 26px }
   .feature { padding: 32px 0 }
   .feature p { margin: 16px 0 9px }
-  footer .wrap { font-size: 13px; gap: 9px 16px }
+  footer .wrap { font-size: 13px }
   .topic { margin-bottom: 36px }
   .topic h2 { font-size: 29px; max-width: 24ch }
   .topic p { max-width: 60ch }

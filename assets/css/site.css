@@ -202,7 +202,7 @@ body:not([data-view="home"]) .plates {
 .topic:target h2, .soft:target h2 { color: var(--a) }
 .topic p { font-size: clamp(16px, 1.24vw, 19px); line-height: 1.48; margin-bottom: 24px }
 .reading { margin-top: auto }
-.reading a, .library > a {
+.reading a, .library > a, .about-contact > a {
   border-top: 1px solid var(--rule);
   color: var(--a);
   font-weight: 600;
@@ -222,13 +222,25 @@ body:not([data-view="home"]) .plates {
 .library .desc { font-size: 18px; max-width: 58ch; line-height: 1.55 }
 .library .desc p + p { margin-top: 14px }
 .library .desc h2 { font-size: 26px; margin: 32px 0 9px }
-.library > a { font-size: 18px; margin-top: 12px; padding: 16px 0 }
+.library > a, .about-contact > a { font-size: 18px; margin-top: 12px; padding: 16px 0 }
 .library > a small { font-weight: 400; font-size: 15px; color: var(--muted); display: block; margin-top: 5px }
 
 /* About */
-.about-profile, .about-photo { margin-bottom: clamp(24px, 3vw, 32px) }
+.about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) minmax(15rem, 1fr);
+  gap: clamp(32px, 4vw, 56px);
+  align-items: start;
+}
+.about-profile p { text-wrap: pretty }
+.about-contact .desc h2 { margin-top: 0 }
+.about-contact > a { margin-top: 24px }
+@media (max-width: 780px) {
+  .about-layout { grid-template-columns: minmax(0, 1fr) }
+}
 .about-photo {
   display: block;
+  margin-bottom: clamp(24px, 3vw, 32px);
   width: 100%;
   height: auto;
 }

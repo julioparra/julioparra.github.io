@@ -29,7 +29,7 @@ Open [the local site](http://127.0.0.1:4001/). Restart the server after changing
 
 Each research panel lists featured readings from `_data/research.yml`. The full list and publication filters use `_data/paper_topics.yml`. A panel’s optional `filter` supplies its short menu label, such as TQFT.
 
-The homepage shows four papers and three upcoming talks at a time. Each list scrolls independently through the 12 most recent papers or all scheduled talks. The arrow advances one entry and returns to the start at the end. An event stays upcoming through its date in Paris. The Talks pages share a single schedule and link directly to the archive (`/talks/past/`), monthly view (`/talks/month/`) and recordings (`/talks/recordings/`).
+The homepage shows four papers and four upcoming talks at a time. Each list scrolls independently through the 12 most recent papers or all scheduled talks. The arrow advances one entry and returns to the start at the end. An event stays upcoming through its date in Paris. The Talks pages share a single schedule and link directly to the archive (`/talks/past/`), monthly view (`/talks/month/`) and recordings (`/talks/recordings/`).
 
 The site uses the blue and plum palette on white. Retired color variants are kept in `_design/archive/`, outside the published site.
 

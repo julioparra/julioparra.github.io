@@ -232,12 +232,13 @@ body:not([data-view="home"]) .plates {
   font-variant-numeric: tabular-nums;
   padding-top: 2px;
 }
-.events .row { justify-content: flex-start }
-.events time { min-width: 52px }
-.events p { font-size: 15px; color: var(--muted); margin-top: 3px }
+.events .row { justify-content: flex-start; align-items: center; gap: 12px }
+.events time { min-width: 48px }
+.talk-info { min-width: 0; font-size: 14px; line-height: 1.36; text-wrap: balance }
+.talk-info h3 { display: inline; margin-right: .25em }
+.talk-info span { display: inline-block; max-width: 100%; color: var(--muted) }
 /* Keep the initial lists short until scrolling is available. */
-.papers .list-viewport:not(.scrollable) .row:nth-child(n+5),
-.events .list-viewport:not(.scrollable) .row:nth-child(n+4) { display: none }
+.list-viewport:not(.scrollable) .row:nth-child(n+5) { display: none }
 .list-viewport.scrollable {
   overflow-y: auto;
   scroll-snap-type: y mandatory;
@@ -400,6 +401,9 @@ footer .wrap {
 @media (max-width: 1060px) {
   nav.wrap, .links { column-gap: clamp(13px, 1.94vw, 19px); font-size: 15px }
 }
+@media (min-width: 981px) and (max-width: 1060px) {
+  .events .row { min-height: 79px; padding: 8px 0 }
+}
 @media (max-width: 980px) {
   .recent { column-gap: 5% }
   .papers .row { display: grid; align-content: center; gap: 5px }
@@ -422,6 +426,7 @@ footer .wrap {
   .step svg { width: 22px }
   .recent { padding: 28px 0 43px; gap: 30px }
   .row { padding: 14px 0 }
+  .events .row { padding: 9px 0; min-height: 54px; gap: 8px }
   .line { padding-bottom: 10px }
   .line h2 { font-size: 26px }
   footer .wrap { font-size: 13px }

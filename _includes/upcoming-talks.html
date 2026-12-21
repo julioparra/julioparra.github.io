@@ -4,7 +4,7 @@
     <h2>Upcoming talks</h2>
     <a class="more" id="view-talks" href="{{ '/talks/' | relative_url }}">View talks <span aria-hidden="true">→</span></a>
   </div>
-  <div class="list-viewport" id="upcoming-talks" data-visible="3" role="region" aria-label="Upcoming talks">
+  <div class="list-viewport" id="upcoming-talks" data-visible="4" role="region" aria-label="Upcoming talks">
     <div class="list-rows">
       {% for talk in upcoming_talks %}
         {% include upcoming-talk-row.html talk=talk %}

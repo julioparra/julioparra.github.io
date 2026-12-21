@@ -43,7 +43,7 @@
       </div>
       <div class="pubactions">
         <a href="{{ url | escape }}">arXiv {{ id | escape }} <span aria-hidden="true">↗</span></a>
-        {% if paper.doi %}<a href="https://doi.org/{{ paper.doi | escape }}">Journal <span aria-hidden="true">↗</span></a>{% endif %}
+        {% include journal-reference.html paper=paper %}
       </div>
       {% if paper.abstract %}
         <details>

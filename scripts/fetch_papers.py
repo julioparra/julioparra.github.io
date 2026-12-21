@@ -213,8 +213,19 @@ def extract_paper(hit):
             paper["journal"] = pub_info["journal_title"]
         if "journal_volume" in pub_info:
             paper["journal_volume"] = pub_info["journal_volume"]
-        if "artid" in pub_info:
-            paper["journal_artid"] = pub_info["artid"]
+        if pub_info.get("journal_issue"):
+            paper["journal_issue"] = pub_info["journal_issue"]
+        article = pub_info.get("artid") or pub_info.get("page_start")
+        if article:
+            paper["journal_artid"] = article
+        # SciPost DOIs preserve the issue and zero-padded article number,
+        # even when an older INSPIRE record omits them.
+        scipost = re.fullmatch(r"10[.]21468/SciPostPhys[.]([0-9]+)[.]([0-9]+)[.]([0-9]+)",
+                               paper.get("doi", ""), re.IGNORECASE)
+        if scipost:
+            paper.setdefault("journal_volume", scipost[1])
+            paper.setdefault("journal_issue", scipost[2])
+            paper["journal_artid"] = scipost[3]
         if "year" in pub_info:
             paper["publication_year"] = pub_info["year"]
 
@@ -267,6 +278,8 @@ def write_yaml(papers):
             lines.append(f"  journal: \"{p['journal']}\"")
         if "journal_volume" in p:
             lines.append(f"  journal_volume: \"{p['journal_volume']}\"")
+        if "journal_issue" in p:
+            lines.append(f"  journal_issue: \"{p['journal_issue']}\"")
         if "journal_artid" in p:
             lines.append(f"  journal_artid: \"{p['journal_artid']}\"")
         if "publication_year" in p:

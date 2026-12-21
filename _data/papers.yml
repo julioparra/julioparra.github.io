@@ -146,6 +146,7 @@
   doi: "10.1103/rzbt-glhr"
   journal: "Phys.Rev.X"
   journal_volume: "16"
+  journal_issue: "4"
   journal_artid: "041065"
   publication_year: 2026
   authors:
@@ -163,6 +164,7 @@
   doi: "10.1103/w2z2-974w"
   journal: "Phys.Rev.D"
   journal_volume: "113"
+  journal_issue: "2"
   journal_artid: "024024"
   publication_year: 2026
   authors:
@@ -209,6 +211,7 @@
   doi: "10.1103/wqys-zsyf"
   journal: "Phys.Rev.D"
   journal_volume: "113"
+  journal_issue: "6"
   journal_artid: "066021"
   publication_year: 2026
   authors:
@@ -226,6 +229,7 @@
   doi: "10.1103/8m17-s2y8"
   journal: "Phys.Rev.Lett."
   journal_volume: "136"
+  journal_issue: "12"
   journal_artid: "121401"
   publication_year: 2026
   authors:
@@ -259,6 +263,7 @@
   doi: "10.1103/jzd1-qzkt"
   journal: "Phys.Rev.Lett."
   journal_volume: "135"
+  journal_issue: "14"
   journal_artid: "141401"
   publication_year: 2025
   authors:
@@ -340,6 +345,7 @@
   doi: "10.1103/PhysRevLett.132.131401"
   journal: "Phys.Rev.Lett."
   journal_volume: "132"
+  journal_issue: "13"
   journal_artid: "131401"
   publication_year: 2024
   authors:
@@ -357,6 +363,7 @@
   doi: "10.1103/PhysRevLett.132.091402"
   journal: "Phys.Rev.Lett."
   journal_volume: "132"
+  journal_issue: "9"
   journal_artid: "091402"
   publication_year: 2024
   authors:
@@ -375,6 +382,7 @@
   doi: "10.1103/PhysRevD.108.024025"
   journal: "Phys.Rev.D"
   journal_volume: "108"
+  journal_issue: "2"
   journal_artid: "024025"
   publication_year: 2023
   authors:
@@ -416,6 +424,7 @@
   doi: "10.1103/PhysRevD.108.026007"
   journal: "Phys.Rev.D"
   journal_volume: "108"
+  journal_issue: "2"
   journal_artid: "026007"
   publication_year: 2023
   authors:
@@ -433,6 +442,7 @@
   doi: "10.1103/PhysRevLett.129.221602"
   journal: "Phys.Rev.Lett."
   journal_volume: "129"
+  journal_issue: "22"
   journal_artid: "221602"
   publication_year: 2022
   authors:
@@ -450,6 +460,7 @@
   doi: "10.1103/PhysRevD.106.045016"
   journal: "Phys.Rev.D"
   journal_volume: "106"
+  journal_issue: "4"
   journal_artid: "045016"
   publication_year: 2022
   authors:
@@ -499,6 +510,7 @@
   doi: "10.1103/PhysRevLett.128.161103"
   journal: "Phys.Rev.Lett."
   journal_volume: "128"
+  journal_issue: "16"
   journal_artid: "161103"
   publication_year: 2022
   authors:
@@ -568,6 +580,7 @@
   doi: "10.1103/PhysRevLett.126.171601"
   journal: "Phys.Rev.Lett."
   journal_volume: "126"
+  journal_issue: "17"
   journal_artid: "171601"
   publication_year: 2021
   authors:
@@ -588,6 +601,7 @@
   doi: "10.1103/PhysRevLett.126.201602"
   journal: "Phys.Rev.Lett."
   journal_volume: "126"
+  journal_issue: "20"
   journal_artid: "201602"
   publication_year: 2021
   authors:
@@ -655,6 +669,7 @@
   doi: "10.1103/PhysRevLett.125.031601"
   journal: "Phys.Rev.Lett."
   journal_volume: "125"
+  journal_issue: "3"
   journal_artid: "031601"
   publication_year: 2020
   authors:
@@ -672,7 +687,8 @@
   doi: "10.21468/SciPostPhys.9.1.010"
   journal: "SciPost Phys."
   journal_volume: "9"
-  journal_artid: "10"
+  journal_issue: "1"
+  journal_artid: "010"
   publication_year: 2020
   authors:
     - "Kaidi, Justin"
@@ -688,6 +704,7 @@
   doi: "10.1103/PhysRevLett.124.051601"
   journal: "Phys.Rev.Lett."
   journal_volume: "124"
+  journal_issue: "5"
   journal_artid: "051601"
   publication_year: 2020
   authors:
@@ -719,6 +736,7 @@
   doi: "10.21468/SciPostPhys.10.1.016"
   journal: "SciPost Phys."
   journal_volume: "10"
+  journal_issue: "1"
   journal_artid: "016"
   publication_year: 2021
   authors:
@@ -736,6 +754,7 @@
   doi: "10.1103/PhysRevLett.124.121601"
   journal: "Phys.Rev.Lett."
   journal_volume: "124"
+  journal_issue: "12"
   journal_artid: "121601"
   publication_year: 2020
   authors:
@@ -752,6 +771,7 @@
   doi: "10.1098/rspa.2019.0722"
   journal: "Proc.Roy.Soc.Lond.A"
   journal_volume: "476"
+  journal_issue: "2235"
   journal_artid: "20190722"
   publication_year: 2020
   authors:
@@ -784,6 +804,7 @@
   doi: "10.1103/PhysRevD.98.086021"
   journal: "Phys.Rev.D"
   journal_volume: "98"
+  journal_issue: "8"
   journal_artid: "086021"
   publication_year: 2018
   authors:
@@ -805,6 +826,7 @@
   doi: "10.1103/PhysRevLett.121.101604"
   journal: "Phys.Rev.Lett."
   journal_volume: "121"
+  journal_issue: "10"
   journal_artid: "101604"
   publication_year: 2018
   authors:
@@ -821,6 +843,7 @@
   doi: "10.1103/PhysRevD.96.066004"
   journal: "Phys.Rev.D"
   journal_volume: "96"
+  journal_issue: "6"
   journal_artid: "066004"
   publication_year: 2017
   authors:

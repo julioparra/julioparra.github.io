@@ -77,7 +77,7 @@ description: GravitaS is Julio Parra-Martinez’s ERC Starting Grant at IHES, st
           </div>
           <div class="grant-sources">
             <a href="https://arxiv.org/abs/{{ paper.arxivnumber | escape }}">arXiv {{ paper.arxivnumber | escape }} <span aria-hidden="true">↗</span></a>
-            {% if paper.doi %}<a href="https://doi.org/{{ paper.doi | escape }}">Journal <span aria-hidden="true">↗</span></a>{% endif %}
+            {% include journal-reference.html paper=paper %}
           </div>
         </li>
       {% endfor %}

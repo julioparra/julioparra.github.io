@@ -1,0 +1,18 @@
+{%- assign work = include.paper -%}
+{%- if work.doi or work.journal -%}
+  {%- if work.doi %}<a href="https://doi.org/{{ work.doi | escape }}">{% endif -%}
+  {%- if work.journal -%}
+    <cite>{{ work.journal | escape }}</cite>
+    {%- if work.journal_volume or work.journal_artid or work.journal_issue -%}
+      {%- if work.journal_volume %} {{ work.journal_volume | escape }}{% endif -%}
+      {%- if work.publication_year %} ({{ work.publication_year }}){% endif -%}
+      {%- if work.journal_issue %} {{ work.journal_issue | escape }}{% if work.journal_artid %},{% endif %}{% endif -%}
+      {%- if work.journal_artid %} {{ work.journal_artid | escape }}{% endif -%}
+    {%- elsif work.doi == '10.1103/rrr4-bjw6' %} (accepted)
+    {%- elsif work.publication_year %} ({{ work.publication_year }})
+    {%- endif -%}
+  {%- else -%}
+    DOI {{ work.doi | escape }}
+  {%- endif -%}
+  {%- if work.doi %} <span aria-hidden="true">↗</span></a>{% endif -%}
+{%- endif -%}

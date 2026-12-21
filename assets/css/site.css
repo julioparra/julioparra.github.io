@@ -44,7 +44,9 @@ nav.wrap {
   font-weight: 600;
 }
 nav.wrap, .links { gap: clamp(20px, 2.6vw, 43px) }
-.links { display: flex }
+.links { display: flex; align-items: baseline }
+.links a { white-space: nowrap }
+.links .erc-mark { width: 1.65em; height: auto; margin-left: .35em; vertical-align: -.5em }
 .links [aria-current] { text-decoration: underline; text-underline-offset: 6px; color: var(--a) }
 .site-name {
   font-size: clamp(20px, 1.62vw, 24px);
@@ -350,8 +352,10 @@ footer .wrap { justify-content: space-between; gap: 24px; font-size: 14px; paddi
   .topic:last-child:nth-child(odd) > a { grid-row: 1 / 4 }
   .topic:last-child:nth-child(odd) h2 { margin-top: 0 }
 }
-@media (max-width: 980px) {
+@media (max-width: 1060px) {
   nav.wrap, .links { column-gap: clamp(13px, 1.94vw, 19px); font-size: 15px }
+}
+@media (max-width: 980px) {
   .recent { column-gap: 5% }
   .papers .row { display: grid; gap: 5px }
   .row h3 { font-size: 16px }
@@ -385,7 +389,7 @@ footer .wrap { justify-content: space-between; gap: 24px; font-size: 14px; paddi
   .soft, .drawings figure { gap: 18px }
   .drawings figure { margin-bottom: 36px }
 }
-@media (max-width: 835px) {
+@media (max-width: 880px) {
   nav.wrap { grid-template-columns: 1fr auto; row-gap: 11px; padding: 16px 0 14px }
   .links { grid-row: 2; grid-column: 1/-1; justify-content: space-between; gap: 5px; width: 100% }
   nav.wrap, .links { font-size: clamp(13px, 3.2vw, 15px) }
@@ -411,7 +415,7 @@ footer .wrap { justify-content: space-between; gap: 24px; font-size: 14px; paddi
   .line h2 { font-size: clamp(21px, 6.42vw, 26px) }
   .more { font-size: clamp(13px, 3.54vw, 14px); padding: 7px 10px; gap: 6px; min-height: 38px }
 }
-@media (max-width: 410px) {
+@media (max-width: 490px) {
   nav.wrap { grid-template-columns: repeat(4, max-content); justify-content: space-between; column-gap: 0 }
   .links { display: contents }
   .links a { justify-self: start }

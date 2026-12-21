@@ -26,14 +26,13 @@ description: GravitaS is Julio Parra-Martinez’s ERC Starting Grant at IHES, st
 
   <section class="grant-aims" aria-label="Research objectives">
     {% for aim in project.aims %}
-      {% assign topic = site.data.research | where: 'id', aim.topic | first %}
+      {% assign visual = aim %}
+      {% if aim.topic %}
+        {% assign visual = site.data.research | where: 'id', aim.topic | first %}
+      {% endif %}
       <div>
-        <h2>
-          <a href="{{ '/research/' | relative_url }}#{{ topic.id }}">
-            {% include illustration.html topic=topic decorative=true %}
-            {{ aim.title | escape }} <span aria-hidden="true">→</span>
-          </a>
-        </h2>
+        {% include illustration.html topic=visual %}
+        <h2>{{ aim.title | escape }}</h2>
         <p>{{ aim.text | escape }}</p>
       </div>
     {% endfor %}
@@ -60,5 +59,30 @@ description: GravitaS is Julio Parra-Martinez’s ERC Starting Grant at IHES, st
       </div>
     {% endif %}
   </section>
+
+  <section class="grant-publications" id="publications" aria-labelledby="grant-publications-title">
+    <h2 id="grant-publications-title">Publications supported by the grant</h2>
+    <ul role="list">
+      {% for entry in project.publications %}
+        {% assign paper = site.data.papers | where: 'arxivnumber', entry.arxivnumber | first | default: entry %}
+        <li>
+          <div>
+            <h3>{% include paper-title.html paper=paper %}</h3>
+            <p>
+              {%- for author in paper.authors -%}
+                {%- unless forloop.first %}, {% endunless -%}
+                {{- author | split: ', ' | reverse | join: ' ' | escape -}}
+              {%- endfor -%}
+            </p>
+          </div>
+          <div class="grant-sources">
+            <a href="https://arxiv.org/abs/{{ paper.arxivnumber | escape }}">arXiv {{ paper.arxivnumber | escape }} <span aria-hidden="true">↗</span></a>
+            {% if paper.doi %}<a href="https://doi.org/{{ paper.doi | escape }}">Journal <span aria-hidden="true">↗</span></a>{% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+
   <p class="grant-note">Funded by the European Union. The views and opinions expressed here are my own and do not necessarily represent those of the EU or the European Research Council Executive Agency. Neither the EU nor the granting authority is responsible for them.</p>
 </article>

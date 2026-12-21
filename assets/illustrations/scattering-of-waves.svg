@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <title>Scattering of waves</title>
+  <desc>Parallel wavefronts approach a compact object from the left. Circular fronts show the waves scattered by the object.</desc>
+  <rect width="600" height="400" fill="#36558f"/>
+  <g transform="translate(292 200)" fill="none" stroke-width="4.3">
+    <g stroke="#d4e4bc">
+      <circle r="110"/>
+      <circle r="165"/>
+      <circle r="220"/>
+      <circle r="275"/>
+      <circle r="330"/>
+    </g>
+    <path transform="rotate(17)" stroke="#96acb7"
+          d="M-302.5 -300v600 M-247.5 -300v600 M-192.5 -300v600 M-137.5 -300v600 M-82.5 -300v600"/>
+    <circle r="58" fill="#48233c"/>
+  </g>
+</svg>

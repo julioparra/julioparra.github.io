@@ -9,11 +9,10 @@
 {%- endfor -%}
 {%- for paper in papers limit: row_limit -%}
   {%- assign id = paper.arxivnumber -%}
-  {%- assign title = paper.title | replace: 'love numbers', 'Love numbers' | replace: 'schwarzschild', 'Schwarzschild' | replace: 'Property f implies', 'Property F implies' -%}
   {%- assign url = 'https://arxiv.org/abs/' | append: id -%}
   {% if include.recent %}
     <a class="row" href="{{ url | escape }}">
-      <h3>{{ title | escape }}</h3>
+      <h3>{% include paper-title.html paper=paper %}</h3>
       <span class="code">{{ id | escape }} <span aria-hidden="true">↗</span></span>
     </a>
   {% else %}
@@ -29,7 +28,7 @@
           {{ topic | escape }}
         {%- endfor -%}
       </div>
-      <h2><a href="{{ url | escape }}">{{ title | escape }}</a></h2>
+      <h2><a href="{{ url | escape }}">{% include paper-title.html paper=paper %}</a></h2>
       <div class="by">
         {%- for author in paper.authors -%}
           {%- assign name = author | split: ', ' | reverse | join: ' ' -%}

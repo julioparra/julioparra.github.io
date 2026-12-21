@@ -4,7 +4,12 @@
     <div class="links">
       {% for label in site.navigation %}
         {% assign slug = label | downcase %}
-        <a href="{{ '/' | append: slug | append: '/' | relative_url }}"{% if page.nav == slug %} aria-current="page"{% endif %}>{{ label | escape }}</a>
+        <a href="{{ '/' | append: slug | append: '/' | relative_url }}"{% if page.nav == slug %} aria-current="page"{% endif %}>
+          {{- label | escape -}}
+          {%- if slug == 'gravitas' -%}
+            <img class="erc-mark" src="{{ '/images/erc.png' | relative_url }}" width="1083" height="1045" alt="">
+          {%- endif -%}
+        </a>
       {% endfor %}
     </div>
     <a class="cv" href="{{ '/cv_short.pdf' | relative_url }}" aria-label="CV (PDF)">CV <span aria-hidden="true">↗</span></a>

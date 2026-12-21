@@ -33,7 +33,9 @@ The homepage shows the latest four papers and the next three talks. An arrow rev
 
 The site uses the blue and plum palette on white. Retired color variants are kept in `_design/archive/`, outside the published site.
 
-The project page and footer share the [official Horizon Europe logo](https://erc.europa.eu/support/logos) in `images/erc-eu.png` and the grant number from `_data/gravitas.yml`. See the [GravitaS grant record](https://cordis.europa.eu/project/id/101221094) and [ERC communication guidance](https://erc.europa.eu/manage-your-project/communicate-your-research).
+The GravitaS publication list follows `publications` in `_data/gravitas.yml`. Add a quoted `arxivnumber` after confirming the paper acknowledges the grant. For papers outside the personal archive, include `title` and an `authors` list in “Last, First” format. Project-only entries stay off the personal Publications page.
+
+The GravitaS menu link uses the [standard ERC mark](https://erc.europa.eu/support/logos) in `images/erc.png`. The project page and footer share the [official Horizon Europe logo](https://erc.europa.eu/support/logos) in `images/erc-eu.png` and the grant number from `_data/gravitas.yml`. See the [GravitaS grant record](https://cordis.europa.eu/project/id/101221094) and [ERC communication guidance](https://erc.europa.eu/manage-your-project/communicate-your-research).
 
 ## Team
 

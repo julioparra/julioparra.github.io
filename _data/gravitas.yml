@@ -1,8 +1,9 @@
 grant: "101221094"
 
-# Each topic identifies an existing illustration and section on Research.
+# Use a Research topic or a project-specific illustration with alt text.
 aims:
-  - topic: tides
+  - illustration: scattering-of-waves
+    alt: Parallel wavefronts approach a compact object from the left. Circular wavefronts spread out from the object.
     title: Scattering of waves
     text: >-
       We study how gravitational waves scatter off black holes and neutron stars.
@@ -31,3 +32,19 @@ researchers:
     role: PhD student
 visitors:
   - Asaad Elkhidir
+
+# List papers that acknowledge grant 101221094. Page references are for the
+# acknowledgements in the arXiv PDFs, except where the journal is noted.
+# For papers outside Julio's archive, supply the title and authors here.
+publications:
+  - arxivnumber: "2612.17318" # p. 7
+  - arxivnumber: "2612.04246" # p. 6
+  - arxivnumber: "2611.18827" # p. 6
+  - arxivnumber: "2610.20452" # p. 5
+  - arxivnumber: "2610.20451" # p. 5
+  - arxivnumber: "2610.13514" # p. 113
+  - arxivnumber: "2609.25875" # p. 23
+  - arxivnumber: "2609.01714" # p. 26
+    title: On-shell recursion and soft theorems for worldline quantum field theory
+    authors: ["Castet, Nathan", "He, Vincent F."]
+  - arxivnumber: "2510.00989" # JHEP 10 (2026) 267, Acknowledgements

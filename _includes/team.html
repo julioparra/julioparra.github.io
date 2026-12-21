@@ -10,10 +10,29 @@
     {% if tab == include.view and group.members.size > 0 %}
       <section class="team-group" id="{{ group.group | slugify }}">
         <h2>{{ group.group | escape }}</h2>
-        <ul role="list">
-          {% for name in group.members %}
-            <li>
-              {% unless group.former %}
+        {% if group.former %}
+          <table class="former-members" aria-label="{{ group.group | escape }}">
+            <thead>
+              <tr>
+                <th scope="col">Name</th>
+                <th scope="col">Former role</th>
+                <th scope="col">Current position</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for member in group.members %}
+                <tr>
+                  <th scope="row">{{ member.name | escape }}</th>
+                  <td><span aria-hidden="true">Former role</span>{{ member.role | escape }}</td>
+                  <td><span aria-hidden="true">Current position</span>{{ member.position | escape }}</td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        {% else %}
+          <ul role="list">
+            {% for name in group.members %}
+              <li>
                 {% assign key = name | slugify %}
                 {% assign portrait = portraits | where: 'basename', key | first %}
                 {% if portrait %}
@@ -22,11 +41,11 @@
                   {% assign parts = name | split: ' ' %}
                   <span class="team-photo" aria-hidden="true">{{ parts.first | slice: 0 | upcase }}{% if parts.size > 1 %}{{ parts.last | slice: 0 | upcase }}{% endif %}</span>
                 {% endif %}
-              {% endunless %}
-              <span>{{ name | escape }}</span>
-            </li>
-          {% endfor %}
-        </ul>
+                <span>{{ name | escape }}</span>
+              </li>
+            {% endfor %}
+          </ul>
+        {% endif %}
       </section>
     {% endif %}
   {% endfor %}

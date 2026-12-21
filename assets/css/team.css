@@ -55,3 +55,42 @@
   .team-group { --photo-size: 58px }
   .team-group ul { grid-template-columns: minmax(0, 1fr) }
 }
+
+.former-members {
+  grid-column: 1 / -1;
+  margin-top: 20px;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  line-height: 1.4;
+}
+.former-members th { text-align: left; font-weight: 500 }
+.former-members thead th, .former-members td span {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+  padding-bottom: 7px;
+}
+.former-members thead th:first-child { width: 30.7% }
+.former-members thead th:nth-child(2) { width: 29% }
+.former-members tbody tr { border-top: 1px solid var(--rule) }
+.former-members tbody th { font-size: clamp(17px, 1.55vw, 20px); letter-spacing: -.015em }
+.former-members tbody :is(th, td) { padding: 14px 14px 14px 0; vertical-align: baseline }
+.former-members td:last-child { padding-right: 0 }
+.former-members td span { display: none }
+@media (max-width: 760px) {
+  .former-members { margin-top: 0; font-size: 16px }
+}
+@media (max-width: 620px) {
+  .former-members, .former-members tbody { display: block }
+  .former-members thead { position: absolute; clip-path: inset(50%); width: 1px; overflow: hidden }
+  .former-members tbody tr {
+    display: grid;
+    grid-template-columns: 35% 1fr;
+    gap: 12px 5%;
+    padding: 16px 0;
+  }
+  .former-members tbody :is(th, td) { padding: 0 }
+  .former-members tbody th { grid-row: span 2 }
+  .former-members td span { display: block; padding-bottom: 2px; font-size: 13px }
+}

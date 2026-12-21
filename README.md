@@ -41,7 +41,9 @@ In `_data/team.yml`, replace `members: []` with a list of names. Repeat this str
 
 The Visitors tab at `/team/visitors/` lists groups marked `tab: visitors`. Add visiting researchers to the Visitors list in the same file.
 
-Current members and visitors have circular placeholders with their initials. To replace one, put a portrait in `images/team/` with the lowercase, hyphenated name as its filename, for example `sara-maggio.jpg` or `vincent-fuhai-he.webp`. Jekyll picks it up at build time. Use one image per person. Groups marked `former: true` show names only.
+Current members and visitors have circular placeholders with their initials. To replace one, put a portrait in `images/team/` with the lowercase, hyphenated name as its filename, for example `sara-maggio.jpg` or `vincent-fuhai-he.webp`. Jekyll picks it up at build time. Use one image per person.
+
+For groups marked `former: true`, each entry in `members` has a `name`, a `role` held in the group and a `position` describing the current appointment or degree program. These rows have no portraits.
 
 ## Automation
 

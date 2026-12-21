@@ -2,7 +2,7 @@
 {%- assign days = site.data.papers | group_by: 'preprint_date' | sort: 'name' | reverse -%}
 {%- assign papers = '' | split: '' -%}
 {%- assign row_limit = site.data.papers.size -%}
-{%- if include.recent -%}{%- assign row_limit = 4 -%}{%- endif -%}
+{%- if include.recent -%}{%- assign row_limit = 12 -%}{%- endif -%}
 {%- for day in days -%}
   {%- assign papers = papers | concat: day.items -%}
   {%- if papers.size >= row_limit -%}{%- break -%}{%- endif -%}
@@ -12,7 +12,8 @@
   {%- assign url = 'https://arxiv.org/abs/' | append: id -%}
   {% if include.recent %}
     <a class="row" href="{{ url | escape }}">
-      <h3>{% include paper-title.html paper=paper %}</h3>
+      {% capture recent_title %}{% include paper-title.html paper=paper %}{% endcapture %}
+      <h3>{{ recent_title | replace: '\(F\)', '<i>F</i>' }}</h3>
       <span class="code">{{ id | escape }} <span aria-hidden="true">↗</span></span>
     </a>
   {% else %}

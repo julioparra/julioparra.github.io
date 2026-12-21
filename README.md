@@ -17,7 +17,7 @@ Open [the local site](http://127.0.0.1:4001/). Restart the server after changing
 
 | Content | Where to edit |
 | --- | --- |
-| Introduction and featured lecture | `index.html`. The lecture name matches a record in `_data/talks.yml`. |
+| Homepage introduction | `index.html` |
 | GravitaS | `gravitas.html` and `_data/gravitas.yml`. Add supported visitors to `visitors` and funded team members to `researchers`. Only these names appear on the grant page. |
 | Team | Edit `_data/team.yml`. Empty groups are hidden and both groups and members follow file order. |
 | Research descriptions and reading lists | `_data/research.yml`. Each item has a stable link such as `/research/#tides`. File order controls the Research and Illustrations pages and the homepage carousel, which includes every illustrated topic. The strip on other pages shows the first three to nine illustrated topics as space allows. |
@@ -29,7 +29,7 @@ Open [the local site](http://127.0.0.1:4001/). Restart the server after changing
 
 Each research panel lists featured readings from `_data/research.yml`. The full list and publication filters use `_data/paper_topics.yml`. A panel’s optional `filter` supplies its short menu label, such as TQFT.
 
-The homepage shows the latest four papers and the next three talks. An arrow reveals any additional upcoming talks. An event stays upcoming through its date in Paris. The Talks pages share a single schedule and link directly to the archive (`/talks/past/`), monthly view (`/talks/month/`) and recordings (`/talks/recordings/`).
+The homepage shows four papers and three upcoming talks at a time. Each list scrolls independently through the 12 most recent papers or all scheduled talks. The arrow advances one entry and returns to the start at the end. An event stays upcoming through its date in Paris. The Talks pages share a single schedule and link directly to the archive (`/talks/past/`), monthly view (`/talks/month/`) and recordings (`/talks/recordings/`).
 
 The site uses the blue and plum palette on white. Retired color variants are kept in `_design/archive/`, outside the published site.
 

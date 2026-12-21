@@ -235,27 +235,33 @@ body:not([data-view="home"]) .plates {
 .events .row { justify-content: flex-start }
 .events time { min-width: 52px }
 .events p { font-size: 15px; color: var(--muted); margin-top: 3px }
-.events summary {
+/* Keep the initial lists short until scrolling is available. */
+.papers .list-viewport:not(.scrollable) .row:nth-child(n+5),
+.events .list-viewport:not(.scrollable) .row:nth-child(n+4) { display: none }
+.list-viewport.scrollable {
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  scrollbar-width: none;
+}
+.scrollable .list-rows { display: grid; grid-auto-rows: 1fr }
+.scrollable .row { scroll-snap-align: start; align-items: center }
+.scrollable .row:focus-visible { outline-offset: -2px }
+.list-arrow {
   display: grid;
   place-items: center;
   width: 44px;
   height: 44px;
+  border: 0;
+  background: none;
   margin: 0 auto;
   color: var(--a);
   cursor: pointer;
-  list-style: none;
 }
-.events summary::-webkit-details-marker { display: none }
-.events summary:hover { color: var(--ink) }
-.events details[open] { position: relative; padding-bottom: 44px }
-.events details[open] summary { position: absolute; inset: auto 0 0 }
-.events details[open] svg { transform: rotate(180deg) }
-.feature { border-top: 1px solid var(--rule); padding: 50px 0 }
-.feature .wrap { display: grid; grid-template-columns: 1.4fr 1fr; gap: 9%; align-items: center }
-.sub { font: bold 12px/1.4 var(--face); letter-spacing: .07em; text-transform: uppercase; margin-bottom: 13px; color: var(--a) }
-.feature h2 { max-width: 26ch; font-weight: 600; font-size: clamp(28px, 3.2vw, 46px); line-height: 1.13; text-wrap: balance }
-.feature p { font-size: 16px; margin-bottom: 12px; max-width: 41ch }
-.feature a { color: var(--a); font-weight: 500; font-size: 15px }
+.list-arrow:hover { color: var(--ink) }
+.list-arrow.return-to-start svg { transform: rotate(180deg) }
+@media (prefers-reduced-motion: no-preference) {
+  .list-viewport { scroll-behavior: smooth }
+}
 
 /* Research and secondary pages */
 [data-view="research"] .section { padding-top: clamp(12px, 1.25vw, 20px) }
@@ -396,7 +402,7 @@ footer .wrap {
 }
 @media (max-width: 980px) {
   .recent { column-gap: 5% }
-  .papers .row { display: grid; gap: 5px }
+  .papers .row { display: grid; align-content: center; gap: 5px }
   .row h3 { font-size: 16px }
 }
 @media (min-width: 781px) and (max-width: 920px) {
@@ -408,7 +414,7 @@ footer .wrap {
   nav.wrap, .links { font-size: 14px }
 }
 @media (max-width: 780px) {
-  .identity, .recent, .feature .wrap, .areas, .soft, .drawings figure { grid-template-columns: 1fr; gap: 0 }
+  .identity, .recent, .areas, .soft, .drawings figure { grid-template-columns: 1fr; gap: 0 }
   .identity { gap: 13px; padding: 27px 0 }
   .bio { grid-column: 1 }
   .bio p { max-width: 59ch; font-size: 17px }
@@ -418,8 +424,6 @@ footer .wrap {
   .row { padding: 14px 0 }
   .line { padding-bottom: 10px }
   .line h2 { font-size: 26px }
-  .feature { padding: 32px 0 }
-  .feature p { margin: 16px 0 9px }
   footer .wrap { font-size: 13px }
   .topic { margin-bottom: 36px }
   .topic h2 { font-size: 29px; max-width: 24ch }

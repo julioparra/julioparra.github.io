@@ -3,5 +3,10 @@
     <h2>Recent papers</h2>
     <a class="more" id="all-papers" href="{{ '/publications/' | relative_url }}">All papers <span aria-hidden="true">→</span></a>
   </div>
-  {% include paper-rows.html recent=true %}
+  <div class="list-viewport" id="recent-papers" data-visible="4" role="region" aria-label="Recent papers">
+    <div class="list-rows">
+      {% include paper-rows.html recent=true %}
+    </div>
+  </div>
+  {% include list-arrow.html list="recent-papers" label="papers" %}
 </section>

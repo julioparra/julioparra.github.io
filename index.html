@@ -1,7 +1,6 @@
 ---
 layout: default
 nav: home
-featured_lecture: HoloGrav Young Frontiers Meeting 2025
 ---
 <div class="identity wrap">
   <h1 class="visually-hidden">{{ site.title }} · Research, papers and talks</h1>
@@ -23,19 +22,3 @@ featured_lecture: HoloGrav Young Frontiers Meeting 2025
   {% include recent-papers.html %}
   {% include upcoming-talks.html %}
 </div>
-
-{% assign lecture = site.data.talks | where: 'name', page.featured_lecture | first %}
-{% if lecture.video %}
-  <section class="feature">
-    <div class="wrap">
-      <div>
-        <div class="sub">Lecture series &nbsp; / &nbsp; {{ lecture.name | escape }}</div>
-        <h2>{{ lecture.title | escape }}</h2>
-      </div>
-      <div>
-        <p>How can methods developed for particle physics help us understand gravitational waves?</p>
-        <a href="{{ lecture.video | escape }}">Watch the lectures ↗</a>
-      </div>
-    </div>
-  </section>
-{% endif %}

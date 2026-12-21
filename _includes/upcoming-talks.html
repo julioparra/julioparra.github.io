@@ -4,22 +4,14 @@
     <h2>Upcoming talks</h2>
     <a class="more" id="view-talks" href="{{ '/talks/' | relative_url }}">View talks <span aria-hidden="true">→</span></a>
   </div>
-  {% for talk in upcoming_talks limit: 3 %}
-    {% include upcoming-talk-row.html talk=talk %}
-  {% else %}
-    <p>No upcoming talks are scheduled.</p>
-  {% endfor %}
-  {% if upcoming_talks.size > 3 %}
-    <details>
-      <summary>
-        <span class="visually-hidden">More upcoming talks</span>
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <path d="M12 3v17M5 13l7 7 7-7"/>
-        </svg>
-      </summary>
-      {% for talk in upcoming_talks offset: 3 %}
+  <div class="list-viewport" id="upcoming-talks" data-visible="3" role="region" aria-label="Upcoming talks">
+    <div class="list-rows">
+      {% for talk in upcoming_talks %}
         {% include upcoming-talk-row.html talk=talk %}
+      {% else %}
+        <p>No upcoming talks are scheduled.</p>
       {% endfor %}
-    </details>
-  {% endif %}
+    </div>
+  </div>
+  {% include list-arrow.html list="upcoming-talks" label="upcoming talks" %}
 </section>

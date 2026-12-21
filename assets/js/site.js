@@ -29,3 +29,34 @@
     items[index].scrollIntoView({ block: 'nearest', inline: twoRows() ? 'center' : 'nearest' });
   });
 })();
+
+for (const button of document.querySelectorAll('.list-arrow')) {
+  const list = document.getElementById(button.getAttribute('aria-controls'));
+  const rows = list.querySelector('.list-rows');
+  const visible = Number(list.dataset.visible);
+  if (rows.children.length <= visible) continue;
+
+  list.classList.add('scrollable');
+  list.tabIndex = 0;
+  button.hidden = false;
+  const moreLabel = button.getAttribute('aria-label');
+  const atEnd = () => list.scrollTop >= list.scrollHeight - list.clientHeight - 1;
+  function updateArrow() {
+    const end = atEnd();
+    button.classList.toggle('return-to-start', end);
+    button.setAttribute('aria-label', end ? button.dataset.startLabel : moreLabel);
+  }
+
+  // Grid rows share a height, including after titles wrap or math is typeset.
+  const rowHeight = () => rows.firstElementChild.getBoundingClientRect().height;
+  function fit() {
+    list.style.height = rowHeight() * visible + 'px';
+    updateArrow();
+  }
+  fit();
+  new ResizeObserver(fit).observe(rows);
+  list.addEventListener('scroll', updateArrow);
+  button.addEventListener('click', () => {
+    list.scrollTo({ top: atEnd() ? 0 : list.scrollTop + rowHeight() });
+  });
+}

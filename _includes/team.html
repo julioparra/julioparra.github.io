@@ -1,0 +1,33 @@
+{% assign portraits = site.static_files | where_exp: "file", "file.path contains '/images/team/'" %}
+<section class="section wrap library team">
+  <h1>Team</h1>
+  <nav class="section-tabs" aria-label="Team">
+    <a href="{{ '/team/' | relative_url }}"{% if include.view == 'members' %} aria-current="page"{% endif %}>Members</a>
+    <a href="{{ '/team/visitors/' | relative_url }}"{% if include.view == 'visitors' %} aria-current="page"{% endif %}>Visitors</a>
+  </nav>
+  {% for group in site.data.team %}
+    {% assign tab = group.tab | default: 'members' %}
+    {% if tab == include.view and group.members.size > 0 %}
+      <section class="team-group" id="{{ group.group | slugify }}">
+        <h2>{{ group.group | escape }}</h2>
+        <ul role="list">
+          {% for name in group.members %}
+            <li>
+              {% unless group.former %}
+                {% assign key = name | slugify %}
+                {% assign portrait = portraits | where: 'basename', key | first %}
+                {% if portrait %}
+                  <img class="team-photo" src="{{ portrait.path | relative_url | escape }}" width="80" height="80" alt="">
+                {% else %}
+                  {% assign parts = name | split: ' ' %}
+                  <span class="team-photo" aria-hidden="true">{{ parts.first | slice: 0 | upcase }}{% if parts.size > 1 %}{{ parts.last | slice: 0 | upcase }}{% endif %}</span>
+                {% endif %}
+              {% endunless %}
+              <span>{{ name | escape }}</span>
+            </li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endif %}
+  {% endfor %}
+</section>

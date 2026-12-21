@@ -1,7 +1,7 @@
 {% include talks-data.html %}
 <section class="section wrap library talk-archive">
   <h1>Talks</h1>
-  <nav class="talk-tabs" aria-label="Talks">
+  <nav class="section-tabs talk-tabs" aria-label="Talks">
     <a href="{{ '/talks/' | relative_url }}"{% if include.view == 'upcoming' %} aria-current="page"{% endif %}>Upcoming</a>
     <a href="{{ '/talks/past/' | relative_url }}"{% if include.view == 'past' %} aria-current="page"{% endif %}>Past talks</a>
     <a href="{{ '/talks/month/' | relative_url }}"{% if include.view == 'month' %} aria-current="page"{% endif %}>Month</a>

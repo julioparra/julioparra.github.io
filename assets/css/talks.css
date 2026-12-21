@@ -1,32 +1,5 @@
-.talk-tabs {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 8px;
-  margin: 0 0 24px;
-  padding: 0;
-}
-.talk-tabs a {
-  display: grid;
-  place-items: center;
-  min-height: 44px;
-  padding: 8px 4px;
-  font: 600 15px/1.3 var(--face);
-  border: 1px solid var(--rule);
-  border-radius: 3px;
-  text-decoration: none;
-}
-.talk-tabs a:hover {
-  background: var(--quiet);
-  border-color: var(--a);
-}
-.talk-tabs a[aria-current="page"] {
-  background: var(--a);
-  border-color: var(--a);
-  color: var(--bg);
-}
-.talk-tabs a:focus-visible {
-  outline: 2px solid var(--a);
-  outline-offset: 3px;
+@media (min-width: 611px) {
+  .talk-tabs { grid-template-columns: repeat(4, minmax(0, 1fr)) }
 }
 
 .talk {
@@ -110,8 +83,6 @@
 }
 
 @media (max-width: 610px) {
-  .talk-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 18px; }
-  .talk-tabs a { font-size: 14px; }
   .talk { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 18px 0; }
   .talk .when { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; font-size: 15px; }
   .talk-links a { padding: 6px 0; font-size: 14px; }

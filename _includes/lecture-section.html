@@ -1,0 +1,57 @@
+<section class="lecture-section" aria-labelledby="{{ include.id }}">
+  <h2 id="{{ include.id }}">{{ include.title }}</h2>
+  {% if include.courses.size > 0 %}
+    <ul role="list">
+      {% for course in include.courses %}
+        {% assign year = course.date | date: '%Y' %}
+        {% assign heading = course.title | default: course.name %}
+        {% assign school = course.name %}
+        {% unless course.title %}{% assign school = course.institution %}{% endunless %}
+        {% case include.id %}
+          {% when 'upcoming' %}
+            {% assign target = course.link %}
+            {% assign action = 'Event' %}
+            {% assign suffix = year | prepend: ' ' %}
+            {% assign heading = heading | remove: suffix %}
+          {% when 'notes' %}
+            {% assign target = course.notes | default: course.slides %}
+            {% assign action = 'Read' %}
+            {% if target contains '.pdf' or target contains 'arxiv.org/pdf/' %}
+              {% assign action = 'PDF' %}
+            {% elsif course.notes == nil %}
+              {% assign action = 'Slides' %}
+            {% endif %}
+          {% when 'recordings' %}
+            {% assign target = course.video %}
+            {% assign action = 'Watch' %}
+        {% endcase %}
+        <li>
+          {% if target %}<a class="lecture" href="{{ target | relative_url | escape }}">{% else %}<div class="lecture">{% endif %}
+            <span>
+              {{ heading | escape }}
+              <small>
+                {% if include.id == 'upcoming' %}
+                  <time datetime="{{ course.date | date: '%Y-%m-%d' }}">{{ course.date | date: '%-d %B %Y' }}</time>
+                  {% if school %} · {{ school | escape }}{% endif %}
+                  {% if course.location %} · {{ course.location | escape }}{% endif %}
+                {% else %}
+                  {{ school | escape }}{% unless school contains year %}{% if school %} · {% endif %}{{ year }}{% endunless %}
+                {% endif %}
+              </small>
+            </span>
+          {% if target %}
+            <span class="lecture-action">{{ action }} <span aria-hidden="true">↗</span></span>
+          </a>
+          {% else %}</div>{% endif %}
+          {% if include.id == 'notes' and course.slides and course.slides != target %}
+            <a class="lecture-action" href="{{ course.slides | relative_url | escape }}">Slides <span aria-hidden="true">↗</span></a>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% elsif include.id == 'upcoming' %}
+    <p>No upcoming lectures are scheduled.</p>
+  {% else %}
+    <p>No materials are available yet.</p>
+  {% endif %}
+</section>

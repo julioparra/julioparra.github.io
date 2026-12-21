@@ -1,0 +1,47 @@
+.lecture-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.7fr);
+  column-gap: 5%;
+  align-items: baseline;
+  border-top: 1px solid var(--ink);
+  padding: 23px 0;
+}
+.lecture-section h2 {
+  font-size: clamp(20px, 2vw, 25px);
+  color: var(--a);
+  text-wrap: balance;
+  scroll-margin-top: 20px;
+}
+.lecture-section ul { margin: 0; padding: 0; list-style: none }
+.lecture-section li + li { margin-top: 17px; padding-top: 17px; border-top: 1px solid var(--rule) }
+.lecture {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  font-size: clamp(17px, 1.55vw, 20px);
+  font-weight: 600;
+  line-height: 1.32;
+  letter-spacing: -.02em;
+}
+.lecture small {
+  display: block;
+  margin-top: 5px;
+  color: var(--muted);
+  font: 400 15px/1.45 var(--face);
+  letter-spacing: normal;
+}
+.lecture-action {
+  color: var(--a);
+  white-space: nowrap;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: normal;
+}
+a.lecture:hover, a.lecture:focus-visible { text-decoration: none }
+a.lecture:hover .lecture-action, a.lecture:focus-visible .lecture-action { text-decoration: underline; text-underline-offset: .2em }
+@media (max-width: 760px) {
+  .lecture-section { grid-template-columns: minmax(0, 1fr); gap: 15px; padding: 20px 0 }
+  .lecture { gap: 12px }
+  .lecture-action, .lecture small { font-size: 14px }
+}

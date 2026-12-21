@@ -10,7 +10,7 @@
   <link rel="icon" href="{{ '/favicon.png' | relative_url }}" type="image/png" sizes="32x32">
   <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
-  {% if page.nav == 'publications' or page.nav == 'talks' or page.nav == 'team' or page.nav == 'gravitas' %}
+  {% if page.nav == 'publications' or page.nav == 'talks' or page.nav == 'team' or page.nav == 'gravitas' or page.nav == 'lectures' %}
     <link rel="stylesheet" href="{{ '/assets/css/' | append: page.nav | append: '.css' | relative_url }}">
   {% endif %}
   {% if page.nav == 'home' %}

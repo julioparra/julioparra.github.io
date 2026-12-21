@@ -3,37 +3,16 @@ layout: default
 title: Lectures
 nav: lectures
 permalink: /lectures/
+description: Upcoming courses, lecture notes and recorded lecture series by Julio Parra-Martinez.
 ---
-{% assign courses = site.data.talks | where: 'type', 'lectures' | sort: 'date' | reverse %}
-{% assign series = courses | where_exp: 'course', 'course.video or course.notes or course.slides' %}
+{% include talks-data.html %}
+{% assign upcoming = upcoming_talks | where: 'type', 'lectures' %}
+{% assign courses = schedule | where: 'type', 'lectures' | reverse %}
+{% assign materials = courses | where_exp: 'course', 'course.notes or course.slides' %}
+{% assign recordings = courses | where_exp: 'course', 'course.video' %}
 <section class="section wrap library">
-  <h1>Lectures</h1>
-  {% if series.size > 0 %}
-    {% assign materials = series | where_exp: 'course', 'course.notes or course.slides' %}
-    <p class="desc">{% if materials.size > 0 %}Lecture series and materials{% else %}Recorded lecture series{% endif %}</p>
-  {% endif %}
-  {% for lecture in series %}
-    {% assign year = lecture.date | date: '%Y' %}
-    {% assign school = lecture.name %}
-    {% unless lecture.title %}{% assign school = lecture.institution %}{% endunless %}
-    {% assign primary = lecture.video | default: lecture.notes | default: lecture.slides %}
-    <a href="{{ primary | relative_url | escape }}">
-      <span>
-        {{ lecture.title | default: lecture.name | escape }}
-        <small>
-          {{ school | escape }}{% unless school contains year %}{% if school %} · {% endif %}{{ year }}{% endunless %}
-          {% unless lecture.video %} · {% if lecture.notes %}Notes{% else %}Slides{% endif %}{% endunless %}
-        </small>
-      </span>
-      <span aria-hidden="true">↗</span>
-    </a>
-    {% capture additional_links %}
-      {% if lecture.notes and lecture.notes != primary %}<a href="{{ lecture.notes | relative_url | escape }}">Lecture notes</a>{% endif %}
-      {% if lecture.slides and lecture.slides != primary %}<a href="{{ lecture.slides | relative_url | escape }}">Slides</a>{% endif %}
-    {% endcapture %}
-    {% assign additional_links = additional_links | strip %}
-    {% if additional_links != empty %}<p class="desc">{{ additional_links }}</p>{% endif %}
-  {% else %}
-    <p class="desc">No lecture series are available yet.</p>
-  {% endfor %}
+  <h1>{{ page.title }}</h1>
+  {% include lecture-section.html id="upcoming" title="Upcoming lectures" courses=upcoming %}
+  {% include lecture-section.html id="notes" title="Lecture notes" courses=materials %}
+  {% include lecture-section.html id="recordings" title="Recorded lectures" courses=recordings %}
 </section>

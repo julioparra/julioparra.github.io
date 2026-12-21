@@ -10,14 +10,16 @@
 
   {% case include.view %}
     {% when 'upcoming' %}
-      {% include talk-list.html events=upcoming_talks empty="No upcoming talks are scheduled." %}
+      {% include talk-list.html events=upcoming_talks link_titles=true empty="No upcoming talks are scheduled." %}
     {% when 'recordings' %}
       {% assign recordings = past_talks | where_exp: 'talk', 'talk.video' %}
       {% include talk-list.html events=recordings empty="No recordings are available yet." %}
     {% when 'past', 'month' %}
+      {% assign show_links = false %}
       {% if include.view == 'past' %}
         {% assign groups = past_talks | group_by_exp: 'talk', "talk.date | date: '%Y'" %}
       {% else %}
+        {% assign show_links = true %}
         {% assign groups = upcoming_talks | group_by_exp: 'talk', "talk.date | date: '%B %Y'" %}
       {% endif %}
       {% for group in groups %}
@@ -26,7 +28,7 @@
           {% if include.view == 'month' %}
             {% include talk-calendar.html events=group.items %}
           {% endif %}
-          {% include talk-list.html events=group.items %}
+          {% include talk-list.html events=group.items link_titles=show_links %}
         </details>
       {% else %}
         <p>{% if include.view == 'past' %}No past talks are listed.{% else %}No upcoming talks are scheduled.{% endif %}</p>

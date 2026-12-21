@@ -23,7 +23,7 @@ Open [the local site](http://127.0.0.1:4001/). Restart the server after changing
 | Research descriptions and reading lists | `_data/research.yml`. Each item has a stable link such as `/research/#tides`. File order controls the Research and Illustrations pages and the homepage carousel, which includes every illustrated topic. The strip on other pages shows the first three to nine illustrated topics as space allows. |
 | Illustrations | Put a 3:2 SVG in `assets/illustrations/` and set the topic’s `illustration` to its filename without the extension. Omit the illustration field for a text section. |
 | Publication categories | Map each quoted arXiv ID in `_data/paper_topics.yml` to an `area` and a list of research panel IDs in `panels`. The first ID is the primary topic. Leave the list empty for work outside the panels. Unclassified papers appear under Other. |
-| Talks and lectures | Add a dated event to `_data/talks.yml`. Use `type: lectures` with a `video`, `notes` or `slides` URL to include it on Lectures. |
+| Talks and lectures | Add a dated event to `_data/talks.yml`. Use `type: lectures` to list a future course on Lectures. Set `link` to the event page and add `notes`, `slides` and/or `video` URLs as they become available. Notes and recordings are listed separately, newest first. |
 | Biography, email and CV | `about.html`, `_config.yml` and `cv_short.pdf` |
 | Page structure and styling | `_layouts/default.html`, `_includes/` and `assets/css/` |
 
@@ -35,7 +35,7 @@ The site uses the blue and plum palette on white. Retired color variants are kep
 
 The GravitaS publication list follows `publications` in `_data/gravitas.yml`. Add a quoted `arxivnumber` after confirming the paper acknowledges the grant. For papers outside the personal archive, include `title` and an `authors` list in “Last, First” format. Project-only entries stay off the personal Publications page.
 
-The GravitaS menu link uses the [standard ERC mark](https://erc.europa.eu/support/logos) in `images/erc.png`. The project page and footer share the [official Horizon Europe logo](https://erc.europa.eu/support/logos) in `images/erc-eu.png` and the grant number from `_data/gravitas.yml`. See the [GravitaS grant record](https://cordis.europa.eu/project/id/101221094) and [ERC communication guidance](https://erc.europa.eu/manage-your-project/communicate-your-research).
+The draft GravitaS wordmark is stored in `_design/archive/gravitas.svg` and excluded from the build. The GravitaS menu link uses the [standard ERC mark](https://erc.europa.eu/support/logos) in `images/erc.png`. The project page and footer share the [official Horizon Europe logo](https://erc.europa.eu/support/logos) in `images/erc-eu.png` and the grant number from `_data/gravitas.yml`. See the [GravitaS grant record](https://cordis.europa.eu/project/id/101221094) and [ERC communication guidance](https://erc.europa.eu/manage-your-project/communicate-your-research).
 
 ## Team
 

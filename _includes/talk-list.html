@@ -10,22 +10,30 @@
       {% assign description = details | push: 'Online' | join: ' · ' %}
     {% endunless %}
   {% endif %}
+  {% assign event_link = talk.link %}
+  {% if include.link_titles or talk.link == talk.video %}{% assign event_link = nil %}{% endif %}
   <article class="talk">
     <div class="when">
       <time datetime="{{ talk.date | date: '%Y-%m-%d' }}">{{ talk.date | date: '%d %b %Y' }}</time>
       <span>{{ talk.type | capitalize | escape }}</span>
     </div>
     <div>
-      <h2>{{ heading | escape }}</h2>
+      <h2>
+        {% if include.link_titles and talk.link %}
+          <a href="{{ talk.link | escape }}">{{ heading | escape }} <span aria-hidden="true">↗</span></a>
+        {% else %}
+          {{ heading | escape }}
+        {% endif %}
+      </h2>
       {% if description != empty %}<p>{{ description | replace: 'Sao Paulo', 'São Paulo' | replace: 'ICPT-SAIFR', 'ICTP-SAIFR' | escape }}</p>{% endif %}
-      {% if talk.video or talk.link %}
+      {% if talk.video or event_link %}
         <div class="talk-links">
           {% if talk.video %}
             {% if talk.type == 'lectures' %}{% assign action = 'Watch series' %}{% else %}{% assign action = 'Watch recording' %}{% endif %}
             <a href="{{ talk.video | escape }}" aria-label="{{ action }} · {{ heading | escape }}">{{ action }} ↗</a>
           {% endif %}
-          {% if talk.link and talk.link != talk.video %}
-            <a href="{{ talk.link | escape }}" aria-label="Event page · {{ talk.name | escape }}">Event page ↗</a>
+          {% if event_link %}
+            <a href="{{ event_link | escape }}" aria-label="Event page · {{ talk.name | escape }}">Event page ↗</a>
           {% endif %}
         </div>
       {% endif %}

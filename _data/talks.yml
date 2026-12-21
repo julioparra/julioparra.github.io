@@ -9,10 +9,21 @@
   title:
   virtual: no
 
+- date: 2027-07-19
+  name: Amplitudes School
+  type: lectures
+  link: https://jmhenn.github.io/research.html#:~:text=Amplitudes%202027
+  institution: University of Mainz
+  location: Mainz
+  country: DE
+  video:
+  title: Gravitational-wave physics
+  virtual: no
+
 - date: 2027-06-21
   name: "All roads lead to Waveforms: GSF, PM, PN and all that"
   type: workshop
-  link:
+  link: https://www.ictp-saifr.org/warlw2027/
   institution: ICTP-SAIFR
   location: Sao Paulo
   country: BR
@@ -20,10 +31,32 @@
   title:
   virtual: no
 
+- date: 2027-06-07
+  name: TASI 2027
+  type: lectures
+  link: https://www.colorado.edu/physics/events/summer-intensive-programs/theoretical-advanced-study-institute-elementary-particle-physics-current
+  institution: University of Colorado
+  location: Boulder, CO
+  country: US
+  video:
+  title:
+  virtual: no
+
+- date: 2027-05-31
+  name: Synergies for Black-Hole Binaries
+  type: conference
+  link: https://www.ggi.infn.it/single-workshop.php?id=574
+  institution: Galileo Galilei Institute
+  location: Florence
+  country: IT
+  video:
+  title:
+  virtual: no
+
 - date: 2027-02-15
   name: Colloquium
   type: colloquium
-  link:
+  link: https://www.epfl.ch/schools/sb/research/iphys/events/seminars/
   institution: EPFL
   location: Lausanne
   country: CH
@@ -34,7 +67,7 @@
 - date: 2027-02-08
   name: CERN Winter School on Supergravity, Strings and Gauge Theory 2027
   type: lectures
-  link:
+  link: https://indico.cern.ch/event/1723862/overview
   institution: CERN
   location: Geneva
   country: CH
@@ -42,10 +75,21 @@
   title:
   virtual: no
 
+- date: 2027-02-04
+  name: "Energy Correlators: From Theory to Experiment"
+  type: conference
+  link: https://www.kitp.ucsb.edu/activities/correlators-c27
+  institution: KITP
+  location: Santa Barbara, CA
+  country: US
+  video:
+  title:
+  virtual: no
+
 - date: 2027-01-14
   name: HEP-Seminar
   type: seminar
-  link:
+  link: https://users.ph.nat.tum.de/hep-seminars/seminars.html
   institution: TUM
   location: Munich
   country: DE
@@ -64,16 +108,16 @@
   title:
   virtual: no
 
-# - date: 2026-11-20
-#   name: Joint Columbia U./NYU Theory Seminar
-#   type: seminar
-#   link:
-#   institution: Columbia University / NYU
-#   location: New York, NY
-#   country: US
-#   video:
-#   title:
-#   virtual: no
+- date: 2026-11-20
+  name: Joint Columbia U./NYU Theory Seminar
+  type: seminar
+  link: https://www.physics.columbia.edu/events/theory-seminar-noethers-theorem-twist-julio-parra-martinez-ihes
+  institution: Columbia University / NYU
+  location: New York, NY
+  country: US
+  video:
+  title: Noether’s theorem, with a twist
+  virtual: no
 
 # - date: 2026-11-17
 #   name: Theorie, Univers et Gravitation
@@ -86,16 +130,27 @@
 #   title:
 #   virtual: no
 
-# - date: 2026-11-16
-#   name: Nuclear & Particle Theory Seminar
-#   type: seminar
-#   link: https://physics.mit.edu/research/labs-centers/mit-center-for-theoretical-physics-leinweber-institute/nuclear-and-particle-theory-seminar/
-#   institution: MIT Center for Theoretical Physics
-#   location: Cambridge, MA
-#   country: US
-#   video:
-#   title:
-#   virtual: no
+- date: 2026-11-16
+  name: Black Hole Initiative Colloquium
+  type: colloquium
+  link: https://bhi.fas.harvard.edu/events/julio-parra-martinez-2/
+  institution: Harvard University
+  location: Cambridge, MA
+  country: US
+  video: https://www.youtube.com/watch?v=0t4ZGxKAtzg
+  title: Are Black Holes Natural?
+  virtual: yes
+
+- date: 2026-11-16
+  name: Nuclear & Particle Theory Seminar
+  type: seminar
+  link: https://physics.mit.edu/research/labs-centers/mit-center-for-theoretical-physics-leinweber-institute/nuclear-and-particle-theory-seminar/
+  institution: MIT Center for Theoretical Physics
+  location: Cambridge, MA
+  country: US
+  video:
+  title: Higher soft theorems
+  virtual: no
 
 - date: 2026-11-04
   name: DESY/UHH String Theory Seminar
@@ -198,14 +253,15 @@
 
 - date: 2026-06-23
   name: School on Gravity
-  type: lectures 
+  type: lectures
   link: https://the-center-of-gravity.com/events/the-school-on-gravity-from-motion-to-commotion-2026/
   institution: NBI
   location: Copenhagen
   country: DK
   video:
-  title:
+  title: Lectures on Motion
   virtual: no
+  notes: https://arxiv.org/pdf/2610.13514v1#page=39
 
 - date: 2026-06-03
   name: "Lichnerowicz Conference: Journées Relativistes"
@@ -302,7 +358,7 @@
   institution: IISER
   location: Bhopal
   country: IN
-  video:
+  video: https://www.youtube.com/watch?v=goRoMoeXtaI&list=PLrGehlFbiUoqkgw1fM9J6aE7KJdw1uLUS
   title: Scattering amplitudes and effective field theory
   virtual: no
 

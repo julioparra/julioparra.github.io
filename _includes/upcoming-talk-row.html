@@ -1,10 +1,11 @@
 {% assign year = include.talk.date | date: '%Y' %}
 {% assign year_suffix = year | prepend: ' ' %}
 {% assign venue = '' | split: ',' | push: include.talk.institution | push: include.talk.location | compact | uniq | join: ' · ' | strip %}
+{% assign heading = include.talk.title | default: include.talk.name | remove: year_suffix | replace: 'HEP-Seminar', 'HEP Seminar' %}
 <div class="row">
   <time datetime="{{ include.talk.date | date: '%Y-%m-%d' }}">{{ include.talk.date | date: '%d %b' }}</time>
   <div class="talk-info">
-    <h3>{{ include.talk.title | default: include.talk.name | remove: year_suffix | replace: 'HEP-Seminar', 'HEP Seminar' | escape }}</h3>
+    <h3>{% if include.talk.link %}<a href="{{ include.talk.link | escape }}">{{ heading | escape }}</a>{% else %}{{ heading | escape }}{% endif %}</h3>
     <span>{% if venue != empty %}{{ venue | replace: 'Sao Paulo', 'São Paulo' | escape }},&nbsp;{% endif %}{{ year }}</span>
   </div>
 </div>

@@ -110,3 +110,27 @@
     - { title: Causality in higher dimensions, arxiv: "2205.01495" }
     - { title: Graviton loops and negativity, arxiv: "2501.17949" }
     - { title: Causal response functions, arxiv: "2411.09016" }
+
+- id: extreme-mass-ratio-dynamics
+  title: Extreme‑mass‑ratio dynamics
+  illustration: extreme-mass-ratios
+  alt: A small body traces a five-lobed orbit around a much larger black hole. One loop is highlighted in plum.
+  caption: The orbit precesses, so the direction of closest approach changes from one pass to the next. The plum arc marks one radial cycle.
+  description: >-
+    How does a small body’s gravity affect its own orbit around a much heavier black hole? I study this self-force and the gravitational waves the system emits.
+  reading:
+    - { title: EFT for extreme mass ratios, arxiv: "2308.14832" }
+    - { title: Self-force waveforms, arxiv: "2610.20451" }
+    - { title: Perturbations of Kerr black holes, arxiv: "2612.17318" }
+
+- id: effective-field-theory
+  title: Effective field theory
+  illustration: effective-field-theory
+  alt: Arrows in the space of two couplings trace curves toward fixed points on either side of a central saddle.
+  caption: The arrows show a renormalization group flow toward lower energies. The central fixed point attracts trajectories in one direction and repels them in another.
+  description: >-
+    How do interactions change with energy? I use scattering amplitudes to study how couplings run and mix, from particle interactions to the tidal response of compact objects.
+  reading:
+    - { title: The running of tidal couplings, arxiv: "2401.08752" }
+    - { title: Two-loop anomalous dimensions, arxiv: "2005.12917" }
+    - { title: Selection rules for operator mixing, arxiv: "1910.05831" }

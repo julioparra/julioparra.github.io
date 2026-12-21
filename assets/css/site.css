@@ -289,6 +289,12 @@ footer .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24
     .topic p { align-self: start }
   }
 }
+@media (min-width: 1041px) {
+  /* Center a final pair while keeping the same card width as the rows above. */
+  .areas { grid-template-columns: repeat(6, minmax(0, 1fr)) }
+  .topic { grid-column: span 2 }
+  .topic:nth-last-child(2):nth-child(3n+1) { grid-column: 2 / span 2 }
+}
 @media (min-width: 781px) and (max-width: 1040px) {
   .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 5% }
   .topic:last-child:nth-child(odd) {

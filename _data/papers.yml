@@ -7,7 +7,7 @@
   preprint_date: "2026-12-10"
   texkey: "Parra-Martinez:2026gwu"
   abstract: We compute the multipolar waveform of a test mass on an equatorial circular orbit around a Kerr black hole to 500th post-Newtonian (PN) order, leveraging properties of the recent factorization of Cipriani et al. with finite-field arithmetic and rational reconstruction. We find that the PN series has a finite domain of convergence, limited by a branch point of the renormalized angular momentum. For the quadrupole, the PN series ceases to converge before the orbit reaches the innermost stable circular orbit (ISCO) for spins above about $0.77$. This branch point is not a true singularity of the waveform. By constructing quantities that are single-valued around it, we are able to extend the domain of convergence of the PN expansion and reproduce the numerical Teukolsky waveform within numerical precision through the Schwarzschild light ring, and to 11 digits through the ISCO of a Kerr black hole of spin $0.9$. Our methods pave the way toward high-precision analytical predictions of extreme-mass-ratio inspirals in the strong-field regime.
-  number_of_pages: 19
+  number_of_pages: 27
 - title: "Cubic love numbers of schwarzschild black holes: symmetry and general multipoles"
   arxivnumber: "2612.04246"
   arxiv_categories: [hep-th, gr-qc]

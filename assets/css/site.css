@@ -261,9 +261,9 @@ body:not([data-view="home"]) .plates {
 .list-viewport:not(.scrollable) .row:nth-child(n+5) { display: none }
 .list-viewport.scrollable {
   overflow-y: auto;
-  scroll-snap-type: y mandatory;
   scrollbar-width: none;
 }
+.list-viewport.snap-rows { scroll-snap-type: y mandatory }
 .scrollable .list-rows { display: grid; grid-auto-rows: 1fr }
 .scrollable .row { scroll-snap-align: start; align-items: center }
 .scrollable .row:focus-visible { outline-offset: -2px }

@@ -54,6 +54,8 @@ for (const button of document.querySelectorAll('.list-arrow')) {
     updateArrow();
   }
   fit();
+  // WebKit can snap to a later row if all rows fit during the initial measurement.
+  list.classList.add('snap-rows');
   new ResizeObserver(fit).observe(rows);
   list.addEventListener('scroll', updateArrow);
   button.addEventListener('click', () => {

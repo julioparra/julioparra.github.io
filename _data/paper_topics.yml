@@ -1,6 +1,7 @@
 # Each entry pairs a publication filter with the IDs of its research panels.
 # The first panel is the primary one. Cross-list only substantial connections.
 # The INSPIRE import leaves this file alone.
+"2612.35386": { area: Gravity, panels: [radiation, extreme-mass-ratio-dynamics] }
 "2612.17318": { area: Gravity, panels: [extreme-mass-ratio-dynamics, radiation] }
 "2612.04246": { area: Gravity, panels: [tides, symmetries] }
 "2612.02614": { area: Symmetries, panels: [symmetries] }

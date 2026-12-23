@@ -435,10 +435,6 @@ footer .wrap {
   .home-portrait { width: 52px }
   .herolinks { column-gap: 12px; font-size: 15px }
 }
-@media (max-width: 830px) {
-  .site-name { font-size: 19px }
-  nav.wrap, .links { font-size: 14px }
-}
 @media (max-width: 780px) {
   .identity {
     grid-template-columns: minmax(0, 1fr) auto;
@@ -479,12 +475,12 @@ footer .wrap {
   .drawings figure { margin-bottom: 36px }
 }
 @media (max-width: 880px) {
-  nav.wrap { grid-template-columns: 1fr auto; row-gap: 3px; padding: 12px 0 10px }
-  nav.wrap a { display: flex; align-items: center; min-height: 32px }
+  nav.wrap { grid-template-columns: 1fr auto; row-gap: 0; padding: 6px 0 }
+  nav.wrap a { display: flex; align-items: center; min-width: 44px; min-height: 44px }
   .links { grid-row: 2; grid-column: 1/-1; justify-content: space-between; gap: 5px; width: 100% }
-  nav.wrap, .links { font-size: clamp(13px, 3.2vw, 15px) }
+  nav.wrap, .links { font-size: clamp(14.5px, 4.35vw, 17px) }
   .site-name { font-size: clamp(18px, 4.84vw, 21px) }
-  .cv { color: var(--a); min-width: 24px; justify-content: end; grid-column: 2; grid-row: 1 }
+  .cv { color: var(--a); justify-content: end; grid-column: 2; grid-row: 1 }
 }
 @media (max-width: 620px) {
   /* Keep the original two rows of three on phones and swipe by six topics. */
@@ -505,7 +501,7 @@ footer .wrap {
   .line h2 { font-size: clamp(21px, 6.42vw, 26px) }
   .more { font-size: clamp(13px, 3.54vw, 14px); padding: 7px 10px; gap: 6px; min-height: 38px }
 }
-@media (max-width: 500px) {
+@media (max-width: 600px) {
   nav.wrap { grid-template-columns: repeat(4, max-content); justify-content: space-between; column-gap: 0 }
   .links { display: contents }
   .links a { justify-self: start }
@@ -516,7 +512,6 @@ footer .wrap {
   .identity, .herolinks { column-gap: 8px }
   .herolinks a { font-size: 14px }
   .recent .more { padding-inline: 8px; gap: 4px }
-  nav.wrap, .links { font-size: 12px }
 }
 
 .contact-form { display: grid; gap: 18px; max-width: 58ch; margin-top: 24px }
@@ -534,7 +529,3 @@ footer .wrap {
 }
 .contact-form button { font-family: var(--face); justify-self: start; cursor: pointer }
 .contact-form button:not(:hover, :focus-visible) { background: white }
-
-@media (max-width: 340px) {
-  .links { gap: 2px; letter-spacing: -.03em }
-}

@@ -1,3 +1,14 @@
+- title: Gravitational radiation from extreme-mass-ratio encounters to all orders in velocity
+  arxivnumber: "2612.35386"
+  arxiv_categories: [hep-th, gr-qc]
+  authors:
+    - "Maggio, Sara"
+    - "Parra-Martinez, Julio"
+    - "Usseglio, Davide"
+  preprint_date: "2026-12-21"
+  texkey: "Maggio:2026tjs"
+  abstract: We present the first analytic self-force calculation of a gravitational waveform with full velocity dependence. For a compact object scattering off a Schwarzschild black hole, we compute the quadrupolar waveform in retarded time at first order in the mass ratio. Our expansion in Newton's constant $G$ at fixed incoming velocity $v$ extends through sixth post-Minkowskian (PM) order, corresponding to five loops in a scattering amplitude calculation. After integrating over frequency, we use twisted cohomology to reduce the solution to eight master integrals at all PM orders, and we evaluate them by solving canonical differential equations. Using the high perturbative orders at our disposal, we find a differential factorization of the 6PM waveform in the time domain that resums the effects of tails, orbital deflection, long-range wave propagation and time delays. Our approach opens the door to systematic analytic self-force calculations of relativistic scattering, without requiring a slow-motion expansion.
+  number_of_pages: 75
 - title: Priming black hole perturbations for the strong field
   arxivnumber: "2612.17318"
   arxiv_categories: [gr-qc, astro-ph.HE, hep-ph, hep-th]

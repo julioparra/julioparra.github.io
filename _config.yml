@@ -7,6 +7,10 @@ port: 4001
 timezone: Europe/Paris
 github_username: julioparra
 
+profiles:
+  inspire: "https://inspirehep.net/authors/1519679"
+  scholar: "https://scholar.google.com/citations?user=oASELmIAAAAJ&hl=en"
+
 navigation:
   - Research
   - GravitaS

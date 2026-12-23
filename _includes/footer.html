@@ -3,8 +3,8 @@
     <div>
       <div class="footer-links">
         <a href="{{ '/about/' | relative_url }}#contact">About &amp; contact</a>
-        <a href="https://inspirehep.net/authors/1519679">INSPIRE {% include external-arrow.html %}</a>
-        <a href="https://scholar.google.com/citations?user=oASELmIAAAAJ&amp;hl=en">Google Scholar {% include external-arrow.html %}</a>
+        <a href="{{ site.profiles.inspire | escape }}">INSPIRE {% include external-arrow.html %}</a>
+        <a href="{{ site.profiles.scholar | escape }}">Google Scholar {% include external-arrow.html %}</a>
         <a href="{{ '/illustrations/' | relative_url }}">Illustrations</a>
       </div>
       {% unless page.url == '/about/' %}

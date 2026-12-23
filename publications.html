@@ -5,7 +5,18 @@ permalink: /publications/
 nav: publications
 ---
 <section class="section wrap library publications" aria-labelledby="publication-title">
-  <h1 id="publication-title">{{ page.title }}</h1>
+  <div class="publication-heading">
+    <h1 id="publication-title">{{ page.title }}</h1>
+    <div class="publication-profiles">
+      <a class="more inspire-profile" href="{{ site.profiles.inspire | escape }}" title="INSPIRE-HEP">
+        <img src="{{ '/images/inspire-hep.png' | relative_url }}" alt="INSPIRE-HEP" width="1755" height="524">
+      </a>
+      <a class="more scholar-profile" href="{{ site.profiles.scholar | escape }}" title="Google Scholar">
+        <img src="{{ '/images/google-scholar.svg' | relative_url }}" alt="Google Scholar" width="24" height="24">
+        <span class="scholar-label" aria-hidden="true">Scholar</span>
+      </a>
+    </div>
+  </div>
   <div class="tools" role="search" aria-label="Filter publications" hidden>
     <input type="search" id="query" aria-label="Search publications by title, author or arXiv number" placeholder="Search">
     <select id="year" aria-label="Publication year"><option value="">All years</option></select>

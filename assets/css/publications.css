@@ -1,3 +1,61 @@
+.publication-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: clamp(28px, 3.6vw, 58px);
+}
+.publication-profiles {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+.publication-profiles .more {
+  min-width: 54px;
+  min-height: 54px;
+  padding: 0;
+  overflow: hidden;
+  border-color: var(--rule);
+}
+.publication-profiles .more:is(:hover, :focus-visible) {
+  background: var(--quiet);
+  border-color: var(--a);
+}
+/* Account for the transparent margins in INSPIRE's wordmark. */
+.publication-profiles .inspire-profile { width: 142px; }
+.publication-profiles .inspire-profile img {
+  flex: none;
+  width: 124%;
+  height: auto;
+  position: relative;
+  right: 3%;
+}
+.publication-profiles .scholar-profile {
+  padding-inline: 12px;
+  gap: 8px;
+}
+.publication-profiles .scholar-label {
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: -.02em;
+  color: #62676e;
+}
+
+@media (max-width: 680px) {
+  .publication-heading { gap: 6px; }
+  .publication-profiles { gap: 6px; }
+  .publication-profiles .more { min-width: 44px; min-height: 44px; }
+  .publication-profiles .inspire-profile { width: min(calc(22vw + 2px), 102px); }
+  .publication-profiles .scholar-profile { padding-inline: 8px; gap: 6px; }
+  .publication-profiles .scholar-label { font-size: 17px; }
+}
+
+@media (max-width: 560px) {
+  .publication-heading h1 { font-size: min(9vw, 40px); }
+  .publication-profiles .scholar-label { display: none; }
+}
+
 .publications .tools:not([hidden]) {
   display: grid;
   grid-template-columns: minmax(0, 1fr) max-content minmax(0, 275px) max-content;

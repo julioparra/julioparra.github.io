@@ -1,0 +1,79 @@
+# City coordinates from GeoNames (cities500), https://www.geonames.org/export/
+# CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+"Abu Dhabi": { lat: 24.45118, lon: 54.39696, name: "Abu Dhabi" }
+"Amherst, MA": { lat: 42.36723, lon: -72.51852, name: "Amherst, MA" }
+"Amsterdam": { lat: 52.37403, lon: 4.88969, name: "Amsterdam" }
+"Ann Arbor, MI": { lat: 42.27756, lon: -83.74088, name: "Ann Arbor, MI" }
+"Annecy": { lat: 45.90878, lon: 6.12565, name: "Annecy" }
+"Ascona": { lat: 46.15451, lon: 8.77327, name: "Ascona" }
+"Aspen, CO": { lat: 39.1911, lon: -106.81754, name: "Aspen, CO" }
+"Atrani": { lat: 40.63617, lon: 14.60933, name: "Atrani" }
+"Auchterarder": { lat: 56.29612, lon: -3.70692, name: "Auchterarder" }
+"Beijing": { lat: 39.9075, lon: 116.39723, name: "Beijing" }
+"Benasque": { lat: 42.60528, lon: 0.52305, name: "Benasque" }
+"Berkeley, CA": { lat: 37.87159, lon: -122.27275, name: "Berkeley, CA" }
+"Berlin": { lat: 52.52437, lon: 13.41053, name: "Berlin" }
+"Bhopal": { lat: 23.25469, lon: 77.40289, name: "Bhopal" }
+"Boston, MA": { lat: 42.35843, lon: -71.05977, name: "Boston, MA" }
+"Boulder, CO": { lat: 40.01499, lon: -105.27055, name: "Boulder, CO" }
+"Brussels": { lat: 50.85045, lon: 4.34878, name: "Brussels" }
+"Bures-sur-Yvette": { lat: 48.69981, lon: 2.17064, name: "Bures-sur-Yvette" }
+"Cambridge": { lat: 52.2, lon: 0.11667, name: "Cambridge" }
+"Cambridge, MA": { lat: 42.3751, lon: -71.10561, name: "Cambridge, MA" }
+"Chicago, IL": { lat: 41.85003, lon: -87.65005, name: "Chicago, IL" }
+"College Station": { lat: 30.62798, lon: -96.33441, name: "College Station, TX" }
+"Copenhagen": { lat: 55.67594, lon: 12.56553, name: "Copenhagen" }
+"Cortona": { lat: 43.27467, lon: 11.98533, name: "Cortona" }
+"Crete": { lat: 35.32787, lon: 25.14341, name: "Heraklion" }
+"Daejeon": { lat: 36.35022, lon: 127.3848, name: "Daejeon" }
+"Davis, CA": { lat: 38.54491, lon: -121.74052, name: "Davis, CA" }
+"Durham": { lat: 54.77676, lon: -1.57566, name: "Durham" }
+"Edinburgh": { lat: 55.95206, lon: -3.19648, name: "Edinburgh" }
+"Evanston, IL": { lat: 42.04114, lon: -87.69006, name: "Evanston, IL" }
+"Florence": { lat: 43.77925, lon: 11.24626, name: "Florence" }
+"Geneva": { lat: 46.20222, lon: 6.14569, name: "Geneva" }
+"Hamburg": { lat: 53.55073, lon: 9.99302, name: "Hamburg" }
+"La Jolla, CA": { lat: 32.84727, lon: -117.2742, name: "La Jolla, CA" }
+"Lausanne": { lat: 46.516, lon: 6.63282, name: "Lausanne" }
+"Lisbon": { lat: 38.72509, lon: -9.1498, name: "Lisbon" }
+"London": { lat: 51.50853, lon: -0.12574, name: "London" }
+"Los Angeles, CA": { lat: 34.05223, lon: -118.24368, name: "Los Angeles, CA" }
+"Louvain-la-Neuve": { lat: 50.66829, lon: 4.61443, name: "Louvain-la-Neuve" }
+"Madrid": { lat: 40.4165, lon: -3.70256, name: "Madrid" }
+"Mainz": { lat: 49.98185, lon: 8.28008, name: "Mainz" }
+"Menlo Park, CA": { lat: 37.45383, lon: -122.18219, name: "Menlo Park, CA" }
+"Minneapolis, MN": { lat: 44.97997, lon: -93.26384, name: "Minneapolis, MN" }
+"Montreal, QC": { lat: 45.50884, lon: -73.58781, name: "Montréal, QC" }
+"Mumbai": { lat: 19.07283, lon: 72.88261, name: "Mumbai" }
+"Munich": { lat: 48.13743, lon: 11.57549, name: "Munich" }
+"New York, NY": { lat: 40.71427, lon: -74.00597, name: "New York, NY" }
+"Orsay": { lat: 48.69572, lon: 2.18727, name: "Orsay" }
+"Padova": { lat: 45.40797, lon: 11.88586, name: "Padova" }
+"Paris": { lat: 48.85341, lon: 2.3488, name: "Paris" }
+"Pasadena, CA": { lat: 34.14778, lon: -118.14452, name: "Pasadena, CA" }
+"Pisa": { lat: 43.70853, lon: 10.4036, name: "Pisa" }
+"Pittsburgh, PA": { lat: 40.44062, lon: -79.99589, name: "Pittsburgh, PA" }
+"Porto": { lat: 41.1485, lon: -8.61097, name: "Porto" }
+"Potsdam": { lat: 52.39886, lon: 13.06566, name: "Potsdam" }
+"Prague": { lat: 50.08804, lon: 14.42076, name: "Prague" }
+"Princeton, NJ": { lat: 40.34872, lon: -74.65905, name: "Princeton, NJ" }
+"Providence, RI": { lat: 41.82399, lon: -71.41283, name: "Providence, RI" }
+"Reykjavik": { lat: 64.13548, lon: -21.89541, name: "Reykjavík" }
+"Rome": { lat: 41.89193, lon: 12.51133, name: "Rome" }
+"Saclay": { lat: 48.7326, lon: 2.16923, name: "Saclay" }
+"Santa Barbara, CA": { lat: 34.42083, lon: -119.69819, name: "Santa Barbara, CA" }
+"Sao Paulo": { lat: -23.5475, lon: -46.63611, name: "São Paulo" }
+"Seattle": { lat: 47.60621, lon: -122.33207, name: "Seattle, WA" }
+"Seoul": { lat: 37.566, lon: 126.9784, name: "Seoul" }
+"Shanghai": { lat: 31.22222, lon: 121.45806, name: "Shanghai" }
+"Southampton": { lat: 50.90395, lon: -1.40428, name: "Southampton" }
+"State College, PA": { lat: 40.79339, lon: -77.86, name: "State College, PA" }
+"Stony Brook, NY": { lat: 40.92565, lon: -73.14094, name: "Stony Brook, NY" }
+"Taipei": { lat: 25.05306, lon: 121.52639, name: "Taipei" }
+"Tallahassee, FL": { lat: 30.43826, lon: -84.28073, name: "Tallahassee, FL" }
+"Tours": { lat: 47.39484, lon: 0.70398, name: "Tours" }
+"Trieste": { lat: 45.64953, lon: 13.77678, name: "Trieste" }
+"Vancouver, BC": { lat: 49.24966, lon: -123.11934, name: "Vancouver, BC" }
+"Vidago": { lat: 41.64013, lon: -7.57175, name: "Vidago" }
+"Waterloo, ON": { lat: 43.4668, lon: -80.51639, name: "Waterloo, ON" }
+"Zurich": { lat: 47.36667, lon: 8.55, name: "Zürich" }

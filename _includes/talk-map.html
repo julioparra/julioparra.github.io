@@ -1,0 +1,33 @@
+<div class="talk-map" data-today="{{ today }}">
+  <div class="map-tools" hidden>
+    <div class="map-bar">
+      <strong class="map-total" aria-live="polite"></strong>
+      <button type="button" class="map-reset" hidden>World view</button>
+      <select aria-label="Filter talks by date" class="map-period">
+        <option value="">All years</option>
+        {% if upcoming_talks.size > 0 %}<option value="upcoming">Upcoming</option>{% endif %}
+        {% if past_talks.size > 0 %}<option value="past">Past talks</option>{% endif %}
+      </select>
+    </div>
+    <div class="map-viewport">
+      <div class="map-zoom">
+        <button type="button" aria-label="Zoom in" title="Zoom in" class="map-in">+</button>
+        <button type="button" aria-label="Zoom out" title="Zoom out" class="map-out">−</button>
+      </div>
+      <div class="map-frame" tabindex="0" role="group" aria-label="Talk locations" aria-describedby="map-guide">
+        {% include talk-world.svg %}
+        <div class="map-points"></div>
+        <div class="map-tip" aria-hidden="true" hidden></div>
+      </div>
+    </div>
+    <div class="map-caption">
+      <p id="map-guide">Select a dot to see talks. Online talks appear at their host cities.<span class="visually-hidden"> Use plus and minus to zoom, arrow keys to pan and Home to reset.</span></p>
+      <small><a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="https://www.geonames.org/">© GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</small>
+    </div>
+  </div>
+  <div class="map-results" id="map-results" tabindex="-1">
+    {% assign mapped_schedule = upcoming_talks | concat: past_talks %}
+    {% include talk-list.html events=mapped_schedule map=true link_titles=true %}
+  </div>
+</div>
+<script defer src="{{ '/assets/js/talk-map.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

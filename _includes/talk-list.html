@@ -2,21 +2,37 @@
   {% assign heading = talk.title | default: talk.name %}
   {% assign details = '' | split: ',' %}
   {% if talk.name != heading %}{% assign details = details | push: talk.name %}{% endif %}
-  {% assign details = details | push: talk.institution | push: talk.location | compact | uniq %}
-  {% assign description = details | join: ' · ' %}
-  {% assign lower = description | downcase %}
-  {% if talk.virtual %}
-    {% unless lower contains 'online' or lower contains 'virtual' %}
-      {% assign description = details | push: 'Online' | join: ' · ' %}
-    {% endunless %}
+  {% if include.map %}
+    {% assign city_key = talk.map_location | default: talk.location %}
+    {% assign point = site.data.talk_locations[city_key] %}
+    {% if point == nil %}{% continue %}{% endif %}
+    {% assign host = talk.map_institution | default: site.data.talk_institutions[talk.institution] | default: talk.institution | default: talk.name %}
+  {% else %}
+    {% assign details = details | push: talk.institution | push: talk.location | compact | uniq %}
+    {% if talk.virtual %}
+      {% assign lower = details | join: ' · ' | downcase %}
+      {% unless lower contains 'online' or lower contains 'virtual' %}
+        {% assign details = details | push: 'Online' %}
+      {% endunless %}
+    {% endif %}
   {% endif %}
+  {% assign description = details | join: ' · ' %}
   {% assign event_link = talk.link %}
   {% if include.link_titles or talk.link == talk.video %}{% assign event_link = nil %}{% endif %}
-  <article class="talk">
-    <div class="when">
-      <time datetime="{{ talk.date | date: '%Y-%m-%d' }}">{{ talk.date | date: '%d %b %Y' }}</time>
-      <span>{{ talk.type | capitalize | escape }}</span>
-    </div>
+  <article class="talk"{% if include.map %}
+    data-date="{{ talk.date | date: '%Y-%m-%d' }}" data-country="{{ talk.country | replace: 'UK', 'GB' | escape }}"
+    data-city="{{ point.name | escape }}" data-lat="{{ point.lat }}" data-lon="{{ point.lon }}"{% endif %}>
+    {% if include.map %}
+      <div class="map-host">
+        <strong>{{ host | escape }}</strong>
+        <span>{{ point.name | escape }}{% if talk.virtual %} · <span class="talk-online">Online</span>{% endif %}</span>
+      </div>
+    {% else %}
+      <div class="when">
+        <time datetime="{{ talk.date | date: '%Y-%m-%d' }}">{{ talk.date | date: '%d %b %Y' }}</time>
+        <span>{{ talk.type | capitalize | escape }}</span>
+      </div>
+    {% endif %}
     <div>
       <h2>
         {% if include.link_titles and talk.link %}

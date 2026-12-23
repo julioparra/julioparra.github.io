@@ -29,13 +29,21 @@ Open [the local site](http://127.0.0.1:4001/). Restart the server after changing
 
 Each research panel lists featured readings from `_data/research.yml`. The full list and publication filters use `_data/paper_topics.yml`. A panel’s optional `filter` supplies its short menu label, such as TQFT.
 
-The homepage shows four papers and four upcoming talks at a time. Each list scrolls independently through the 12 most recent papers or all scheduled talks. The arrow advances one entry and returns to the start at the end. An event stays upcoming through its date in Paris. The Talks pages share a single schedule and link directly to the archive (`/talks/past/`), monthly view (`/talks/month/`) and recordings (`/talks/recordings/`).
+The homepage shows four papers and four upcoming talks at a time. Each list scrolls independently through the 12 most recent papers or all scheduled talks. The arrow advances one entry and returns to the start at the end. An event stays upcoming through its date in Paris. The Talks pages share a single schedule and link directly to the archive (`/talks/past/`), monthly view (`/talks/month/`), recordings (`/talks/recordings/`) and map (`/talks/map/`).
 
 The site uses the blue and plum palette on white. Retired color variants are kept in `_design/archive/`, outside the published site.
 
 The GravitaS publication list follows `publications` in `_data/gravitas.yml`. Add a quoted `arxivnumber` after confirming the paper acknowledges the grant. For papers outside the personal archive, include `title` and an `authors` list in “Last, First” format. Project-only entries stay off the personal Publications page.
 
 The draft GravitaS wordmark is stored in `_design/archive/gravitas.svg` and excluded from the build. The GravitaS menu link uses the [standard ERC mark](https://erc.europa.eu/support/logos) in `images/erc.png`. The project page and footer share the [official Horizon Europe logo](https://erc.europa.eu/support/logos) in `images/erc-eu.png` and the grant number from `_data/gravitas.yml`. See the [GravitaS grant record](https://cordis.europa.eu/project/id/101221094) and [ERC communication guidance](https://erc.europa.eu/manage-your-project/communicate-your-research).
+
+## Talk map
+
+The map uses the same dates as the Talks archive. For a new host city, add its `name`, `lat` and `lon` to `_data/talk_locations.yml`, using the talk's `location` as the key. Use a two-letter country code in `country` for shading. When the schedule uses a broader location or a different spelling, `map_location` can point to the city key without changing the other tabs.
+
+Use `institution` for the host. Add spelling variants to `_data/talk_institutions.yml` to group repeat visits, or set `map_institution` on an individual talk to override its label. For `virtual: yes`, use the host city. Talks without a matching city stay in the archive and have no marker.
+
+The map uses local data from [GeoNames](https://www.geonames.org/export/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) and simplified [Natural Earth](https://www.naturalearthdata.com/) 1:50m country boundaries. The projection in `assets/js/talk-map.js` matches the longitude and latitude limits in `_includes/talk-world.svg`.
 
 ## Team
 

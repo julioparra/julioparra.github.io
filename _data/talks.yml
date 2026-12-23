@@ -223,6 +223,7 @@
   type: conference
   link: https://icbs.cn/
   institution:
+  map_institution: BIMSA
   location: Beijing
   country: CN
   video:
@@ -379,6 +380,7 @@
   link: https://pcts.princeton.edu/events/2026/analyticity-phenomenology
   institution: IAS/PCTS
   location: Princeton
+  map_location: Princeton, NJ
   country: US
   video:
   title: Infrared features of gravitational bounds
@@ -412,6 +414,7 @@
   link: https://indico.in2p3.fr/event/36962/
   institution: IPhT/CEA
   location: Paris
+  map_location: Saclay
   country: FR
   video:
   title: Black holes, naturalness and the renormalization group
@@ -477,7 +480,9 @@
   type: lectures
   link: https://indico.cern.ch/event/1514553/overview
   institution: Atrani
+  map_institution: Casa della Cultura
   location: Italy
+  map_location: Atrani
   country: IT
   video:
   title: Gravitational Self-Force
@@ -500,6 +505,7 @@
   link: https://indico.cern.ch/event/1485758/
   institution: University of Southampton
   location: UK
+  map_location: Southampton
   country: GB
   video:
   title: Discussion on Amplitudes/SF synergies
@@ -742,6 +748,7 @@
   link: https://scgp.stonybrook.edu/archives/43087
   institution: Simons Center for Geometry and Physics
   location: New York, NY
+  map_location: Stony Brook, NY
   country: US
   video: https://scgp.stonybrook.edu/video_portal/video.php?id=6859
   title: "Detectors in classical physics: puzzles and applications"
@@ -796,6 +803,7 @@
   type: conference
   link: https://www.simonsfoundation.org/event/amplitudes-meet-cosmology-2024/
   institution:
+  map_institution: Simons Foundation
   location: Vidago
   country: PT
   video:
@@ -818,6 +826,7 @@
   type: conference
   link: https://indico.cern.ch/event/1291157/overview 
   institution:
+  map_institution: Prague Congress Centre
   location: Prague
   country: CZ
   video:
@@ -841,6 +850,7 @@
   link: https://sites.google.com/colorado.edu/tasi-2024-hub
   institution: UC Boulder
   location: Colorado
+  map_location: Boulder, CO
   country: US
   video: https://youtube.com/playlist?list=PLunZtuemnQ1dKm_HVNrTuT1X95sXlELib
   title: Scattering amplitudes and effective field theory
@@ -862,6 +872,7 @@
   type: conference
   link: https://indico.cern.ch/event/1322387/timetable/
   institution: 
+  map_institution: Universidade do Porto
   location: Porto
   country: PT
   video:
@@ -918,6 +929,7 @@
   link: 
   institution:  IPhT
   location: CEA Saclay
+  map_location: Saclay
   country: FR
   video:
   title:
@@ -928,6 +940,7 @@
   type: conference
   link: https://indico.sns.it/event/55/timetable/#20230919
   institution:  
+  map_institution: Scuola Normale Superiore
   location: Cortona
   country: IT
   video:
@@ -939,7 +952,9 @@
   type: conference
   link: https://eventos.uam.es/99620/detail/swamplandia.html
   institution:  
+  map_institution: IFT UAM-CSIC / Harvard University
   location: (Discussion co-led with Thomas Van Riet), Madrid
+  map_location: Madrid
   country: ES
   video:
   title:
@@ -950,7 +965,9 @@
   type: conference
   link: https://indico.cern.ch/event/824151/timetable/#20230813
   institution:  
+  map_institution: Centro Congressi Stefano Franscini
   location: Monte Verità, Ascona
+  map_location: Ascona
   country: CH
   video:
   title:
@@ -1072,6 +1089,7 @@
   link: https://indico.math.cnrs.fr/category/71/
   institution: IHES
   location: Paris
+  map_location: Bures-sur-Yvette
   country: FR
   video:
   title:
@@ -1127,6 +1145,7 @@
   link: https://www.simonsfoundation.org/event/amplitudes-meet-cosmology-2022/
   institution: Gleneagles Hotel
   location: Scotland
+  map_location: Auchterarder
   country: GB
   video:
   title:
@@ -1247,6 +1266,7 @@
   type: seminar
   link: https://hetg.physics.harvard.edu/seminar-schedule
   institution:
+  map_institution: Harvard University
   location: Cambridge, MA
   country: US
   video: https://youtu.be/bPA0VU2luaA

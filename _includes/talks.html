@@ -6,9 +6,12 @@
     <a href="{{ '/talks/past/' | relative_url }}"{% if include.view == 'past' %} aria-current="page"{% endif %}>Past talks</a>
     <a href="{{ '/talks/month/' | relative_url }}"{% if include.view == 'month' %} aria-current="page"{% endif %}>Month</a>
     <a href="{{ '/talks/recordings/' | relative_url }}"{% if include.view == 'recordings' %} aria-current="page"{% endif %}>Recordings</a>
+    <a href="{{ '/talks/map/' | relative_url }}"{% if include.view == 'map' %} aria-current="page"{% endif %}>Map</a>
   </nav>
 
   {% case include.view %}
+    {% when 'map' %}
+      {% include talk-map.html %}
     {% when 'upcoming' %}
       {% include talk-list.html events=upcoming_talks link_titles=true empty="No upcoming talks are scheduled." %}
     {% when 'recordings' %}

@@ -297,10 +297,26 @@ body:not([data-view="home"]) .plates {
 }
 .topic h2 { margin: 23px 0 16px; font-size: clamp(24px, 2.36vw, 37px); line-height: 1.1; max-width: 17ch; text-wrap: balance }
 .topic:target h2, .soft:target h2 { color: var(--a) }
-.topic p { font-size: clamp(16px, 1.24vw, 19px); line-height: 1.48; margin-bottom: 24px }
-.reading { margin-top: auto }
-.reading .topic-papers { color: var(--ink) }
-.reading a, .library > a, .about-contact > a {
+.topic p { font-size: clamp(16px, 1.24vw, 19px); line-height: 1.48; margin-bottom: 12px }
+.topic p a { color: var(--a); text-decoration: underline; text-underline-offset: .15em }
+.topic-links {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 12px;
+}
+.topic-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  color: var(--a);
+  font-size: clamp(16px, 1.12vw, 18px);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.library > a, .about-contact > a {
   border-top: 1px solid var(--rule);
   color: var(--a);
   font-weight: 600;
@@ -470,7 +486,6 @@ footer .wrap {
   .topic { margin-bottom: 36px }
   .topic h2 { font-size: 29px; max-width: 24ch }
   .topic p { max-width: 60ch }
-  .reading a { font-size: 16px }
   .soft, .drawings figure { gap: 18px }
   .drawings figure { margin-bottom: 36px }
 }

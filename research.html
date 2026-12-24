@@ -15,7 +15,7 @@ description: Research on black-hole dynamics, gravitational waves, scattering am
             {% include illustration.html topic=topic %}
           </a>
           <h2>{{ topic.title | escape }}</h2>
-          <p>{{ topic.description | escape }}</p>
+          {{ topic.description | markdownify }}
           {% include reading.html topic=topic %}
         </article>
       {% endif %}
@@ -26,7 +26,7 @@ description: Research on black-hole dynamics, gravitational waves, scattering am
       <article class="soft" id="{{ topic.id }}" tabindex="-1">
         <div>
           <h2>{{ topic.title | escape }}</h2>
-          <p>{{ topic.description | escape }}</p>
+          {{ topic.description | markdownify }}
         </div>
         {% include reading.html topic=topic %}
       </article>

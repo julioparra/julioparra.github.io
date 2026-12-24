@@ -149,6 +149,7 @@
   location: Cambridge, MA
   country: US
   video: https://www.youtube.com/watch?v=0t4ZGxKAtzg
+  panels: [tides]
   title: Are Black Holes Natural?
   virtual: yes
 
@@ -327,6 +328,7 @@
   location: Bures-sur-Yvette
   country: FR
   video: https://youtu.be/LF0wKevoFSQ?si=8BU_mkeUXR4r6JLL
+  panels: [tides]
   title: Naturalness of black-hole tides
   virtual: no
 
@@ -371,6 +373,7 @@
   location: Bhopal
   country: IN
   video: https://www.youtube.com/watch?v=goRoMoeXtaI&list=PLrGehlFbiUoqkgw1fM9J6aE7KJdw1uLUS
+  panels: [scattering, effective-field-theory]
   title: Scattering amplitudes and effective field theory
   virtual: no
 
@@ -519,6 +522,7 @@
   location: Sao Paulo
   country: BR
   video: https://youtube.com/playlist?list=PLunZtuemnQ1eA96k-TveZIzHSsExMopbk&si=rOoflKxCHUvs6Gwv
+  panels: [scattering, radiation]
   title: Scattering Amplitudes and Gravitational Waves
   virtual: no
 
@@ -563,6 +567,7 @@
   location: Seoul
   country: KR
   video: https://www.youtube.com/watch?v=rGWBGBXKc2o
+  panels: [symmetries]
   title: Soft theorems from higher symmetry
   virtual: no
 
@@ -574,6 +579,8 @@
   location: Seoul
   country: KR
   video: https://www.youtube.com/watch?v=OnY0FSO9ik8&list=PLunZtuemnQ1fC_DHEtV9JWxwqp_Z7mAKh
+  panels: [scattering]
+  related_panels: [extreme-mass-ratio-dynamics]
   title: Gravitational scattering
   virtual: no
 
@@ -585,6 +592,7 @@
   location: Hamburg
   country: DE
   video: https://video.desy.de/video/wpc-theoretical-physics-symposium-2025-julioparra-martinez/e16f41785b2d18e0edb738f656709dd3
+  panels: [tides]
   title: Are black holes natural?
   virtual: no
 
@@ -596,6 +604,7 @@
   location: Geneva
   country: CH
   video: https://cds.cern.ch/record/2932102
+  panels: [symmetries]
   title: Soft theorems from higher symmetry
   virtual: no
 
@@ -684,6 +693,7 @@
   location: Cambridge, MA
   country: US
   video: https://www.youtube.com/watch?v=UgaBMEXsz6A
+  panels: [tides, effective-field-theory]
   title: Black-hole tides and the renormalization group
   virtual: no
 
@@ -695,6 +705,7 @@
   location: Saclay
   country: FR
   video: https://youtu.be/IExoSP3mWWI
+  panels: [scattering]
   title: Black-hole collider physics
   virtual: no
 
@@ -739,6 +750,7 @@
   location: Abu Dhabi
   country: AE
   video: https://youtu.be/YW5rFW3O5Rw?t=4328
+  panels: [tides, effective-field-theory]
   title: Exact tidal anomalous dimensions
   virtual: no
 
@@ -751,6 +763,7 @@
   map_location: Stony Brook, NY
   country: US
   video: https://scgp.stonybrook.edu/video_portal/video.php?id=6859
+  panels: [scattering, radiation]
   title: "Detectors in classical physics: puzzles and applications"
   virtual: no
 
@@ -762,6 +775,7 @@
   location: Taipei
   country: TW
   video: https://www.youtube.com/watch?v=kBmvStV-9zs
+  panels: [tides, scattering]
   title: Tidal Love numbers from gravitational Raman scattering
   virtual: no
 
@@ -853,6 +867,7 @@
   map_location: Boulder, CO
   country: US
   video: https://youtube.com/playlist?list=PLunZtuemnQ1dKm_HVNrTuT1X95sXlELib
+  panels: [scattering, effective-field-theory]
   title: Scattering amplitudes and effective field theory
   virtual: no
 
@@ -992,7 +1007,8 @@
   location: Waterloo, ON 
   country: CA
   video: https://pirsa.org/23070019
-  title:
+  panels: [symmetries]
+  title: "Soft theorems: symmetry and geometry"
   virtual: no
 
 - date: 2023-05-19
@@ -1103,7 +1119,8 @@
   location: Madrid
   country: ES
   video: https://www.youtube.com/watch?v=D9Xd_HyNTaM
-  title:
+  panels: [causality]
+  title: "Dispersive bounds and the Swampland"
   virtual: no
 
 - date: 2022-09-24
@@ -1125,7 +1142,8 @@
   location: Prague
   country: CZ
   video: https://youtu.be/SC6WE4wPhqw?t=23755
-  title:
+  panels: [symmetries]
+  title: "Amplitudes, soft theorems and geometry"
   virtual: no
 
 - date: 2022-08-03
@@ -1170,7 +1188,8 @@
   location: Virtual
   country: 
   video: https://youtu.be/Ab5rQQ4345U
-  title:
+  panels: [symmetries]
+  title: "Geometric soft theorems"
   virtual: yes
 
 - date: 2022-05-04
@@ -1203,7 +1222,9 @@
   location: Santa Barbara, CA
   country: US
   video: https://online.kitp.ucsb.edu/online/gwaves-c22/parramartinez/
-  title:
+  panels: [scattering, radiation, memory]
+  video_note: "Gravitational tails at 25:08 and memory at 31:28."
+  title: "Collider methods for gravitational physics: status and challenges ahead"
   virtual: no
 
 - date: 2022-04-13
@@ -1225,7 +1246,8 @@
   location: Mainz
   country: DE
   video: https://youtu.be/om2mZYQ6WZE
-  title:
+  panels: [symmetries]
+  title: "Geometry-kinematics duality and soft theorems"
   virtual: yes
 
 - date: 2022-04-11
@@ -1270,7 +1292,8 @@
   location: Cambridge, MA
   country: US
   video: https://youtu.be/bPA0VU2luaA
-  title:
+  panels: [causality]
+  title: "Causality constraints on corrections to Einstein gravity"
   virtual: yes
 
 - date: 2022-03-24
@@ -1281,7 +1304,8 @@
   location: Princeton, NJ
   country: US
   video: https://www.ias.edu/video/collider-tools-classical-gravity
-  title:
+  panels: [scattering, radiation]
+  title: "Collider tools for classical gravity"
   virtual: no
 
 - date: 2022-03-21
@@ -1413,7 +1437,8 @@
   location: Tallahassee, FL
   country: US
   video: https://fsu-my.sharepoint.com/:v:/g/personal/cff02_fsu_edu/EQXYiH0T8mFIjmO6wBgxQG4BnZrSr9_J5SddhZCXOe6xPA?e=VbEKnL
-  title:
+  panels: [scattering, radiation]
+  title: "From cross sections in colliders to gravitational wave observables"
   virtual: yes
 
 - date: 2021-04-27
@@ -1446,7 +1471,9 @@
   location: Florence
   country: IT
   video: https://www.youtube.com/watch?v=xAUHiBu5jUA&list=PL2Qie6Sz_Y_SDX7r32yYTIW_FztSE5rdM&index=1
-  title:
+  panels: [scattering]
+  related_panels: [extreme-mass-ratio-dynamics]
+  title: "The two-body problem in general relativity and quantum scattering amplitudes"
   virtual: yes
 
 - date: 2021-03-10
@@ -1468,7 +1495,8 @@
   location: Edinburgh
   country: UK
   video: https://ed-ac-uk.zoom.us/rec/share/x0L-pWlbTmGFtRHXFHZ2OvV8P2_KOosRZEgw-O-bgj76ngxLk36_US8kSsV1SWOS.bJ9hDBR-2q3jp4Tc
-  title:
+  panels: [scattering, radiation, feynman-integrals]
+  title: "Classical dynamics from semiclassical scattering"
   virtual: yes
 
 - date: 2021-02-16
@@ -1479,7 +1507,8 @@
   location: Louvain-la-Neuve
   country: BE
   video: https://agenda.irmp.ucl.ac.be/event/4212/attachments/2615/3403/zoom_0.mp4
-  title:
+  panels: [effective-field-theory]
+  title: "Renormalization in (SM)EFT, the on-shell way"
   virtual: yes
 
 - date: 2021-02-01
@@ -1512,7 +1541,8 @@
   location: Evanston, IL
   country: US
   video: https://www.youtube.com/watch?v=nhfTtENCxWM
-  title:
+  panels: [radiation, scattering]
+  title: "Gravitational bremsstrahlung from scattering amplitudes"
   virtual: yes
 
 - date: 2020-11-25
@@ -1534,7 +1564,8 @@
   location: Padova
   country: IT
   video: https://indico.dfa.unipd.it/event/11/contributions/14/attachments/17/134/10.EFTMBS20_Parra-Martinez.mp4
-  title:
+  panels: [radiation, feynman-integrals]
+  title: "Gravitational bremsstrahlung from reverse unitarity"
   virtual: yes
 
 - date: 2020-06-03
@@ -1556,7 +1587,8 @@
   location: Providence, RI
   country: US
   video: https://indico.cern.ch/event/908370/contributions/3855572/attachments/2037244/3411399/go
-  title:
+  panels: [scattering, feynman-integrals, supergravity]
+  title: "Graviton dominance from extremal black hole scattering"
   virtual: yes
 
 - date: 2020-05-06
@@ -1622,7 +1654,9 @@
   location: Cambridge, MA
   country: US
   video: https://youtu.be/HnoFDRJhYbE
-  title:
+  panels: [worldsheet]
+  related_panels: [braiding]
+  title: "GSO projections and D-brane classification via SPT phases"
   virtual: no
 
 - date: 2019-09-06
@@ -1764,8 +1798,9 @@
   institution: KITP
   location: Santa Barbara, CA
   country: US
-  video: http://online.itp.ucsb.edu/online/scamp17/parramartinez
-  title:
+  video: https://online.kitp.ucsb.edu/online/scamp17/parramartinez/
+  panels: [supergravity]
+  title: "Towards the origin of enhanced cancellations in gravity theories"
   virtual: no
 
 - date: 2016-12-11

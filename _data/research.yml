@@ -6,9 +6,6 @@
   caption: The elongated horizons illustrate tidal distortion. The short lines indicate the local direction of stretching.
   description: >-
     I study how Schwarzschild black holes respond to static tides in four dimensions. Their classical Love numbers vanish at linear and quadratic order, but some are nonzero at cubic order.
-  reading:
-    - { title: Cubic Love numbers, arxiv: "2612.04246" }
-    - { title: Gravitational Raman scattering, arxiv: "2602.06951" }
 
 - id: scattering
   title: Scattering amplitudes
@@ -17,9 +14,6 @@
   caption: The solid curves trace the two paths. The dashed lines show the incoming and outgoing directions.
   description: >-
     How can particle physics help us understand black-hole binaries? I use scattering amplitudes to predict how much two black holes deflect each other and to derive equations for their orbital motion.
-  reading:
-    - { title: Amplitudes and binary dynamics, arxiv: "2101.07254" }
-    - { title: Classical observables from causal response, arxiv: "2411.09016" }
 
 - id: radiation
   title: Gravitational radiation
@@ -28,9 +22,6 @@
   caption: The spirals represent the quadrupole wave from an orbiting pair. The two colors indicate opposite signs of the gravitational-wave strain.
   description: >-
     What signal do two black holes produce as they fly past each other? I use scattering amplitudes to calculate the gravitational waveform and the energy and momentum the waves carry away.
-  reading:
-    - { title: Radiation from amplitudes, arxiv: "2104.03957" }
-    - { title: Time-domain waveforms, arxiv: "2610.20452" }
 
 - id: braiding
   title: Topological Quantum Field Theory
@@ -39,10 +30,7 @@
   alt: Three strands exchange neighbors in the order one, two, one on the left and two, one, two on the right. All crossings have the same handedness.
   caption: The Yang–Baxter relation shows how two sequences of exchanges produce the same braid. Gaps mark the strand passing underneath.
   description: >-
-    I study how particles called anyons fuse and braid in two spatial dimensions. My collaborators and I built the Anyon Atlas to catalog the modular data of the theories that describe them.
-  reading:
-    - { title: The Anyon Atlas, arxiv: "2610.25439" }
-    - { title: Explore the atlas, url: "https://www.anyonatlas.org/" }
+    I study how particles called anyons fuse and braid in two spatial dimensions. My collaborators and I built the [Anyon Atlas](https://www.anyonatlas.org/) to catalog the modular data of the theories that describe them.
 
 - id: memory
   title: Gravitational memory and tails
@@ -51,9 +39,6 @@
   caption: The dots show a ring of freely falling particles before and after a burst of gravitational waves. The dotted lines show the lasting displacements, exaggerated for clarity.
   description: >-
     The energy carried by gravitational waves can permanently change the separation of freely falling bodies. I study this nonlinear memory and the tails produced when waves scatter off spacetime curvature.
-  reading:
-    - { title: Nonlinear gravitational memory, arxiv: "2506.20733" }
-    - { title: Tails in gravitational waveforms, arxiv: "2504.07862" }
 
 - id: worldsheet
   title: String theory
@@ -62,9 +47,6 @@
   caption: The one-loop worldsheet of an oriented closed string is a torus. One cycle goes around the hole and the other around the tube. Dashes mark the hidden segment.
   description: >-
     A moving string traces out a surface called a worldsheet. I study how topological phases of fermions on this surface distinguish superstring theories by changing which states are allowed.
-  reading:
-    - { title: Topological superconductors on superstring worldsheets, arxiv: "1911.11780" }
-    - { title: GSO projections via SPT phases, arxiv: "1908.04805" }
 
 - id: symmetries
   title: Symmetries and soft theorems
@@ -74,11 +56,6 @@
   caption: The wavy line represents a photon emitted by a charged particle. As the photon’s energy approaches zero, the leading emission amplitude is a universal factor times the amplitude without the photon.
   description: >-
     What happens to a scattering amplitude when one or more particles carry vanishingly little energy? I use symmetries and the geometry of field space to derive soft theorems that describe this limit.
-  reading:
-    - { title: Soft theorems from higher symmetries, arxiv: "2505.03566" }
-    - { title: Geometric soft theorems, arxiv: "2111.03045" }
-    - { title: Soft scalars in effective field theory, arxiv: "2403.12142" }
-    - { title: Soft phonon theorems, arxiv: "2301.11363" }
 
 - id: feynman-integrals
   title: Feynman integrals
@@ -87,11 +64,6 @@
   caption: Each pentagon forms a loop. To evaluate the diagram, we integrate over two independent momenta, one for each loop.
   description: >-
     Each independent loop in a Feynman diagram contributes a momentum integral. I use differential equations to calculate how these integrals depend on the momenta of the incoming and outgoing particles.
-  reading:
-    - { title: Integrals from differential equations, arxiv: "1909.04777" }
-    - { title: Bootstrapping two-loop integrals, arxiv: "1806.06072" }
-    - { title: Extremal black-hole scattering, arxiv: "2005.04236" }
-    - { title: Radiation from reverse unitarity, arxiv: "2101.07255" }
 
 - id: causality
   title: Causality bounds
@@ -100,10 +72,6 @@
   caption: The lower cone contains the events that can influence the central event. The upper cone contains the events it can influence in turn.
   description: >-
     How large can corrections to Einstein’s theory of gravity be at low energies? I apply causality and unitarity to graviton scattering to bound these corrections in terms of the masses of new higher-spin particles.
-  reading:
-    - { title: Bounds on corrections to Einstein gravity, arxiv: "2201.06602" }
-    - { title: Causality in higher dimensions, arxiv: "2205.01495" }
-    - { title: Graviton loops and negativity, arxiv: "2501.17949" }
 
 - id: extreme-mass-ratio-dynamics
   title: Extreme‑mass‑ratio dynamics
@@ -112,10 +80,6 @@
   caption: The orbit precesses, so the direction of closest approach changes from one pass to the next. The plum arc marks one radial cycle.
   description: >-
     How does a small body’s gravity affect its own motion near a much heavier black hole? I expand in the ratio of their masses to study this self-force and calculate gravitational waveforms.
-  reading:
-    - { title: EFT for extreme mass ratios, arxiv: "2308.14832" }
-    - { title: Self-force waveforms, arxiv: "2610.20451" }
-    - { title: Perturbations of Kerr black holes, arxiv: "2612.17318" }
 
 - id: effective-field-theory
   title: Effective field theory
@@ -124,10 +88,6 @@
   caption: Each point represents a pair of couplings. The arrows show how they change as the energy scale decreases. The central fixed point attracts trajectories in one direction and repels them in another.
   description: >-
     How do effective interactions change with energy scale? I use scattering amplitudes to study operator mixing in particle physics and the scale dependence of tidal couplings in gravity.
-  reading:
-    - { title: The running of tidal couplings, arxiv: "2401.08752" }
-    - { title: Two-loop anomalous dimensions, arxiv: "2005.12917" }
-    - { title: Selection rules for operator mixing, arxiv: "1910.05831" }
 
 - id: supergravity
   title: Supergravity
@@ -138,7 +98,3 @@
   source_label: Figures 14, 20 and 21
   description: >-
     I calculate multiloop scattering amplitudes in supergravity to understand when ultraviolet divergences cancel. I also study how quantum anomalies can violate classical selection rules.
-  reading:
-    - { title: Supergravity at five loops, arxiv: "1804.09311" }
-    - { title: Enhanced ultraviolet cancellations, arxiv: "1703.08927" }
-    - { title: Anomalous amplitudes at two loops, arxiv: "1905.05151" }

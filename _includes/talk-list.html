@@ -19,7 +19,8 @@
   {% assign description = details | join: ' · ' %}
   {% assign event_link = talk.link %}
   {% if include.link_titles or talk.link == talk.video %}{% assign event_link = nil %}{% endif %}
-  <article class="talk"{% if include.map %}
+  <article class="talk"{% if include.recordings %}
+    data-panels="{{ talk.panels | join: ' ' | escape }}" data-related="{{ talk.related_panels | join: ' ' | escape }}"{% elsif include.map %}
     data-date="{{ talk.date | date: '%Y-%m-%d' }}" data-country="{{ talk.country | replace: 'UK', 'GB' | escape }}"
     data-city="{{ point.name | escape }}" data-lat="{{ point.lat }}" data-lon="{{ point.lon }}"{% endif %}>
     {% if include.map %}
@@ -42,6 +43,7 @@
         {% endif %}
       </h2>
       {% if description != empty %}<p>{{ description | replace: 'Sao Paulo', 'São Paulo' | replace: 'ICPT-SAIFR', 'ICTP-SAIFR' | escape }}</p>{% endif %}
+      {% if include.recordings and talk.video_note %}<p>{{ talk.video_note | escape }}</p>{% endif %}
       {% if talk.video or event_link %}
         <div class="talk-links">
           {% if talk.video %}

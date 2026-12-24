@@ -16,7 +16,19 @@
       {% include talk-list.html events=upcoming_talks link_titles=true empty="No upcoming talks are scheduled." %}
     {% when 'recordings' %}
       {% assign recordings = past_talks | where_exp: 'talk', 'talk.video' %}
-      {% include talk-list.html events=recordings empty="No recordings are available yet." %}
+      {% if recordings.size > 0 %}
+        <div class="recording-filter" hidden>
+          <select id="recording-topic" aria-label="Filter recordings by research topic">
+            <option value="">All topics</option>
+            {% for topic in site.data.research %}
+              <option value="{{ topic.id | escape }}">{{ topic.filter | default: topic.title | escape }}</option>
+            {% endfor %}
+          </select>
+          <output id="recording-count" for="recording-topic" aria-live="polite"></output>
+        </div>
+        <script defer src="{{ '/assets/js/recordings.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+      {% endif %}
+      {% include talk-list.html events=recordings recordings=true empty="No recordings are available yet." %}
     {% when 'past', 'month' %}
       {% assign show_links = false %}
       {% if include.view == 'past' %}

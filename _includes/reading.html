@@ -1,17 +1,5 @@
-<div class="reading">
-  {% for work in include.topic.reading %}
-    {% if work.arxiv %}
-      {% assign target = 'https://arxiv.org/abs/' | append: work.arxiv %}
-    {% else %}
-      {% assign target = work.url %}
-    {% endif %}
-    <a href="{{ target | escape }}"><span>{{ work.title | escape }}</span>{% include external-arrow.html %}</a>
-  {% endfor %}
-  {% assign panel_papers = site.data.papers | where_exp: "paper", "site.data.paper_topics[paper.arxivnumber].panels contains include.topic.id" %}
-  {% if panel_papers.size > 0 %}
-    {% assign filter = include.topic.filter | default: include.topic.title %}
-    <a class="topic-papers" href="{{ '/publications/' | relative_url }}?area={{ filter | url_encode }}" aria-label="All {{ panel_papers.size }} papers on {{ include.topic.title | escape }}">
-      <span>All {{ panel_papers.size }} papers</span><span aria-hidden="true">→</span>
-    </a>
-  {% endif %}
+{% assign filter = include.topic.filter | default: include.topic.title %}
+<div class="topic-links">
+  <a href="{{ '/publications/' | relative_url }}?area={{ filter | url_encode }}" aria-label="Papers on {{ include.topic.title | escape }}">Papers <span aria-hidden="true">→</span></a>
+  <a href="{{ '/talks/recordings/' | relative_url }}?topic={{ include.topic.id | url_encode }}" aria-label="Recorded Talks on {{ include.topic.title | escape }}">Recorded Talks <span aria-hidden="true">→</span></a>
 </div>

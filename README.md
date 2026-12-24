@@ -20,14 +20,14 @@ Open [the local site](http://127.0.0.1:4001/). Restart the server after changing
 | Homepage introduction | `index.html` |
 | GravitaS | `gravitas.html` and `_data/gravitas.yml`. Add supported visitors to `visitors` and funded team members to `researchers`. Only these names appear on the grant page. |
 | Team | Edit `_data/team.yml`. Empty groups are hidden and both groups and members follow file order. |
-| Research descriptions and reading lists | `_data/research.yml`. Each item has a stable link such as `/research/#tides`. File order controls the Research and Illustrations pages and the homepage carousel, which includes every illustrated topic. The strip on other pages shows the first three to nine illustrated topics as space allows. |
+| Research panels and descriptions | `_data/research.yml`. Each item has a stable link such as `/research/#tides`. File order controls the Research and Illustrations pages and the homepage carousel, which includes every illustrated topic. The strip on other pages shows the first three to nine illustrated topics as space allows. |
 | Illustrations | Put a 3:2 SVG in `assets/illustrations/` and set the topic’s `illustration` to its filename without the extension. Omit the illustration field for a text section. |
 | Publication categories | Map each quoted arXiv ID in `_data/paper_topics.yml` to an `area` and a list of research panel IDs in `panels`. The first ID is the primary topic. Leave the list empty for work outside the panels. Unclassified papers appear under Other. |
 | Talks and lectures | Add a dated event to `_data/talks.yml`. Use `type: lectures` to list a future course on Lectures. Set `link` to the event page and add `notes`, `slides` and/or `video` URLs as they become available. Notes and recordings are listed separately, newest first. |
 | Biography, email and CV | `about.html`, `_config.yml` and `cv_short.pdf` |
 | Page structure and styling | `_layouts/default.html`, `_includes/` and `assets/css/` |
 
-Each research panel lists featured readings from `_data/research.yml`. The full list and publication filters use `_data/paper_topics.yml`. A panel’s optional `filter` supplies its short menu label, such as TQFT.
+The two links under each Research panel filter the publication and recording archives. Papers use the panel IDs in `_data/paper_topics.yml`. A panel’s optional `filter` supplies its short menu label, such as TQFT. For recorded talks, add `panels: [scattering, radiation]` to the event in `_data/talks.yml` using the relevant IDs from `_data/research.yml`. Use `video_note` for a timestamp or `related_panels` for topics that the talk gives background on. Related recordings appear only when a topic has no direct matches.
 
 The homepage shows four papers and four upcoming talks at a time. Each list scrolls independently through the 12 most recent papers or all scheduled talks. The arrow advances one entry and returns to the start at the end. An event stays upcoming through its date in Paris. The Talks pages share a single schedule and link directly to the archive (`/talks/past/`), monthly view (`/talks/month/`), recordings (`/talks/recordings/`) and map (`/talks/map/`).
 

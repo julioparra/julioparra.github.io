@@ -30,7 +30,7 @@ description: GravitaS is Julio Parra-Martinez’s ERC Starting Grant at IHES, st
       {% if aim.topic %}
         {% assign visual = site.data.research | where: 'id', aim.topic | first %}
       {% endif %}
-      <div>
+      <div{% if aim.illustration %} id="{{ aim.illustration }}"{% endif %}>
         {% include illustration.html topic=visual %}
         <h2>{{ aim.title | escape }}</h2>
         <p>{{ aim.text | escape }}</p>

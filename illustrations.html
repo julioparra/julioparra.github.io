@@ -3,18 +3,34 @@ layout: default
 title: Illustrations
 nav: illustrations
 permalink: /illustrations/
-description: Illustrations of black-hole orbits, gravitational waves, quantum field theory, strings, soft theorems, Feynman integrals, causality bounds, renormalization group flows and supergravity.
+description: Illustrations of black-hole orbits, wave scattering, gravitational waves, quantum field theory, the modular bootstrap, strings, soft theorems, Feynman integrals, causality bounds, renormalization group flows and supergravity.
+extras:
+  - illustration: modular-bootstrap
+    title: Modular bootstrap
+    alt: A disk tiled with curved triangles. A blue triangle and a plum triangle share an edge across the center.
+    caption: The blue and plum triangles are related by a half-turn of the disk. On a torus, this modular transformation exchanges the two cycles.
+    paper: Holomorphic modular bootstrap revisited
+    arxiv: "2107.13557"
 ---
+{% comment %}GravitaS also reuses two Research topics. Only add the project's own illustrations.{% endcomment %}
+{% assign project_art = site.data.gravitas.aims | where_exp: "aim", "aim.illustration" %}
+{% assign gallery = site.data.research | concat: project_art | concat: page.extras %}
 <section class="section wrap drawings">
   <h1>{{ page.title }}</h1>
-  {% for topic in site.data.research %}
+  {% for topic in gallery %}
     {% if topic.illustration %}
-      <figure id="{{ topic.id }}" tabindex="-1">
+      <figure id="{{ topic.id | default: topic.illustration }}" tabindex="-1">
         {% include illustration.html topic=topic %}
         <figcaption>
           <h2>{{ topic.title | escape }}</h2>
           <p>{{ topic.caption | escape }}{% if topic.source %} <a href="{{ topic.source | escape }}">{{ topic.source_label | escape }} {% include external-arrow.html %}</a>{% endif %}</p>
-          <a href="{{ '/research/' | relative_url }}#{{ topic.id }}">Research and papers →</a>
+          {% if project_art contains topic %}
+            <a href="{{ '/gravitas/' | relative_url }}#{{ topic.illustration }}">GravitaS →</a>
+          {% elsif topic.arxiv %}
+            <a href="https://arxiv.org/abs/{{ topic.arxiv | escape }}" aria-label="Read the paper {{ topic.paper | escape }}">Read the paper {% include external-arrow.html %}</a>
+          {% else %}
+            <a href="{{ '/research/' | relative_url }}#{{ topic.id }}">Research and papers →</a>
+          {% endif %}
         </figcaption>
       </figure>
     {% endif %}

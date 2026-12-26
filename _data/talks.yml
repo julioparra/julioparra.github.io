@@ -64,6 +64,17 @@
   title:
   virtual: no
 
+- date: 2027-03-09
+  name: ICCUB Seminar
+  type: seminar
+  link: https://icc.ub.edu/
+  institution: Institute of Cosmos Sciences
+  location: Barcelona
+  country: ES
+  video:
+  title:
+  virtual: no
+
 - date: 2027-02-15
   name: Colloquium
   type: colloquium
@@ -96,6 +107,17 @@
   video:
   title:
   virtual: no
+
+- date: 2027-01-29
+  name: QUASAR Online Colloquia
+  type: colloquium
+  link: https://indico.global/category/1705/
+  institution:
+  location: Online
+  country:
+  video:
+  title:
+  virtual: yes
 
 - date: 2027-01-14
   name: HEP-Seminar

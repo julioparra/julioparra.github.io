@@ -12,6 +12,6 @@
         </a>
       {% endfor %}
     </div>
-    <a class="cv" href="{{ '/cv_short.pdf' | relative_url }}" aria-label="CV (PDF)">CV {% include external-arrow.html %}</a>
+    <a class="cv" href="{{ '/cv_short.pdf' | relative_url }}?v={{ site.time | date: '%s' }}" aria-label="CV (PDF)">CV {% include external-arrow.html %}</a>
   </nav>
 </header>

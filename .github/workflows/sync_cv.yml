@@ -1,0 +1,115 @@
+name: Sync CV from Overleaf
+
+on:
+  schedule:
+    - cron: "37 9 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/sync_cv.yml"
+      - "scripts/build_cv.sh"
+      - "scripts/cv_metrics.py"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: short-cv
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      GIT_TERMINAL_PROMPT: "0"
+      GIT_AUTHOR_NAME: "github-actions[bot]"
+      GIT_AUTHOR_EMAIL: "41898282+github-actions[bot]@users.noreply.github.com"
+      GIT_COMMITTER_NAME: "github-actions[bot]"
+      GIT_COMMITTER_EMAIL: "41898282+github-actions[bot]@users.noreply.github.com"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Fetch private CV outside the public checkout
+        env:
+          PROJECT_ID: ${{ secrets.OVERLEAF_CV_PROJECT_ID }}
+          OVERLEAF_GIT_TOKEN: ${{ secrets.OVERLEAF_GIT_TOKEN }}
+        run: |
+          if [[ ! "$PROJECT_ID" =~ ^[0-9a-f]{24}$ || -z "$OVERLEAF_GIT_TOKEN" ]]; then
+            echo "::error::Set OVERLEAF_CV_PROJECT_ID and OVERLEAF_GIT_TOKEN in Actions secrets."
+            exit 1
+          fi
+          umask 077
+          export GIT_ASKPASS="$RUNNER_TEMP/overleaf-askpass"
+          cat > "$GIT_ASKPASS" <<'ASKPASS'
+          #!/bin/sh
+          case "$1" in
+            *git@git.overleaf.com*) printf '%s\n' "$OVERLEAF_GIT_TOKEN" ;;
+            *) exit 1 ;;
+          esac
+          ASKPASS
+          chmod 700 "$GIT_ASKPASS"
+          git -c credential.helper= -c http.followRedirects=false clone -q --single-branch --branch main \
+            "https://git@git.overleaf.com/$PROJECT_ID" "$RUNNER_TEMP/cv"
+          test ! -L "$RUNNER_TEMP/cv/cv-metrics.tex"
+
+      - name: Install PDF tools
+        run: |
+          sudo apt-get -qq update
+          sudo apt-get -qq install --no-install-recommends -y texlive-latex-base texlive-latex-recommended cm-super-minimal poppler-utils
+
+      - name: Check whether monthly figures are due
+        id: metrics
+        run: |
+          cd "$RUNNER_TEMP/cv"
+          if ! python3 "$GITHUB_WORKSPACE/scripts/cv_metrics.py" cv-metrics.tex; then
+            git restore -- cv-metrics.tex
+            echo "failed=true" >> "$GITHUB_OUTPUT"
+          elif ! git diff --quiet -- cv-metrics.tex; then
+            git commit -q -m "Update monthly CV figures" -- cv-metrics.tex
+            echo "updated=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build and verify the PDF before updating either site
+        run: bash scripts/build_cv.sh "$RUNNER_TEMP/cv" "$RUNNER_TEMP/short.pdf"
+
+      - name: Check for concurrent edits and push only verified figures
+        env:
+          OVERLEAF_GIT_TOKEN: ${{ secrets.OVERLEAF_GIT_TOKEN }}
+          UPDATED: ${{ steps.metrics.outputs.updated }}
+        run: |
+          export GIT_ASKPASS="$RUNNER_TEMP/overleaf-askpass"
+          cd "$RUNNER_TEMP/cv"
+          git config credential.helper ""
+          git config http.followRedirects false
+          if [[ "$UPDATED" == true ]]; then
+            git push -q origin HEAD:refs/heads/main
+          fi
+          if [[ "$(git ls-remote --exit-code origin refs/heads/main | cut -f1)" != "$(git rev-parse HEAD)" ]]; then
+            echo "::error::The Overleaf project changed during the build. Rerun to pick up the latest edits."
+            exit 1
+          fi
+
+      - name: Publish only a changed PDF and deploy Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if cmp -s cv_short.pdf "$RUNNER_TEMP/short.pdf"; then
+            echo "The website CV is current."
+            exit 0
+          fi
+          cp "$RUNNER_TEMP/short.pdf" cv_short.pdf
+          git commit -q -m "Update the public short CV" -- cv_short.pdf
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/master
+          gh workflow run jekyll.yml --ref master
+
+      - name: Report a missed monthly refresh
+        if: steps.metrics.outputs.failed == 'true'
+        run: |
+          echo "::error::Could not refresh the figures. Kept the last verified set and will retry on the next run."
+          exit 1

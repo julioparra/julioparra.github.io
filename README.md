@@ -24,7 +24,7 @@ Open [the local site](http://127.0.0.1:4001/). Restart the server after changing
 | Illustrations | Put a 3:2 SVG in `assets/illustrations/` and set the topic’s `illustration` to its filename without the extension. Omit the illustration field for a text section. |
 | Publication categories | Map each quoted arXiv ID in `_data/paper_topics.yml` to an `area` and a list of research panel IDs in `panels`. The first ID is the primary topic. Leave the list empty for work outside the panels. Unclassified papers appear under Other. |
 | Talks and lectures | Add a dated event to `_data/talks.yml`. Use `type: lectures` to list a future course on Lectures. Set `link` to the event page and add `notes`, `slides` and/or `video` URLs as they become available. Notes and recordings are listed separately, newest first. |
-| Biography, email and CV | `about.html`, `_config.yml` and `cv_short.pdf` |
+| Biography, email and CV | `about.html`, `_config.yml` and the [short CV in Overleaf](#short-cv) |
 | Page structure and styling | `_layouts/default.html`, `_includes/` and `assets/css/` |
 
 The two links under each Research panel filter the publication and recording archives. Papers use the panel IDs in `_data/paper_topics.yml`. A panel’s optional `filter` supplies its short menu label, such as TQFT. For recorded talks, add `panels: [scattering, radiation]` to the event in `_data/talks.yml` using the relevant IDs from `_data/research.yml`. Use `video_note` for a timestamp or `related_panels` for topics that the talk gives background on. Related recordings appear only when a topic has no direct matches.
@@ -72,3 +72,13 @@ For groups marked `former: true`, each entry in `members` has a `name`, a `role`
 The existing INSPIRE workflow runs daily at 09:00 UTC. It regenerates `_data/papers.yml` and `_data/coauthors.yml` and triggers a build when they change. Keep editorial changes in the separate topic files so a refresh preserves them.
 
 The Pages workflow deploys pushes to `master` and refreshes the schedule daily at 23:12 UTC once the workflow is on the default branch. The local development build omits analytics.
+
+## Short CV
+
+Edit the short CV in Overleaf. The header and About page both link to `/cv_short.pdf`. The [Sync CV from Overleaf](https://github.com/julioparra/julioparra.github.io/actions/workflows/sync_cv.yml) workflow checks for edits every day at 09:37 UTC. Use **Run workflow** on `master` for an earlier check. Rerunning the workflow respects the monthly checkpoint.
+
+The first successful check of each calendar month updates only `cv-metrics.tex` in Overleaf. Keep its input in `main.tex`. The publication and preprint counts use arXiv-backed INSPIRE records, matching the website. The average uses INSPIRE citations to refereed articles. The h-index and total citations use Google Scholar's all-time column. Total citations round down to a whole hundred followed by `+`. If either service is unavailable, the workflow reports the failure and keeps the previous figures while publishing other valid edits. It retries the refresh on the next run.
+
+Two Actions repository secrets are required. Store the project ID in `OVERLEAF_CV_PROJECT_ID` and an [Overleaf Git token](https://www.overleaf.com/user/settings) in `OVERLEAF_GIT_TOKEN`. Replace the token before its one-year expiry. Keep both out of version control. The workflow compiles outside the Jekyll checkout, commits only the PDF to this repository if it changes, and dispatches the Pages workflow.
+
+To test the monthly update logic without credentials, run `python3 scripts/test_cv_metrics.py`.

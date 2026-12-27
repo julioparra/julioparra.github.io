@@ -17,6 +17,8 @@ export TZ=UTC FORCE_SOURCE_DATE=1 openin_any=p openout_any=p
   cd "$build_dir"
   test -s cv-metrics.tex
   grep -Fq '\input{cv-metrics.tex}' main.tex
+  test -s cv-talks.tex
+  grep -Fq '\input{cv-talks.tex}' main.tex
   for pass in 1 2; do
     if ! pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode \
       -jobname=main '\pdftrailerid{}\input{main.tex}' >compile.log 2>&1; then
@@ -29,5 +31,10 @@ export TZ=UTC FORCE_SOURCE_DATE=1 openin_any=p openout_any=p
   citations=$(sed -n 's/^.*{\\CVCitations}{\([0-9][0-9]*+\)}$/\1/p' cv-metrics.tex)
   test -n "$citations"
   grep -Fq "$citations" checked.txt
+  for macro in CVTotalTalks CVConferenceTalks CVSeminarsAndColloquia; do
+    count=$(sed -n "s/^.*{\\\\$macro}{\([0-9][0-9]*\)}$/\1/p" cv-talks.tex)
+    test -n "$count"
+    grep -Fwq "$count" checked.txt
+  done
 )
 cp "$build_dir/main.pdf" "$output"

@@ -10,6 +10,8 @@ on:
       - ".github/workflows/sync_cv.yml"
       - "scripts/build_cv.sh"
       - "scripts/cv_metrics.py"
+      - "scripts/cv_talks.py"
+      - "_data/talks.yml"
 
 permissions:
   contents: write
@@ -57,21 +59,27 @@ jobs:
           git -c credential.helper= -c http.followRedirects=false clone -q --single-branch --branch main \
             "https://git@git.overleaf.com/$PROJECT_ID" "$RUNNER_TEMP/cv"
           test ! -L "$RUNNER_TEMP/cv/cv-metrics.tex"
+          test ! -L "$RUNNER_TEMP/cv/cv-talks.tex"
 
-      - name: Install PDF tools
+      - name: Install PDF and YAML tools
         run: |
           sudo apt-get -qq update
-          sudo apt-get -qq install --no-install-recommends -y texlive-latex-base texlive-latex-recommended cm-super-minimal poppler-utils
+          sudo apt-get -qq install --no-install-recommends -y texlive-latex-base texlive-latex-recommended cm-super-minimal poppler-utils python3-yaml
 
-      - name: Check whether monthly figures are due
+      - name: Update talk counts and check whether monthly figures are due
         id: metrics
         run: |
           cd "$RUNNER_TEMP/cv"
           if ! python3 "$GITHUB_WORKSPACE/scripts/cv_metrics.py" cv-metrics.tex; then
             git restore -- cv-metrics.tex
             echo "failed=true" >> "$GITHUB_OUTPUT"
-          elif ! git diff --quiet -- cv-metrics.tex; then
-            git commit -q -m "Update monthly CV figures" -- cv-metrics.tex
+          fi
+          if ! /usr/bin/python3 "$GITHUB_WORKSPACE/scripts/cv_talks.py" "$GITHUB_WORKSPACE/_data/talks.yml" cv-talks.tex; then
+            git restore -- cv-talks.tex
+            echo "talks_failed=true" >> "$GITHUB_OUTPUT"
+          fi
+          if ! git diff --quiet -- cv-metrics.tex cv-talks.tex; then
+            git commit -q -m "Update CV figures" -- cv-metrics.tex cv-talks.tex
             echo "updated=true" >> "$GITHUB_OUTPUT"
           fi
 
@@ -108,8 +116,8 @@ jobs:
           git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/master
           gh workflow run jekyll.yml --ref master
 
-      - name: Report a missed monthly refresh
-        if: steps.metrics.outputs.failed == 'true'
+      - name: Report a missed refresh
+        if: steps.metrics.outputs.failed == 'true' || steps.metrics.outputs.talks_failed == 'true'
         run: |
-          echo "::error::Could not refresh the figures. Kept the last verified set and will retry on the next run."
+          echo "::error::A CV refresh failed. Kept the previous values for that source and will retry on the next run."
           exit 1

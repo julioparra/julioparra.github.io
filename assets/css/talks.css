@@ -52,7 +52,7 @@
 }
 .talk-archive .talk h2 {
   margin: 0;
-  font: 600 clamp(18px, 1.52vw, 22px)/1.31 var(--face);
+  font: 600 clamp(18px, 1.52vw, 20px)/1.31 var(--face);
   letter-spacing: -.02em;
 }
 .talk p {

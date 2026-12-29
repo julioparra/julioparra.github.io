@@ -15,8 +15,8 @@ body, h1, h2, h3, h4, p, figure { margin: 0 }
 html, body { background: white !important; color: var(--ink) !important }
 body { font: 17px/1.5 var(--face); overflow-wrap: anywhere }
 .highlight pre { overflow-x: auto }
-h1 { font-size: clamp(40px, 5vw, 75px); letter-spacing: -.05em; line-height: 1.04 }
-h2 { font-size: clamp(23px, 2.5vw, 37px); letter-spacing: -.038em; line-height: 1.14 }
+h1 { font-size: clamp(40px, 5vw, 64px); letter-spacing: -.05em; line-height: 1.04 }
+h2 { font-size: clamp(23px, 2.5vw, 32px); letter-spacing: -.038em; line-height: 1.14 }
 a { color: inherit; text-decoration: none }
 a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: .2em }
 :focus-visible { outline: 2px solid currentColor; outline-offset: 3px }
@@ -64,7 +64,7 @@ nav.wrap a { min-height: 24px }
 }
 .links [aria-current] { text-decoration: underline; text-underline-offset: 6px; color: var(--a) }
 .site-name {
-  font-size: clamp(20px, 1.62vw, 24px);
+  font-size: clamp(20px, 1.62vw, 22px);
   font-weight: 700;
   letter-spacing: -.034em;
   line-height: 1.28;
@@ -128,7 +128,7 @@ nav.wrap a { min-height: 24px }
 .print { display: block; width: 100%; height: auto; aspect-ratio: 3/2 }
 .caption {
   display: block;
-  font-size: clamp(13px, 1.08vw, 17px);
+  font-size: clamp(13px, 1.08vw, 15px);
   font-weight: 600;
   letter-spacing: -.012em;
   padding-top: 9px;
@@ -180,7 +180,7 @@ body:not([data-view="home"]) .plates {
 .bio { grid-column: span 2; display: flex; align-items: center; gap: clamp(18px, 2vw, 32px) }
 .bio p {
   max-width: 62ch;
-  font-size: clamp(18px, 1.52vw, 23px);
+  font-size: clamp(18px, 1.52vw, 20px);
   line-height: 1.45;
   letter-spacing: -.016em;
   font-weight: 500;
@@ -193,8 +193,8 @@ body:not([data-view="home"]) .plates {
   grid-template-columns: auto minmax(0, 1fr);
   column-gap: clamp(16px, 1.65vw, 26px);
   place-items: center start;
-  line-height: clamp(26px, 2.204vw, 33px);
-  font-size: clamp(16px, 1.17vw, 18px);
+  line-height: clamp(26px, 2.204vw, 29px);
+  font-size: clamp(16px, 1.17vw, 17px);
   letter-spacing: -.02em;
   font-weight: 600;
 }
@@ -243,7 +243,7 @@ body:not([data-view="home"]) .plates {
 .more:hover, .more:focus-visible { background: var(--a); color: white; border-color: var(--a); text-decoration: none }
 .more:focus-visible { outline-color: var(--a) }
 .row { align-items: flex-start; gap: 18px; border-bottom: 1px solid var(--rule); padding: 17px 0 }
-.row h3 { line-height: 1.36; letter-spacing: -.018em; font-weight: 600; font-size: clamp(16px, 1.32vw, 20px) }
+.row h3 { line-height: 1.36; letter-spacing: -.018em; font-weight: 600; font-size: clamp(16px, 1.32vw, 18px) }
 .row .code, .row time {
   font-weight: 600;
   font-size: 14px;
@@ -295,9 +295,9 @@ body:not([data-view="home"]) .plates {
   flex-direction: column;
   scroll-margin-top: 16px;
 }
-.topic h2 { margin: 23px 0 16px; font-size: clamp(24px, 2.36vw, 37px); line-height: 1.1; max-width: 17ch; text-wrap: balance }
+.topic h2 { margin: 23px 0 16px; font-size: clamp(24px, 2.36vw, 32px); line-height: 1.1; max-width: 17ch; text-wrap: balance }
 .topic:target h2, .soft:target h2 { color: var(--a) }
-.topic p { font-size: clamp(16px, 1.24vw, 19px); line-height: 1.48; margin-bottom: 12px }
+.topic p { font-size: clamp(16px, 1.24vw, 18px); line-height: 1.48; margin-bottom: 12px }
 .topic p a { color: var(--a); text-decoration: underline; text-underline-offset: .15em }
 .topic-links {
   margin-top: auto;

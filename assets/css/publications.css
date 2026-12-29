@@ -97,7 +97,7 @@
 .publications .paper-entry h2 {
   max-width: 66ch;
   margin: 6px 0;
-  font: 600 clamp(18px, 1.52vw, 22px)/1.31 var(--face);
+  font: 600 clamp(18px, 1.52vw, 20px)/1.31 var(--face);
   letter-spacing: -.02em;
 }
 .paper-entry .by { color: var(--muted); font-size: 15px; line-height: 1.45; }
